@@ -18,7 +18,7 @@ k.add('js');c.forEach(function(x){k.add(x)});
 /* 開いたままでも、切り替わりの時刻に読み込み直す */
 if(!q)e.forEach(function(x){var w=x-n;if(w>0&&w<864e5)setTimeout(function(){location.reload()},w+1500)})})();
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700;800&family=Noto+Sans+JP:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600&family=Noto+Sans+JP:wght@500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23c4161e'/%3E%3Ccircle cx='20' cy='20' r='11' fill='%23dcb255'/%3E%3C/svg%3E">
 <style>
 /* 元：お歳暮特集のスタイル */
@@ -1298,6 +1298,37 @@ h2 .tt{margin-right:-.42em}
 .point::before{opacity:.46;-webkit-mask:linear-gradient(200deg,#000 45%,rgba(0,0,0,.45));mask:linear-gradient(200deg,#000 45%,rgba(0,0,0,.45))}
 .pickup-sec::before{opacity:.44;height:620px;-webkit-mask:linear-gradient(#000 55%,transparent);mask:linear-gradient(#000 55%,transparent)}
 @media(min-width:761px){.ncard h3{font-size:16.4px;letter-spacing:0}}
+/* 文字は太すぎず、ゆったり（グリーンベイ初売りの組み方に合わせる：Jostは600まで、和文は700まで） */
+.hero h1{font-weight:700;letter-spacing:.02em}
+h1,h2,.shead h2,.point-head h2,.feature h2,.eto h2,.closing h2,.pickup h3,.way h3{letter-spacing:.05em}
+.hero h1 .big b,.hero-entry .x b,.huge b,.gold-entry .row b,.steps .bar b{font-weight:600;letter-spacing:0}
+.hero h1 .big b{letter-spacing:.01em;margin-right:.07em}
+.hero h1 .r1 i,.hero h1 .r1 i em{letter-spacing:.03em}
+.hero h1 .pre,html.p-gold .hero h1 .pre{letter-spacing:.05em}
+.hero h1 .mx{letter-spacing:.03em}
+.hero-entry .a,.hero-entry .g,.gold-entry .lead,.gold-entry .g,.go-btn,.choice h3,.ncard h3,.product h3,.way .num,.pickup .ribbon{letter-spacing:.04em}
+.gold-entry .c{letter-spacing:.01em}
+@media(min-width:761px){
+ .hero h1{font-size:92px;line-height:1.2}
+ html.p-gold .hero h1 .pre{font-size:36px;margin-bottom:6px}
+ .hero h1 .mx,html.p-gold .hero h1 .mx{font-size:41px;line-height:1.35;margin-bottom:16px}
+ html.p-after .hero h1 .pre{font-size:34px;margin-bottom:4px}
+}
+@media(max-width:760px){
+ .hero h1{font-size:min(20vw,90px);line-height:1.2}
+ .hero h1 .mx{font-size:min(13.4vw,60px);line-height:1.25;margin-bottom:12px}
+ html.p-gold .hero h1 .pre{font-size:min(7.8vw,35px)}
+ .go-btn{letter-spacing:.02em}
+}
+.hero h1 .big b{margin-right:.01em}
+@media(max-width:760px){.hero h1 .mx{font-size:min(12.6vw,57px);line-height:1.22;margin-bottom:14px}}
+.product h3{letter-spacing:0}.ncard h3{letter-spacing:-.01em}
+@media(min-width:761px){.ncard h3{font-size:16px}}
+@media(max-width:760px){.ncard h3{font-size:min(3.8vw,15px)}.grid .product h3{font-size:min(3.85vw,16px)}}
+@media(min-width:761px) and (max-width:1000px){
+ .ways{grid-template-columns:1fr!important}.point-head p{max-width:66%}
+ .nav a{font-size:12px;letter-spacing:0;padding-left:4px;padding-right:4px}
+}
 
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
@@ -1337,9 +1368,9 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
     <picture class="hero-pic"><source media="(max-width:760px)" srcset="img/fv-sp.webp" width="1100" height="904"><img src="img/fv-pc.webp" width="2100" height="960" alt="ベレー帽とサングラスの羊がビールを掲げているイラスト" fetchpriority="high"></picture>
     <canvas class="fx" aria-hidden="true"></canvas>
     <div class="hero-copy">
-      <h1 class="only-gold"><span class="pre">元日の朝9:59まで</span><span class="mx">ポイント最大</span><span class="big"><b>15</b>倍</span></h1>
+      <h1 class="only-gold"><span class="pre">元日の朝9:59まで</span><span class="mx">エントリーで<br class="sp-br">ポイント最大</span><span class="big"><b>15</b>倍</span></h1>
       <h1 class="only-fes not-gold"><span class="r1">新春<i><em>3日間限定</em><b>1.1</b><span class="wk">（金）</span>0:00から<br><b>1.3</b><span class="wk">（日）</span>23:59まで</i></span>ポイント<br>アップ祭</h1>
-      <h1 class="only-after"><span class="pre">2月1日まで、店内全品</span>ポイント<span class="big"><b>5</b>倍</span></h1>
+      <h1 class="only-after"><span class="pre">2月1日まで、店内全品</span><span class="mx">エントリーで<br class="sp-br">ポイント</span><span class="big"><b>5</b>倍</span></h1>
       <h1 class="only-end"><span class="r1">新春</span>お酒の<br>ギフト特集</h1>
       <a class="gold-entry only-gold" href="#point"><span class="lead"><b>1.1</b><span class="wk">（金）</span><b>0:00</b>〜<b>9:59</b> 3つが重なる10時間</span><span class="row"><span><i>店内全品</i><b class="n7">7</b>倍</span><span><i>ポイントアップ祭</i><small>最大</small><b class="n7">7</b>倍</span><span><i>ワンダフルデー</i><b>3</b>倍</span></span><span class="g">3つのエントリーをする</span><span class="c">※15倍は合計45,000円（税込）以上のお買い物の場合。<br class="sp-br">獲得上限があります</span></a>
       <a class="hero-entry not-end not-gold" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener"><span class="x"><b>5</b>倍</span><span class="a"><span class="only-fes">さらに店内全品<br><span class="etn">エントリーで</span>ポイント</span><span class="only-after">ご購入の前に、まずはこちら</span></span><span class="d"><b>1.1</b><span class="wk">（金）</span><b>10:00</b>〜<b>2.1</b><span class="wk">（月）</span><b>9:59</b></span><span class="g">エントリーする</span></a>
@@ -1643,7 +1674,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
   <p>20歳未満の者の飲酒は法律で禁止されています。20歳未満の方への酒類の販売はいたしません。</p>
   <a class="to-top" href="#top">特集ページのトップへ</a>
 </footer>
-<div class="floating"><span class="only-gold">朝9:59まで 最大15倍</span><span class="not-end not-gold">エントリーで店内全品5倍</span><a href="#point" class="btn only-gold">エントリーする</a><a href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener" class="btn not-end not-gold">エントリーする</a><span class="only-end">新春 お酒のギフト特集</span><a href="#original" class="btn only-end">ギフトを選ぶ</a></div>
+<div class="floating"><span class="only-gold">エントリーで最大15倍</span><span class="not-end not-gold">エントリーで店内全品5倍</span><a href="#point" class="btn only-gold">エントリーする</a><a href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener" class="btn not-end not-gold">エントリーする</a><span class="only-end">新春 お酒のギフト特集</span><a href="#original" class="btn only-end">ギフトを選ぶ</a></div>
 <script>/* 見出し：行末の「、。」」と行頭の「「」を半角分詰める */
 document.querySelectorAll('h2').forEach(h=>{
   h.innerHTML=h.innerHTML

@@ -996,9 +996,9 @@ header{background:#fbf3e0}
 /* 赤い面には金の青海波をうっすら */
 .hero,.original,.closing{background:#bd141c;position:relative}
 .hero::before,.original::before,.closing::before{content:""!important;position:absolute;inset:0;background:var(--seigai) 0 0/116px 56px;opacity:.42;border:0;pointer-events:none;z-index:0;
- -webkit-mask:linear-gradient(90deg,transparent 0,#000 60%);mask:linear-gradient(90deg,transparent 0,#000 60%)}
-.original::before{-webkit-mask:linear-gradient(#000,transparent 900px);mask:linear-gradient(#000,transparent 900px)}
-.closing::before{-webkit-mask:linear-gradient(transparent,#000);mask:linear-gradient(transparent,#000)}
+ }
+.original::before{}
+.closing::before{}
 
 /* FV */
 .hero{border-top:4px solid #dcb255;border-bottom:4px solid #dcb255}
@@ -1016,7 +1016,7 @@ header{background:#fbf3e0}
 
 /* ポイント */
 .point{background:#ecdcb9;border-bottom:0;overflow:hidden}
-.point::before{content:"";position:absolute;inset:0;background:var(--shippo);opacity:.2;-webkit-mask:linear-gradient(200deg,#000,transparent 55%);mask:linear-gradient(200deg,#000,transparent 55%)}
+.point::before{content:"";position:absolute;inset:0;background:var(--shippo);opacity:.2;}
 .point-sheep{width:270px;bottom:-33px;right:20px}
 .ways{border:2px solid #c39c4b;border-radius:8px;background:#fffaf0;position:relative;z-index:3}
 .way + .way{border-left:2px solid #c39c4b}
@@ -1077,7 +1077,7 @@ header{background:#fbf3e0}
 
 /* メーカー */
 .pickup-sec{background:#ecdcb9;border-top:4px solid #dcb255;position:relative}
-.pickup-sec::before{content:"";position:absolute;inset:0;background:var(--shippo);opacity:.18;height:560px;-webkit-mask:linear-gradient(#000,transparent);mask:linear-gradient(#000,transparent);border:0}
+.pickup-sec::before{content:"";position:absolute;inset:0;background:var(--shippo);opacity:.18;height:560px;border:0}
 .pickup-inner{position:relative}
 .pickup-sec.dark .shead h2,.pickup-sec.dark .shead p{color:#2a1613}
 .pickup-sec .shead img{width:270px}
@@ -1181,7 +1181,7 @@ header{background:#fbf3e0}
 @media(min-width:761px){.hero h1.only-end{font-size:82px}}
 @media(max-width:760px){.hero::before,.original::before,.closing::before{background-size:87px 42px}}
 .original::before,.closing::before{height:auto;opacity:.24}
-@media(max-width:760px){.hero::before{-webkit-mask:linear-gradient(rgba(0,0,0,.3) 45%,#000 72%);mask:linear-gradient(rgba(0,0,0,.3) 45%,#000 72%)}}
+@media(max-width:760px){.hero::before{}}
 .original .shead{position:relative;z-index:1}
 /* 支給の羊イラスト3点 */
 .point-sheep{width:196px;right:26px;bottom:-34px}
@@ -1286,17 +1286,11 @@ html.p-end .choose::before{top:16px}
 .ncard .ph{position:relative;container-type:inline-size;border-radius:4px}
 .ncard:hover .ph img{transform:none}.ncard:hover .ph{border-color:#bd141c}
 .ncard h3{font-size:17px;word-break:auto-phrase}.ncard small{font-size:12.5px;margin-top:10px}.ncard p{font-size:14px;line-height:1.6;word-break:auto-phrase}
-.fuda{position:absolute;top:0;right:0;width:34.9%;height:35%;background:#bd141c;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;line-height:1.15}
-.fuda.l{width:44.1%;height:44.2%}
-.fuda i{display:block;font-style:normal;font-size:5.4cqw}.fuda em{font-style:normal;font-size:8cqw;color:#ffe08a;line-height:1;display:block;margin-top:.5cqw}.fuda b{font-size:18cqw;font-weight:700;font-family:Jost,sans-serif;line-height:.86}
-.fuda.l i{font-size:7cqw}.fuda.l em{font-size:10cqw}.fuda.l b{font-size:22cqw}
-.fuda .g{color:#ffe08a;font-size:7.5cqw;margin-top:1.5cqw}.fuda.l .g{font-size:9.5cqw}
-@media(max-width:760px){.ngrid{gap:24px 12px}.ncard{width:calc((100% - 12px)/2)}.ncard h3{font-size:15.5px}.ncard p{font-size:13.5px}
- .ncard:first-child{width:100%;display:grid;grid-template-columns:calc((100% - 12px)/2) 1fr;column-gap:14px;grid-template-rows:auto auto auto auto 1fr}.ncard:first-child .ph{grid-row:1/6;align-self:start}.ncard:first-child small{margin-top:12px}.ncard:first-child .go{justify-self:start}}
+@media(max-width:760px){.ngrid{gap:24px 12px}.ncard{width:calc((100% - 12px)/2)}.ncard h3{font-size:15.5px}.ncard p{font-size:13.5px}}
 h2 .tt{margin-right:-.42em}
 /* ベージュ地の七宝柄をはっきり */
-.point::before{opacity:.46;-webkit-mask:linear-gradient(200deg,#000 45%,rgba(0,0,0,.45));mask:linear-gradient(200deg,#000 45%,rgba(0,0,0,.45))}
-.pickup-sec::before{opacity:.44;height:620px;-webkit-mask:linear-gradient(#000 55%,transparent);mask:linear-gradient(#000 55%,transparent)}
+.point::before{opacity:.46;}
+.pickup-sec::before{opacity:.44;height:620px;}
 @media(min-width:761px){.ncard h3{font-size:16.4px;letter-spacing:0}}
 /* 文字は太すぎず、ゆったり（グリーンベイ初売りの組み方に合わせる：Jostは600まで、和文は700まで） */
 .hero h1{font-weight:700;letter-spacing:.02em}
@@ -1331,6 +1325,32 @@ h1,h2,.shead h2,.point-head h2,.feature h2,.eto h2,.closing h2,.pickup h3,.way h
 }
 /* 七宝柄は薄めに、セクションの下まで同じ濃さで続ける */
 .point::before,.pickup-sec::before{opacity:.32;height:auto;inset:0;-webkit-mask:none;mask:none}
+/* PCのFV：文字を内側へ。左端の青海波も消えないように */
+@media(min-width:761px){
+ .hero-copy{left:128px;top:42px}
+ .gold-entry{width:474px;padding:12px 14px 13px}.gold-entry .c{font-size:12px;white-space:nowrap;letter-spacing:0}
+ .hero::before{}
+}
+/* 何のページか伝えるキャッチ */
+.catch{margin:0;background:linear-gradient(100deg,#f6e2a6,#dcb255);color:#2a1613;font-weight:700;letter-spacing:.06em;line-height:1.3;border-radius:4px;white-space:nowrap;font-family:Jost,"Noto Sans JP",sans-serif}
+@media(min-width:761px){
+ .hero-copy{top:34px}
+ .catch{display:inline-block;font-size:30px;padding:7px 20px 8px;margin:0 0 12px 3px}
+ .hero h1{font-size:86px;line-height:1.16}
+ html.p-gold .hero h1 .pre{margin-bottom:2px}.hero h1 .mx,html.p-gold .hero h1 .mx{margin-bottom:12px}
+ html.p-gold .hero h1 .big b{font-size:196px}html.p-after .hero h1 .big b{font-size:206px}
+ .hero-entry{margin-top:18px}
+}
+@media(max-width:760px){.catch{font-size:min(6vw,27px);padding:8px 0 9px;text-align:center;margin:0 0 14px}}
+/* 和柄は端から端まで同じ濃さ（途中で消さない） */
+.hero::before,.original::before,.closing::before{opacity:.36;-webkit-mask:none;mask:none}
+/* 名入れ：10商品を5列×2段（SPは2列×5段）。見出し・説明・リンクの高さをそろえる */
+.ngrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:36px 18px}
+.ncard,.ncard:first-child{width:auto;grid-column:auto;display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;align-content:start}
+.ncard .go{justify-self:start;align-self:end}
+@media(max-width:760px){.ngrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}}
+.ncard{grid-template-columns:minmax(0,1fr)}
+@media(min-width:761px) and (max-width:1100px){.ngrid{gap:28px 12px}.ncard h3{font-size:1.45vw;letter-spacing:-.02em}.ncard p{font-size:12.5px}.ncard small{font-size:11px}.ncard .go{font-size:12.5px}}
 
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
@@ -1370,6 +1390,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
     <picture class="hero-pic"><source media="(max-width:760px)" srcset="img/fv-sp.webp" width="1100" height="904"><img src="img/fv-pc.webp" width="2100" height="960" alt="ベレー帽とサングラスの羊がビールを掲げているイラスト" fetchpriority="high"></picture>
     <canvas class="fx" aria-hidden="true"></canvas>
     <div class="hero-copy">
+      <p class="catch not-end">お酒のギフトも、お得にGET</p>
       <h1 class="only-gold"><span class="pre">元日の朝9:59まで</span><span class="mx">エントリーで<br class="sp-br">ポイント最大</span><span class="big"><b>15</b>倍</span></h1>
       <h1 class="only-fes not-gold"><span class="r1">新春<i><em>3日間限定</em><b>1.1</b><span class="wk">（金）</span>0:00から<br><b>1.3</b><span class="wk">（日）</span>23:59まで</i></span>ポイント<br>アップ祭</h1>
       <h1 class="only-after"><span class="pre">2月1日まで、店内全品</span><span class="mx">エントリーで<br class="sp-br">ポイント</span><span class="big"><b>5</b>倍</span></h1>
@@ -1490,17 +1511,18 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
 <section class="naire" id="naire">
   <div class="shead"><h2>世界にひとつ。<br>名入れのお酒を贈る</h2><p>お名前、記念日、思い出の写真。<br class="sp-br">もらった人が飾っておきたくなる一本です。</p></div>
   <div class="ngrid">
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/4901777284289bl/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-kaku.jpg" width="600" height="600" alt="角瓶 名入れ彫刻ボトル" loading="lazy"><span class="fuda l"><span class="not-end"><i>エントリーで</i><i>ポイント</i><em><b><span class="not-gold">5</span><span class="only-gold">7</span></b>倍</em></span><span class="only-end"><i>世界に<br>ひとつの</i><i class="g">名入れ<br>ギフト</i></span></span></span><small>サントリー 角瓶 700ml</small><h3>角瓶 名入れ彫刻ボトル</h3><p>いつもの角瓶のラベルに、お名前と記念日を。</p><span class="go">価格・詳細を見る</span></a>
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/85246500576b/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-makers.jpg" width="600" height="600" alt="メーカーズマーク 名入れ彫刻ボトル" loading="lazy"><span class="fuda"><span class="not-end"><i>エントリーで</i><i>ポイント</i><em><b><span class="not-gold">5</span><span class="only-gold">7</span></b>倍</em></span><span class="only-end"><i>世界に<br>ひとつの</i><i class="g">名入れ<br>ギフト</i></span></span></span><small>メーカーズマーク 700ml</small><h3>メーカーズマーク 名入れ彫刻ボトル</h3><p>純正ラベル風のデザインで、名前を彫刻。</p><span class="go">価格・詳細を見る</span></a>
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/4972776941879lb2/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-kurokiri.jpg" width="600" height="600" alt="黒霧島 そっくり名入れラベル" loading="lazy"><span class="fuda"><span class="not-end"><i>エントリーで</i><i>ポイント</i><em><b><span class="not-gold">5</span><span class="only-gold">7</span></b>倍</em></span><span class="only-end"><i>世界に<br>ひとつの</i><i class="g">名入れ<br>ギフト</i></span></span></span><small>黒霧島 900ml</small><h3>黒霧島 そっくり名入れラベル</h3><p>本物そっくりのラベルに、大きくお名前を。</p><span class="go">価格・詳細を見る</span></a>
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/4901411070766lbl-k/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-fourroses.jpg" width="600" height="600" alt="フォアローゼズ 表彰状ラベル" loading="lazy"><span class="fuda"><span class="not-end"><i>エントリーで</i><i>ポイント</i><em><b><span class="not-gold">5</span><span class="only-gold">7</span></b>倍</em></span><span class="only-end"><i>世界に<br>ひとつの</i><i class="g">名入れ<br>ギフト</i></span></span></span><small>フォアローゼズ 700ml</small><h3>フォアローゼズ 表彰状ラベル</h3><p>日頃の感謝を、表彰状にして一本に。</p><span class="go">価格・詳細を見る</span></a>
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/82184045954-won/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-jack.jpg" width="600" height="600" alt="ジャックダニエル 指名手配書ラベル" loading="lazy"><span class="fuda l"><span class="not-end"><i>エントリーで</i><i>ポイント</i><em><b><span class="not-gold">5</span><span class="only-gold">7</span></b>倍</em></span><span class="only-end"><i>世界に<br>ひとつの</i><i class="g">名入れ<br>ギフト</i></span></span></span><small>ジャックダニエル 700ml</small><h3>ジャックダニエル 指名手配書ラベル</h3><p>好きな写真で作れる、笑いの起きる一本。</p><span class="go">価格・詳細を見る</span></a>
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/4901777284289lbp/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-kakuphoto.jpg" width="600" height="600" alt="角瓶 写真入りラベル" loading="lazy"><span class="fuda"><span class="not-end"><i>エントリーで</i><i>ポイント</i><em><b><span class="not-gold">5</span><span class="only-gold">7</span></b>倍</em></span><span class="only-end"><i>世界に<br>ひとつの</i><i class="g">名入れ<br>ギフト</i></span></span></span><small>サントリー 角瓶 700ml</small><h3>角瓶 写真入りラベル</h3><p>思い出の写真を、そのままラベルに。</p><span class="go">価格・詳細を見る</span></a>
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/7075963740334lbh/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-felistas.jpg" width="600" height="600" alt="金箔入りスパークリング" loading="lazy"><span class="fuda"><span class="not-end"><i>エントリーで</i><i>ポイント</i><em><b><span class="not-gold">5</span><span class="only-gold">7</span></b>倍</em></span><span class="only-end"><i>世界に<br>ひとつの</i><i class="g">名入れ<br>ギフト</i></span></span></span><small>フェリスタス 750ml</small><h3>金箔入りスパークリング</h3><p>金箔が舞うお祝いのお酒に、ハート型の写真ラベル。</p><span class="go">価格・詳細を見る</span></a>
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/50507733star/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-bombay.jpg" width="600" height="600" alt="星座の名入れボトル" loading="lazy"><span class="fuda"><span class="not-end"><i>エントリーで</i><i>ポイント</i><em><b><span class="not-gold">5</span><span class="only-gold">7</span></b>倍</em></span><span class="only-end"><i>世界に<br>ひとつの</i><i class="g">名入れ<br>ギフト</i></span></span></span><small>ボンベイ・サファイア 200ml</small><h3>星座の名入れボトル</h3><p>お誕生日の星座とお名前を、青いボトルに。</p><span class="go">価格・詳細を見る</span></a>
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/2190010001192/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-kanban.jpg" width="600" height="600" alt="光る看板キーホルダー" loading="lazy"></span><small>全16種のデザイン</small><h3>光る看板キーホルダー</h3><p>好きな店名で作れる、小さな看板。お酒好きの方に。</p><span class="go">価格・詳細を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/4901777284289bl/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-kaku.jpg" width="600" height="600" alt="角瓶 名入れ彫刻ボトル" loading="lazy"></span><small>サントリー 角瓶 700ml</small><h3>角瓶<br>名入れ彫刻ボトル</h3><p>いつもの角瓶のラベルに、お名前と記念日を。</p><span class="go">価格・詳細を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/85246500576b/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-makers.jpg" width="600" height="600" alt="メーカーズマーク 名入れ彫刻ボトル" loading="lazy"></span><small>メーカーズマーク 700ml</small><h3>メーカーズマーク<br>名入れ彫刻ボトル</h3><p>純正ラベル風のデザインで、名前を彫刻。</p><span class="go">価格・詳細を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/4972776941879lb2/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-kurokiri.jpg" width="600" height="600" alt="黒霧島 そっくり名入れラベル" loading="lazy"></span><small>黒霧島 900ml</small><h3>黒霧島<br>そっくり名入れラベル</h3><p>本物そっくりのラベルに、大きくお名前を。</p><span class="go">価格・詳細を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/4901411070766lbl-k/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-fourroses.jpg" width="600" height="600" alt="フォアローゼズ 表彰状ラベル" loading="lazy"></span><small>フォアローゼズ 700ml</small><h3>フォアローゼズ<br>表彰状ラベル</h3><p>日頃の感謝を、表彰状にして一本に。</p><span class="go">価格・詳細を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/82184045954-won/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-jack.jpg" width="600" height="600" alt="ジャックダニエル 指名手配書ラベル" loading="lazy"></span><small>ジャックダニエル 700ml</small><h3>ジャックダニエル<br>指名手配書ラベル</h3><p>好きな写真で作れる、笑いの起きる一本。</p><span class="go">価格・詳細を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/4901777284289lbp/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-kakuphoto.jpg" width="600" height="600" alt="角瓶 写真入りラベル" loading="lazy"></span><small>サントリー 角瓶 700ml</small><h3>角瓶<br>写真入りラベル</h3><p>思い出の写真を、そのままラベルに。</p><span class="go">価格・詳細を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/7075963740334lbh/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-felistas.jpg" width="600" height="600" alt="金箔入り スパークリング" loading="lazy"></span><small>フェリスタス 750ml</small><h3>金箔入り<br>スパークリング</h3><p>金箔が舞うお祝いのお酒。ハート型の写真ラベル。</p><span class="go">価格・詳細を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/50507733star/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-bombay.jpg" width="600" height="600" alt="ボンベイ 星座の名入れボトル" loading="lazy"></span><small>ボンベイ・サファイア 200ml</small><h3>ボンベイ<br>星座の名入れボトル</h3><p>お誕生日の星座とお名前を、青いボトルに。</p><span class="go">価格・詳細を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/2190010000621/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-tumbler.jpg" width="600" height="600" alt="星座の ブルーガラスタンブラー" loading="lazy"></span><small>タンブラー 約500ml</small><h3>星座の<br>ブルーガラスタンブラー</h3><p>お誕生日の星座とお名前を、青いグラスに。</p><span class="go">価格・詳細を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/2190010001192/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-kanban.jpg" width="600" height="600" alt="光る看板 キーホルダー" loading="lazy"></span><small>全16種のデザイン</small><h3>光る看板<br>キーホルダー</h3><p>好きな店名で作れる、小さな看板。</p><span class="go">価格・詳細を見る</span></a>
   </div>
-  <p class="more"><a class="btn arrow" href="https://item.rakuten.co.jp/d-craft/c/0000000101/" target="_blank" rel="noopener">名入れギフトをもっと見る</a></p>
+  <p class="more"><a class="btn arrow" href="https://search.rakuten.co.jp/search/mall/%E5%90%8D%E5%85%A5%E3%82%8C/?sid=296346" target="_blank" rel="noopener">名入れギフトをもっと見る</a></p>
   <p class="stocknote center">名入れはお作りする時間をいただきます。<br class="sp-br">入れられる文字やお届け予定は、各商品ページでご確認ください。</p>
 </section>
 <section class="pickup-sec dark" id="pickup">
@@ -1629,7 +1651,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
 <a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901777201439-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-kaku.jpg" width="600" height="600" alt="サントリー 角ハイボール缶 350ml 1ケース" loading="lazy"><small>サントリー</small><b>角ハイボール缶</b><i>350ml × 24本</i></a>
 <a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901777349094-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-allfree.jpg" width="600" height="600" alt="サントリー オールフリー 350ml 1ケース" loading="lazy"><small>サントリー</small><b>オールフリー</b><i>350ml × 24本</i></a>
   </div>
-  <p class="more"><a class="btn arrow" href="https://item.rakuten.co.jp/d-craft/c/0000000116/" target="_blank" rel="noopener">ビールをもっと見る</a><a class="btn arrow" href="https://item.rakuten.co.jp/d-craft/c/0000000218/" target="_blank" rel="noopener">チューハイ・カクテルを見る</a></p>
+  <p class="more"><a class="btn arrow" href="https://search.rakuten.co.jp/search/mall/%E3%83%93%E3%83%BC%E3%83%AB%20%E3%82%B1%E3%83%BC%E3%82%B9/?sid=296346" target="_blank" rel="noopener">ビールをもっと見る</a><a class="btn arrow" href="https://search.rakuten.co.jp/search/mall/%E3%83%81%E3%83%A5%E3%83%BC%E3%83%8F%E3%82%A4/?sid=296346" target="_blank" rel="noopener">チューハイをもっと見る</a></p>
   <p class="stocknote center">ケース商品は、のし・ギフト包装の対象外です。<br>価格・在庫は、各商品ページでご確認ください。</p>
   </div>
 </section>
@@ -1888,7 +1910,7 @@ document.querySelectorAll('canvas.fx').forEach(c=>{
   const bit=top=>({x:R(0,w),y:top?R(-60,-10):R(-h,h),w:R(6,11),l:R(9,16),c:C[Math.random()*C.length|0],v:R(34,72),s:R(.8,2.2),p:R(0,6.3),r:R(0,6.3),k:R(-1.6,1.6),o:Math.random()<.28});
   function size(){const d=Math.min(devicePixelRatio||1,2);w=c.offsetWidth;h=c.offsetHeight;c.width=w*d;c.height=h*d;ctx.setTransform(d,0,0,d,0,0);bits=Array.from({length:sp()?20:42},()=>bit(false))}
   /* 菊の花火：細い金の筋が尾を引いて開き、しだれながら瞬いて消える */
-  function boom(){const m=sp();const P=c.closest('.hero')?(m?[[.88,.5],[.1,.54],[.5,.52]]:[[.40,.16],[.43,.55],[.36,.3]]):(m?[[.12,.1],[.88,.1],[.5,.5]]:[[.1,.2],[.2,.45],[.9,.22],[.8,.45]]),k=P[Math.random()*P.length|0];
+  function boom(){const m=sp();const P=c.closest('.hero')?(m?[[.88,.5],[.1,.54],[.5,.52]]:[[.47,.17],[.44,.5],[.5,.3]]):(m?[[.12,.1],[.88,.1],[.5,.5]]:[[.1,.2],[.2,.45],[.9,.22],[.8,.45]]),k=P[Math.random()*P.length|0];
     const S=m?R(58,82):R(100,145),p=[];[[40,1,.09],[26,.66,.16],[12,.34,.2]].forEach(([n,s,j],q)=>{const o=R(0,6.3);for(let i=0;i<(m?n*.75|0:n);i++){const a=o+i/(m?n*.75|0:n)*6.2832+R(-.09,.09),v=s*R(1-j,1+j);p.push([Math.cos(a)*v,Math.sin(a)*v,q,R(0,6.3),R(.82,1)])}});
     fw.push({x:(k[0]+R(-.02,.02))*w,y:(k[1]+R(-.03,.03))*h,t:0,S,p})}
   function draw(t){raf=0;if(!vis||document.hidden||mq.matches){last=0;return}

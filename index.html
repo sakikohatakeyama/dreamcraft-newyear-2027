@@ -1178,6 +1178,23 @@ header{background:#fbf3e0}
 .original::before,.closing::before{height:auto;opacity:.24}
 @media(max-width:760px){.hero::before{-webkit-mask:linear-gradient(rgba(0,0,0,.3) 45%,#000 72%);mask:linear-gradient(rgba(0,0,0,.3) 45%,#000 72%)}}
 .original .shead{position:relative;z-index:1}
+/* 支給の羊イラスト3点 */
+.point-sheep{width:196px;right:26px;bottom:-34px}
+.pickup-sec .shead img{width:270px;margin-bottom:-72px}
+.eto-wrap > img{width:250px;right:24px;bottom:calc(100% - 6px)}
+.toast{height:400px;bottom:64px}
+.toast img{width:440px}.toast .a{left:78px;transform-origin:50% 100%}.toast .b{right:78px;transform-origin:50% 100%}
+@keyframes kanpai{0%,60%,100%{transform:rotate(-3deg)}72%,84%{transform:rotate(1.5deg)}}
+@keyframes kanpai2{0%,60%,100%{transform:scaleX(-1) rotate(-3deg)}72%,84%{transform:scaleX(-1) rotate(1.5deg)}}
+.toast .b{transform:scaleX(-1)}
+@media(max-width:760px){
+ .point-sheep{width:128px;margin:0 14px -8px auto}
+ .pickup-sec .shead img{width:140px;margin-bottom:0}
+ .eto-wrap > img{width:132px;right:8px;bottom:calc(100% - 4px)}
+ .toast{height:auto;width:100vw;bottom:36px}.toast img{width:49%}.toast .a{left:1%}.toast .b{right:1%}
+}
+.pickup-sec .shead img{margin-bottom:-52px;z-index:3}.toast{bottom:92px}
+@media(max-width:760px){.pickup-sec .shead img{width:122px;margin-bottom:0}.pickup-sec .shead h2{font-size:min(7.3vw,31px);white-space:nowrap}.toast{bottom:52px}}
 </style>
 </head>
 <body>
@@ -1210,7 +1227,7 @@ header{background:#fbf3e0}
     <div class="point-head">
       <div class="only-fes"><h2>エントリーは2つ。<br>お買い物の前に、忘れずに。</h2><p>楽天市場のお祭りと、当店の5倍。<br class="sp-br">どちらもエントリーが必要です。</p></div>
       <div class="only-after"><h2>エントリーで、<br>店内全品ポイント5倍。</h2><p>2月1日（月）9:59まで。<br class="sp-br">まとめ買いにも、贈り物にも。</p></div>
-      <img class="point-sheep" src="img/hitsuji-bust.webp" width="560" height="342" alt="">
+      <img class="point-sheep" src="img/hitsuji-suwari.webp" width="620" height="619" alt="">
     </div>
     <div class="ways">
       <div class="way only-fes">
@@ -1308,7 +1325,7 @@ header{background:#fbf3e0}
 </section>
 <section class="pickup-sec dark" id="pickup">
   <div class="pickup-inner">
-    <div class="shead"><h2>迷ったら定番、<br>メーカーギフト</h2><img src="img/hitsuji-b.webp" width="900" height="637" alt="" loading="lazy"><p>まずはサントリー・アサヒ・サッポロ・キリンから、<br class="pc-br">イチオシを1つずつ。</p></div>
+    <div class="shead"><h2>迷ったら定番、<br>メーカーギフト</h2><img src="img/hitsuji-beer.webp" width="900" height="768" alt="" loading="lazy"><p>まずはサントリー・アサヒ・サッポロ・キリンから、<br class="pc-br">イチオシを1つずつ。</p></div>
     <div class="pickup">
       <span class="no" aria-hidden="true">01</span>
       <span class="ribbon">迷ったら、まずこのセット</span>
@@ -1382,7 +1399,7 @@ header{background:#fbf3e0}
     </div>
     <div class="eto-cans"><img src="img/can-eto-premol.webp" width="631" height="1191" alt="ザ・プレミアム・モルツ 干支デザイン缶（2027年 未）" loading="lazy"><img src="img/can-eto-kaoru.webp" width="631" height="1188" alt="ザ・プレミアム・モルツ 香るエール 干支デザイン缶（2027年 未）" loading="lazy"></div>
   </div>
-  <div class="eto-wrap"><img src="img/hitsuji-bust.webp" width="560" height="342" alt="" loading="lazy"><div class="eto-row" id="eto-row"></div></div>
+  <div class="eto-wrap"><img src="img/hitsuji-hirune.webp" width="760" height="419" alt="" loading="lazy"><div class="eto-row" id="eto-row"></div></div>
 </section>
 
 <section class="feature" id="limited">
@@ -1473,7 +1490,7 @@ header{background:#fbf3e0}
   <canvas class="fx" aria-hidden="true"></canvas>
   <h2>2027年も、<br>うまい一杯で乾杯を。</h2>
   <a class="btn arrow" href="#original">ギフトを選ぶ</a>
-  <div class="toast" aria-hidden="true"><img class="a" src="img/hitsuji-a.webp" width="900" height="637" alt="" loading="lazy"><img class="b" src="img/hitsuji-b.webp" width="900" height="637" alt="" loading="lazy"></div>
+  <div class="toast" aria-hidden="true"><img class="a" src="img/hitsuji-beer.webp" width="900" height="768" alt="" loading="lazy"><img class="b" src="img/hitsuji-beer.webp" width="900" height="768" alt="" loading="lazy"></div>
   <img class="fj" src="img/fuji.webp" width="1200" height="524" alt="" loading="lazy">
   <svg class="hills" viewBox="0 0 1400 220" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="hg" x1="0" x2="1"><stop offset="0" stop-color="#f0d58c"/><stop offset=".5" stop-color="#dcb255"/><stop offset="1" stop-color="#c09040"/></linearGradient></defs><path fill="url(#hg)" stroke="#1a0f0c" stroke-width="4" vector-effect="non-scaling-stroke" d="M-10 120C300 10 1100 10 1410 120V240H-10Z"/></svg>
 </section>

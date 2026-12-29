@@ -1263,6 +1263,11 @@ html.p-end .choose::before{top:16px}
 /* ワンダフルデーも数字を大きくして、条件とボタンに近づける */
 @media(min-width:761px){html.p-wd .way.wonder .huge{font-size:58px;margin:18px 0 0}html.p-wd .way.wonder .huge b{font-size:212px}.way.wonder .cond{margin-top:4px}.way.wonder .go-btn{margin-top:12px}}
 @media(max-width:760px){.way.wonder .huge{margin:14px 0 0}.way.wonder .cond{margin-top:10px}.way.wonder .go-btn{margin-top:12px}}
+/* 梅の枝先は画面の端で切る（箱は画面内のまま絵だけずらすので横にはみ出さない） */
+.choose::before,.naire::before{background-position:18px 0}
+@media(max-width:760px){.choose::before,.naire::before{background-position:10px 0}}
+.choice .top h3,.flow-steps h3{margin-top:0}.choice .top{padding-top:15px;padding-bottom:15px}
+@media(max-width:760px){.choice .top{padding-top:11px;padding-bottom:11px}}
 </style>
 </head>
 <body>
@@ -1367,18 +1372,17 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
 <section class="choose" id="choose">
   <div class="shead"><h2>新年の乾杯は、<br class="sp-br">うまいお酒で。</h2><p>贈る相手に合わせて選べるギフトを中心に、<br class="pc-br">普段のお酒までそろえました。</p></div>
   <div class="choices">
-    <a class="choice" href="#original"><div class="top"><span class="number">01</span><h3>お店で組んだ、<br>オリジナルギフト</h3></div><img src="img/fukubukuro30.jpg" alt="" loading="lazy"><p>ビールも日本酒も、当店が選んだ飲み比べ。</p><span class="linktext">オリジナルを見る</span></a>
-    <a class="choice" href="#naire"><div class="top"><span class="number">02</span><h3>世界にひとつの、<br>名入れのお酒</h3></div><img src="img/na-kaku.jpg" alt="" loading="lazy"><p>お名前や写真を入れて、特別な一本に。</p><span class="linktext">名入れを見る</span></a>
-    <a class="choice" href="#pickup"><div class="top"><span class="number">03</span><h3>安心の定番、<br>メーカーギフト</h3></div><img src="img/ye3d.jpg" alt="" loading="lazy"><p>サントリー・アサヒ・キリン・サッポロから。</p><span class="linktext">メーカーギフトを見る</span></a>
-    <a class="choice" href="#eto"><div class="top"><span class="number">04</span><h3>お正月らしく、<br>干支デザイン缶</h3></div><img src="img/item-bpck3s.png" alt="" loading="lazy"><p>2027年「未」の缶で、お年賀の手土産にも。</p><span class="linktext">干支デザインを見る</span></a>
-    <a class="choice" href="#daily"><div class="top"><span class="number">05</span><h3>自分に、家族に。<br>普段のお酒</h3></div><img src="img/cs-superdry.jpg" alt="" loading="lazy"><p>いつもの一杯も、<span class="not-end">ケースでまとめて<span class="not-gold">5</span><span class="only-gold">7</span>倍。</span><span class="only-end">ケースでまとめて。</span></p><span class="linktext">普段のお酒を見る</span></a>
+    <a class="choice" href="#original"><div class="top"><h3>お店で組んだ、<br>オリジナルギフト</h3></div><img src="img/fukubukuro30.jpg" alt="" loading="lazy"><p>ビールも日本酒も、当店が選んだ飲み比べ。</p><span class="linktext">オリジナルを見る</span></a>
+    <a class="choice" href="#naire"><div class="top"><h3>世界にひとつの、<br>名入れのお酒</h3></div><img src="img/na-kaku.jpg" alt="" loading="lazy"><p>お名前や写真を入れて、特別な一本に。</p><span class="linktext">名入れを見る</span></a>
+    <a class="choice" href="#pickup"><div class="top"><h3>安心の定番、<br>メーカーギフト</h3></div><img src="img/ye3d.jpg" alt="" loading="lazy"><p>サントリー・アサヒ・キリン・サッポロから。</p><span class="linktext">メーカーギフトを見る</span></a>
+    <a class="choice" href="#eto"><div class="top"><h3>お正月らしく、<br>干支デザイン缶</h3></div><img src="img/item-bpck3s.png" alt="" loading="lazy"><p>2027年「未」の缶で、お年賀の手土産にも。</p><span class="linktext">干支デザインを見る</span></a>
+    <a class="choice" href="#daily"><div class="top"><h3>自分に、家族に。<br>普段のお酒</h3></div><img src="img/cs-superdry.jpg" alt="" loading="lazy"><p>いつもの一杯も、<span class="not-end">ケースでまとめて<span class="not-gold">5</span><span class="only-gold">7</span>倍。</span><span class="only-end">ケースでまとめて。</span></p><span class="linktext">普段のお酒を見る</span></a>
   </div>
 </section>
 <section class="original" id="original">
   <div class="original-inner">
     <div class="shead"><h2>ドリームクラフトの<br>オリジナルギフト</h2><p>お店で組んだ飲み比べセット。<br class="sp-br">ビールはもちろん、<br class="pc-br">ノンアル・ハイボール・ウイスキー・日本酒まで。</p></div>
     <div class="pickup-inner opick"><div class="pickup">
-      <span class="no" aria-hidden="true">01</span>
       <span class="ribbon">全部ちがう30種が届く</span>
       <a class="ph photo" href="https://item.rakuten.co.jp/d-craft/2101900000423/" target="_blank" rel="noopener"><img src="img/fukubukuro30.jpg" width="600" height="600" alt="ビール祭り福袋 30種セット 30種" loading="lazy"></a>
       <div>
@@ -1393,7 +1397,6 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
       </div>
     </div>
     <div class="pickup rev">
-      <span class="no" aria-hidden="true">02</span>
       <span class="ribbon">限定醸造入りの究極15種</span>
       <a class="ph photo" href="https://item.rakuten.co.jp/d-craft/2101900000171/" target="_blank" rel="noopener"><img src="img/gft-g.jpg" width="600" height="600" alt="究極15種 ビールセット Gセット" loading="lazy"></a>
       <div>
@@ -1439,7 +1442,6 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
   <div class="pickup-inner">
     <div class="shead"><h2>迷ったら定番、<br>メーカーギフト</h2><img src="img/hitsuji-beer.webp" width="900" height="768" alt="" loading="lazy"><p>まずはサントリー・アサヒ・サッポロ・キリンから、<br class="pc-br">イチオシを1つずつ。</p></div>
     <div class="pickup">
-      <span class="no" aria-hidden="true">01</span>
       <span class="ribbon">迷ったら、まずこのセット</span>
       <a class="ph" href="https://item.rakuten.co.jp/d-craft/4901777297517/" target="_blank" rel="noopener"><img src="img/item-vm3s.png" width="587" height="377" alt="プレモル 5種セット VM3S" loading="lazy"></a>
       <div>
@@ -1454,7 +1456,6 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
       </div>
     </div>
     <div class="pickup rev">
-      <span class="no" aria-hidden="true">02</span>
       <span class="ribbon">アサヒの人気5種を飲み比べ</span>
       <a class="ph photo" href="https://item.rakuten.co.jp/d-craft/4901004045874/" target="_blank" rel="noopener"><img src="img/avg3.jpg" width="600" height="600" alt="アサヒビール 5種セット AVG-3" loading="lazy"></a>
       <div>
@@ -1469,7 +1470,6 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
       </div>
     </div>
     <div class="pickup">
-      <span class="no" aria-hidden="true">03</span>
       <span class="ribbon">EC限定、ヱビスを5種で</span>
       <a class="ph photo" href="https://item.rakuten.co.jp/d-craft/4901880897581-ec/" target="_blank" rel="noopener"><img src="img/yev3dec.jpg" width="600" height="600" alt="ヱビス 5種セット（EC限定） YEV3DEC" loading="lazy"></a>
       <div>
@@ -1484,7 +1484,6 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
       </div>
     </div>
     <div class="pickup rev">
-      <span class="no" aria-hidden="true">04</span>
       <span class="ribbon">一番搾りを3つの味で</span>
       <a class="ph photo" href="https://item.rakuten.co.jp/d-craft/4901411089706/" target="_blank" rel="noopener"><img src="img/k-ipf3.jpg" width="600" height="600" alt="キリン 一番搾り 3種飲み比べセット K-IPF3" loading="lazy"></a>
       <div>
@@ -1588,9 +1587,9 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
   <div class="flow-inner">
     <div class="shead"><h2>ご注文の流れ</h2></div>
     <ol class="flow-steps">
-      <li class="not-end"><span class="no">01</span><h3>エントリーする</h3><p>ポイントアップは、エントリーが必要です。お買い物の前にお済ませください。</p></li>
-      <li><span class="no">02</span><h3>お酒を選ぶ</h3><p>オリジナル、名入れ、メーカーギフト、普段のお酒。商品ページからご注文ください。</p></li>
-      <li><span class="no">03</span><h3>のしとお届け日を指定</h3><p>贈り物なら、商品ページの選択肢からのしをお選びください。お届け日も指定できます。</p></li>
+      <li class="not-end"><h3>エントリーする</h3><p>ポイントアップは、エントリーが必要です。お買い物の前にお済ませください。</p></li>
+      <li><h3>お酒を選ぶ</h3><p>オリジナル、名入れ、メーカーギフト、普段のお酒。商品ページからご注文ください。</p></li>
+      <li><h3>のしとお届け日を指定</h3><p>贈り物なら、商品ページの選択肢からのしをお選びください。お届け日も指定できます。</p></li>
     </ol>
     <div class="corp">
       <div><b>会社・団体でまとめてご注文の方へ</b><p>複数のお届け先・大口のご注文も、お気軽にご相談ください。</p></div>

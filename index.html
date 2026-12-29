@@ -7,11 +7,16 @@
 <title>新春ポイントアップ祭 2027｜エントリーで店内全品ポイント5倍｜ドリームクラフト＆ビッグボス</title>
 <meta name="description" content="ドリームクラフト＆ビッグボスの新春特集。2027年1月1日10:00から2月1日9:59まで、エントリーで店内全品ポイント5倍。お店オリジナルの飲み比べギフト、名入れのお酒、メーカーのビールギフトから、普段のビールまでそろえました。">
 <script>
-/* 期間の切り替え（日本時間）：fes=新春ポイントアップ祭（1/3 23:59まで）→ after=ポイント5倍（2/1 9:59まで）→ end=終了後
+/* 期間の切り替え（日本時間）
+   gold＝1/1 9:59まで（店内7倍・ポイントアップ祭・ワンダフルデーが重なる） wd＝1/1 23:59まで（ワンダフルデー）
+   fes＝1/3 23:59まで（新春ポイントアップ祭） after＝2/1 9:59まで（ポイント5倍） end＝終了後
    確認用：URLの末尾に ?t=2027-01-05T12:00 を付けると、その日時の表示になる */
-(function(){var q=/[?&]t=([\d\-T:]+)/.exec(location.search),n=q?Date.parse(q[1]+':00+09:00'):Date.now();
-var p=n<Date.parse('2027-01-04T00:00:00+09:00')?'fes':n<Date.parse('2027-02-01T10:00:00+09:00')?'after':'end';
-document.documentElement.classList.add('js','p-'+p)})();
+(function(){var q=/[?&]t=([\d\-T:]+)/.exec(location.search),n=q?Date.parse(q[1]+':00+09:00'):Date.now(),
+e=['2027-01-01T10:00','2027-01-02T00:00','2027-01-04T00:00','2027-02-01T10:00'].map(function(d){return Date.parse(d+':00+09:00')}),
+c=n<e[0]?['p-fes','p-wd','p-gold']:n<e[1]?['p-fes','p-wd']:n<e[2]?['p-fes']:n<e[3]?['p-after']:['p-end'],k=document.documentElement.classList;
+k.add('js');c.forEach(function(x){k.add(x)});
+/* 開いたままでも、切り替わりの時刻に読み込み直す */
+if(!q)e.forEach(function(x){var w=x-n;if(w>0&&w<864e5)setTimeout(function(){location.reload()},w+1500)})})();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700;800&family=Noto+Sans+JP:wght@500;700;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23c4161e'/%3E%3Ccircle cx='20' cy='20' r='11' fill='%23dcb255'/%3E%3C/svg%3E">
@@ -1196,9 +1201,63 @@ header{background:#fbf3e0}
 .pickup-sec .shead img{margin-bottom:-52px;z-index:3}.toast{bottom:92px}
 @media(max-width:760px){.pickup-sec .shead img{width:122px;margin-bottom:0}.pickup-sec .shead h2{font-size:min(7.3vw,31px);white-space:nowrap}.toast{bottom:52px}}
 @media(max-width:760px){.go-btn{font-size:min(4.3vw,18px)!important;white-space:nowrap;letter-spacing:0}}
+/* 元日の0:00〜9:59（gold）・ワンダフルデー（wd） */
+html:not(.p-gold) .only-gold,html.p-gold .not-gold,html:not(.p-wd) .only-wd,html.p-wd .not-wd{display:none!important}
+html.p-wd .ways{grid-template-columns:1fr 1.42fr 1fr}html.p-wd:not(.p-gold) .ways{grid-template-columns:1.42fr 1fr 1fr}
+html.p-wd .way{padding:28px 22px 26px}html.p-wd .way h3{font-size:26px}html.p-wd .huge b{font-size:176px}html.p-wd .huge{font-size:48px}
+html.p-wd .go-btn{font-size:18px;padding:10px 8px}
+.way.wonder{background:#fbf0d2}.way.wonder .huge{color:#a8781f;margin-bottom:0}.way .cond{font-size:14px;font-weight:700;text-align:center;line-height:1.5}
+.ten{margin:18px 0 0;font-size:17px;font-weight:900;line-height:1.6;color:#bd141c}
+.hero h1 .mx{display:block;font-size:66px;line-height:1.15}
+html.p-gold .hero h1 .pre{font-size:44px;color:#f2d58a}html.p-gold .hero h1 .big b{font-size:224px}
+html.p-gold .hero h1 .big{font-size:84px}
+.gold-entry{display:block;width:500px;margin:18px 0 0 5px;padding:12px 16px 14px;background:#fbf3e0;color:#2a1613;border:2px solid #dcb255;outline:1px solid #dcb255;outline-offset:4px;border-radius:4px;text-decoration:none;line-height:1.3}
+.gold-entry:hover{background:#fff;opacity:1}
+.gold-entry .lead{display:block;font-size:16px;font-weight:900;text-align:center}.gold-entry .lead b{font-weight:700;font-size:18px}
+.gold-entry .row{display:grid;grid-template-columns:1fr 1.25fr 1fr;margin:6px 0 8px;text-align:center;font-weight:900;color:#bd141c;font-size:18px}
+.gold-entry .row > span + span{border-left:1px solid #c39c4b}
+.gold-entry .row i{display:block;font-style:normal;font-size:13px;color:#2a1613}.gold-entry .row small{font-size:13px}
+.gold-entry .row b{font-family:var(--num);font-weight:700;font-size:44px;line-height:1}
+.gold-entry .g{display:block;text-align:center;background:#bd141c;color:#fff;border-radius:4px;padding:8px;font-size:18px;font-weight:900}
+.gold-entry .g::after{content:"";display:inline-block;width:.45em;height:.45em;border-top:3px solid;border-right:3px solid;transform:rotate(45deg);margin-left:.5em;vertical-align:.12em}
+@media(max-width:760px){
+ html.p-wd .ways,html.p-wd:not(.p-gold) .ways{grid-template-columns:1fr}
+ html.p-wd .way{padding:22px 16px 24px}html.p-wd .huge b{font-size:min(42vw,170px)}
+ .hero h1 .mx{font-size:min(14.6vw,66px)}
+ html.p-gold .hero h1 .pre{font-size:min(9.4vw,42px)}html.p-gold .hero h1 .big b{font-size:min(50vw,225px)}html.p-gold .hero h1 .big{font-size:min(19vw,86px)}
+ .gold-entry{width:calc(100% - 10px);margin:14px 5px 0;padding:10px 8px 12px}
+ .gold-entry .lead{font-size:min(3.8vw,17px)}.gold-entry .lead b{font-size:min(4.2vw,19px)}
+ .gold-entry .row{font-size:15px}.gold-entry .row i{font-size:min(3.1vw,14px);letter-spacing:-.02em}.gold-entry .row small{font-size:11px}.gold-entry .row b{font-size:min(10.5vw,46px)}
+ .ten{font-size:15.5px}
+}
+.gold-entry .c{display:block;margin-top:7px;font-size:12.5px;font-weight:500;text-align:center;line-height:1.4}
+html.p-gold .hero h1 .big b{font-size:212px}.gold-entry{margin-top:14px}
+@media(min-width:761px){html.p-wd:not(.p-gold) .ways{grid-template-columns:1.2fr 1.12fr 1fr}html.p-wd:not(.p-gold) .way{padding:28px 18px 26px}html.p-wd:not(.p-gold) .way .when{font-size:14px;white-space:nowrap}html.p-wd:not(.p-gold) .way .when b{font-size:18px}html.p-wd .way .num{white-space:nowrap;font-size:14px}}
+@media(max-width:760px){.gold-entry .c{font-size:min(2.85vw,12.5px);letter-spacing:-.02em}html.p-gold .hero h1 .big b{font-size:min(48vw,216px)}}
 </style>
 </head>
 <body>
+<!-- 確認用バー：GOLD納品用には入らない -->
+<style>
+.pv-bar{background:#fff;color:#222;border-bottom:1px solid #ccc;padding:10px 16px 12px;font:600 13px/1.5 Jost,"Noto Sans JP",sans-serif;position:relative;z-index:50}
+.pv-bar p{margin:0 0 6px}.pv-tabs{display:flex;flex-wrap:wrap;gap:6px}
+.pv-tabs a{border:1px solid #999;border-radius:4px;padding:6px 12px;color:#222;text-decoration:none;background:#fff}
+.pv-tabs a.on{background:#222;color:#fff;border-color:#222}
+.pv-url{display:flex;gap:6px;margin-top:8px}.pv-url input{flex:1;min-width:0;max-width:720px;height:36px;border:1px solid #bbb;border-radius:4px;padding:0 10px;font:500 13px Jost,sans-serif;color:#222;background:#f6f6f6}
+.pv-url button{flex:none;height:36px;padding:0 14px;border:0;border-radius:4px;background:#1d355f;color:#fff;font:700 13px "Noto Sans JP",sans-serif;cursor:pointer}
+@media(max-width:760px){.pv-tabs{display:grid;grid-template-columns:1fr 1fr}.pv-tabs a{padding:8px;text-align:center;font-size:12.5px}}
+</style>
+<div class="pv-bar"><p>確認用：期間ごとの表示（お客様には出ません）</p>
+<div class="pv-tabs"></div><div class="pv-url"><input readonly aria-label="この期間の確認用URL"><button type="button">URLをコピー</button></div></div>
+<script>
+(function(){var L=[['1/1 0:00〜9:59','2027-01-01T08:00','p-gold'],['1/1 10:00〜23:59','2027-01-01T12:00','p-wd'],['1/2〜1/3','2027-01-02T12:00','p-fes'],['1/4〜2/1 9:59','2027-01-05T12:00','p-after'],['2/1 10:00以降','2027-02-03T12:00','p-end']],
+k=document.documentElement.classList,b=document.querySelector('.pv-bar'),t=b.querySelector('.pv-tabs'),i=b.querySelector('input'),c=b.querySelector('button'),base=location.href.split(/[?#]/)[0],done=false;
+L.forEach(function(x){var a=document.createElement('a');a.href=base+'?t='+x[1];a.textContent=x[0];if(!done&&k.contains(x[2])){a.className='on';i.value=a.href;done=true}t.appendChild(a)});
+i.onclick=function(){i.select()};
+c.onclick=function(){i.select();var ok=function(){c.textContent='コピーしました';setTimeout(function(){c.textContent='URLをコピー'},1600)};
+if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function(){document.execCommand('copy')&&ok()});else if(document.execCommand('copy'))ok()}})();
+</script>
+
 <script>
 /* PC：ヘッダーとFVの拡大率 = 画面の横幅 ÷ 1400px（スマホは使わない） */
 (function(){var r=document.documentElement;function fit(){r.style.setProperty('--s',matchMedia('(min-width:761px)').matches?r.clientWidth/1400:1)}fit();addEventListener('resize',fit);addEventListener('DOMContentLoaded',fit);addEventListener('load',fit);if('ResizeObserver' in window)new ResizeObserver(fit).observe(r)})();
@@ -1212,10 +1271,12 @@ header{background:#fbf3e0}
     <picture class="hero-pic"><source media="(max-width:760px)" srcset="img/fv-sp.webp" width="1100" height="904"><img src="img/fv-pc.webp" width="2100" height="960" alt="ベレー帽とサングラスの羊がビールを掲げているイラスト" fetchpriority="high"></picture>
     <canvas class="fx" aria-hidden="true"></canvas>
     <div class="hero-copy">
-      <h1 class="only-fes"><span class="r1">新春<i><em>3日間限定</em><b>1.1</b>（金）0:00から<br><b>1.3</b>（日）23:59まで</i></span>ポイント<br>アップ祭</h1>
+      <h1 class="only-gold"><span class="pre">元日の朝9:59まで</span><span class="mx">ポイント最大</span><span class="big"><b>15</b>倍</span></h1>
+      <h1 class="only-fes not-gold"><span class="r1">新春<i><em>3日間限定</em><b>1.1</b>（金）0:00から<br><b>1.3</b>（日）23:59まで</i></span>ポイント<br>アップ祭</h1>
       <h1 class="only-after"><span class="pre">2月1日まで、店内全品</span>ポイント<span class="big"><b>5</b>倍</span></h1>
       <h1 class="only-end"><span class="r1">新春</span>お酒の<br>ギフト特集</h1>
-      <a class="hero-entry not-end" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener"><span class="x"><b>5</b>倍</span><span class="a"><span class="only-fes">さらに店内全品<br>エントリーでポイント</span><span class="only-after">ご購入の前に、まずはこちら</span></span><span class="d"><b>1.1</b>（金）<b>10:00</b>〜<b>2.1</b>（月）<b>9:59</b></span><span class="g">エントリーする</span></a>
+      <a class="gold-entry only-gold" href="#point"><span class="lead"><b>1.1</b>（金）<b>0:00</b>〜<b>9:59</b> 3つが重なる10時間</span><span class="row"><span><i>店内全品</i><b>7</b>倍</span><span><i>ポイントアップ祭</i><small>最大</small><b>7</b>倍</span><span><i>ワンダフルデー</i><b>3</b>倍</span></span><span class="g">3つのエントリーをする</span><span class="c">※15倍は合計45,000円（税込）以上のお買い物の場合。<br class="sp-br">獲得上限があります</span></a>
+      <a class="hero-entry not-end not-gold" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener"><span class="x"><b>5</b>倍</span><span class="a"><span class="only-fes">さらに店内全品<br>エントリーでポイント</span><span class="only-after">ご購入の前に、まずはこちら</span></span><span class="d"><b>1.1</b>（金）<b>10:00</b>〜<b>2.1</b>（月）<b>9:59</b></span><span class="g">エントリーする</span></a>
     </div>
   </div>
 </section>
@@ -1226,29 +1287,50 @@ header{background:#fbf3e0}
 <section class="point not-end" id="point">
   <div class="point-inner">
     <div class="point-head">
-      <div class="only-fes"><h2>エントリーは2つ。<br>お買い物の前に、忘れずに。</h2><p>楽天市場のお祭りと、当店の5倍。<br class="sp-br">どちらもエントリーが必要です。</p></div>
+      <div class="only-gold"><h2>エントリーは3つ。<br>朝9:59までが、いちばんお得。</h2><p>元日の10時間だけ、3つのポイントアップが重なります。<br class="sp-br">お買い物の前に、すべてエントリーを。</p></div>
+      <div class="only-wd not-gold"><h2>元日のエントリーは3つ。<br>お買い物の前に、忘れずに。</h2><p>今日だけ、ワンダフルデーも同時開催。<br class="sp-br">どれもエントリーが必要です。</p></div>
+      <div class="only-fes not-wd"><h2>エントリーは2つ。<br>お買い物の前に、忘れずに。</h2><p>楽天市場のお祭りと、当店の5倍。<br class="sp-br">どちらもエントリーが必要です。</p></div>
       <div class="only-after"><h2>エントリーで、<br>店内全品ポイント5倍。</h2><p>2月1日（月）9:59まで。<br class="sp-br">まとめ買いにも、贈り物にも。</p></div>
       <img class="point-sheep" src="img/hitsuji-suwari.webp" width="620" height="619" alt="">
     </div>
     <div class="ways">
+      <div class="way five only-gold">
+        <p class="num">エントリー 1｜朝9:59まで</p>
+        <h3>店内全品ポイント</h3>
+        <p class="when"><b>1.1</b>（金）<b>9:59</b>まで</p>
+        <p class="huge"><b>7</b>倍</p>
+        <a class="go-btn" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202612017x" target="_blank" rel="noopener">7倍にエントリー</a>
+      </div>
       <div class="way only-fes">
-        <p class="num">エントリー 1｜楽天市場の3日間</p>
+        <p class="num">エントリー <span class="only-gold">2</span><span class="not-gold">1</span>｜楽天市場の3日間</p>
         <h3>新春ポイントアップ祭</h3>
         <p class="when"><b>1.1</b>（金）<b>0:00</b>〜<b>1.3</b>（日）<b>23:59</b></p>
         <ol class="steps"><li><span class="bar"><b>2</b>倍</span><i>5,000円</i>以上</li><li><span class="bar"><b>3</b>倍</span><i>10,000円</i>以上</li><li><span class="bar"><b>5</b>倍</span><i>30,000円</i>以上</li><li><span class="bar"><b>7</b>倍</span><i>45,000円</i>以上</li></ol>
         <a class="go-btn" href="https://event.rakuten.co.jp/newyear/campaign/pointup/" target="_blank" rel="noopener">ポイントアップ祭にエントリー</a>
       </div>
-      <div class="way five">
+      <div class="way five not-gold">
         <p class="num only-fes">エントリー 2｜ドリームクラフトの1ヶ月</p>
         <h3>店内全品ポイント</h3>
         <p class="when"><b>1.1</b>（金）<b>10:00</b>〜<b>2.1</b>（月）<b>9:59</b></p>
         <p class="huge"><b>5</b>倍</p>
         <a class="go-btn" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener">5倍にエントリー</a>
       </div>
+      <div class="way wonder only-wd">
+        <p class="num">エントリー 3｜元日だけ</p>
+        <h3>ワンダフルデー</h3>
+        <p class="when"><b>1.1</b>（金）<b>0:00</b>〜<b>23:59</b></p>
+        <p class="huge"><b>3</b>倍</p>
+        <p class="cond">合計3,000円（税込）以上のお買い物</p>
+        <a class="go-btn" href="https://event.rakuten.co.jp/newyear/campaign/wonderful/" target="_blank" rel="noopener">3倍にエントリー</a>
+      </div>
     </div>
+    <p class="ten only-gold">10:00からの店内全品ポイントは5倍に変わります。<br class="sp-br">5倍には、あらためてエントリーが必要です。</p>
     <ul class="point-notes">
+      <li class="only-gold">※最大15倍：通常ポイント1倍に、店内全品7倍（+6倍）、新春ポイントアップ祭（45,000円以上で+6倍）、ワンダフルデー（+2倍）の特典を合わせた倍率です。すべてにエントリーが必要で、それぞれ獲得上限があります。</li>
+      <li class="only-gold">※店内全品ポイント7倍：獲得上限は10,000ポイント（期間限定）、特典ポイントは2027年2月18日頃に進呈予定です。予約購入・定期購入などは対象外です。</li>
+      <li class="only-wd">※ワンダフルデー：1月1日のお買い物合計3,000円（税込）以上が対象です。エントリー前のお買い物は対象になりません。獲得上限は1,000ポイント（期間限定）です。</li>
       <li class="only-fes">※新春ポイントアップ祭：期間中の楽天市場でのお買い物合計金額（税込・送料別・クーポン適用後）に応じた倍率です。エントリー前のお買い物は対象になりません。獲得上限は5,000ポイント（期間限定）、特典ポイントは2027年2月15日頃に付与予定です。</li>
-      <li>※店内全品ポイント5倍：獲得上限は3,000ポイント（期間限定）、特典ポイントは2027年3月18日頃に進呈予定です。予約購入・定期購入などは対象外です。</li>
+      <li class="not-gold">※店内全品ポイント5倍：獲得上限は3,000ポイント（期間限定）、特典ポイントは2027年3月18日頃に進呈予定です。予約購入・定期購入などは対象外です。</li>
       <li>※特典ポイントは、購入画面の獲得予定ポイントには表示されません。倍率には通常ポイント1倍を含みます。くわしくは各エントリーページをご確認ください。</li>
     </ul>
   </div>
@@ -1260,7 +1342,7 @@ header{background:#fbf3e0}
     <a class="choice" href="#naire"><div class="top"><span class="number">02</span><h3>世界にひとつの、<br>名入れのお酒</h3></div><img src="img/na-kaku.jpg" alt="" loading="lazy"><p>お名前や写真を入れて、特別な一本に。</p><span class="linktext">名入れを見る</span></a>
     <a class="choice" href="#pickup"><div class="top"><span class="number">03</span><h3>安心の定番、<br>メーカーギフト</h3></div><img src="img/ye3d.jpg" alt="" loading="lazy"><p>サントリー・アサヒ・キリン・サッポロから。</p><span class="linktext">メーカーギフトを見る</span></a>
     <a class="choice" href="#eto"><div class="top"><span class="number">04</span><h3>お正月らしく、<br>干支デザイン缶</h3></div><img src="img/item-bpck3s.png" alt="" loading="lazy"><p>2027年「未」の缶で、お年賀の手土産にも。</p><span class="linktext">干支デザインを見る</span></a>
-    <a class="choice" href="#daily"><div class="top"><span class="number">05</span><h3>自分に、家族に。<br>普段のお酒</h3></div><img src="img/cs-superdry.jpg" alt="" loading="lazy"><p>いつもの一杯も、<span class="not-end">ケースでまとめて5倍。</span><span class="only-end">ケースでまとめて。</span></p><span class="linktext">普段のお酒を見る</span></a>
+    <a class="choice" href="#daily"><div class="top"><span class="number">05</span><h3>自分に、家族に。<br>普段のお酒</h3></div><img src="img/cs-superdry.jpg" alt="" loading="lazy"><p>いつもの一杯も、<span class="not-end">ケースでまとめて<span class="not-gold">5</span><span class="only-gold">7</span>倍。</span><span class="only-end">ケースでまとめて。</span></p><span class="linktext">普段のお酒を見る</span></a>
   </div>
 </section>
 <section class="original" id="original">
@@ -1277,7 +1359,7 @@ header{background:#fbf3e0}
         <ul><li>30種・30本</li><li>4大メーカーの定番から、よなよなエールなどのクラフトビールまで</li></ul>
         <p class="note">いつもの銘柄も、はじめて飲む銘柄も、1本ずつ全部ちがう30種。お正月の集まりで並べて選ぶのも楽しい、新年らしい福袋です。</p>
         <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>新年会の手土産に、これ一箱。みんなで選びながら乾杯できますよ。</p></div>
-        <p class="price"><span class="p5 not-end">エントリーでポイント<b>5</b>倍</span></p>
+        <p class="price"><span class="p5 not-end">エントリーでポイント<b><span class="not-gold">5</span><span class="only-gold">7</span></b>倍</span></p>
         <div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2101900000423/" target="_blank" rel="noopener">価格・詳細を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10023755&amp;itype=1" target="_blank" rel="noopener" aria-label="ビール祭り福袋 30種セット 30種をお気に入りに登録" title="お気に入りに登録"></a></div>
       </div>
     </div>
@@ -1292,7 +1374,7 @@ header{background:#fbf3e0}
         <ul><li>350ml × 15缶</li><li>マスターズドリーム 水泉動・干支デザイン缶・オリオンビールなど15種</li></ul>
         <p class="note">4大メーカーのプレミアムビールに、限定醸造の水泉動や干支デザイン缶、オリオンビールまで。ドリームクラフトが選んだ15種を一箱に詰めました。</p>
         <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>お店で組んだ自慢のセットです。ビール好きの方に贈れば、きっと話が弾みますよ。</p></div>
-        <p class="price"><span class="p5 not-end">エントリーでポイント<b>5</b>倍</span></p>
+        <p class="price"><span class="p5 not-end">エントリーでポイント<b><span class="not-gold">5</span><span class="only-gold">7</span></b>倍</span></p>
         <div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2101900000171/" target="_blank" rel="noopener">価格・詳細を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10008901&amp;itype=1" target="_blank" rel="noopener" aria-label="究極15種 ビールセット Gセットをお気に入りに登録" title="お気に入りに登録"></a></div>
       </div>
     </div>
@@ -1338,7 +1420,7 @@ header{background:#fbf3e0}
         <ul><li>350ml × 11缶</li><li>プレモル4・香るエール3・黒2・マスターズドリーム1・水泉動1</li></ul>
         <p class="note">定番のプレモルから香るエール、黒、マスターズドリーム、冬限定の水泉動まで。5つの味を少しずつ楽しめます。</p>
         <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>5種類の飲み比べは、開けたときの楽しさが段違い。どなたに贈っても外さない、イチオシです。</p></div>
-        <p class="price"><span class="p5 not-end">エントリーでポイント<b>5</b>倍</span></p>
+        <p class="price"><span class="p5 not-end">エントリーでポイント<b><span class="not-gold">5</span><span class="only-gold">7</span></b>倍</span></p>
         <div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/4901777297517/" target="_blank" rel="noopener">価格・詳細を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10004842&amp;itype=1" target="_blank" rel="noopener" aria-label="プレモル 5種セット VM3Sをお気に入りに登録" title="お気に入りに登録"></a></div>
       </div>
     </div>
@@ -1353,7 +1435,7 @@ header{background:#fbf3e0}
         <ul><li>12缶（350ml・340ml・500ml）</li><li>スーパードライ4（350ml2・500ml2）・ジョッキ缶2・クリスタル2・マルエフ2・アサヒゴールド2</li></ul>
         <p class="note">定番のスーパードライに、泡が楽しい生ジョッキ缶、すっきりしたクリスタル、まろやかなマルエフ、アサヒゴールド。アサヒの人気の味を一箱で飲み比べられます。</p>
         <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>スーパードライ好きの方にも、いろいろ試したい方にも。5種類あるので、開けてから選ぶ楽しさがあります。</p></div>
-        <p class="price"><span class="p5 not-end">エントリーでポイント<b>5</b>倍</span></p>
+        <p class="price"><span class="p5 not-end">エントリーでポイント<b><span class="not-gold">5</span><span class="only-gold">7</span></b>倍</span></p>
         <div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/4901004045874/" target="_blank" rel="noopener">価格・詳細を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10010716&amp;itype=1" target="_blank" rel="noopener" aria-label="アサヒビール 5種セット AVG-3をお気に入りに登録" title="お気に入りに登録"></a></div>
       </div>
     </div>
@@ -1368,7 +1450,7 @@ header{background:#fbf3e0}
         <ul><li>350ml × 11缶</li><li>ヱビス2・プレミアムエール2・プレミアムブラック2・星月夜2・麦紡ぐ3</li></ul>
         <p class="note">定番のヱビスに、華やかなプレミアムエール、深いコクのプレミアムブラック、星月夜、麦紡ぐ。ヱビスの魅力を一箱で味わえます。</p>
         <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>目上の方への贈り物なら、やっぱりヱビス。5種の飲み比べで、特別感もしっかり伝わります。</p></div>
-        <p class="price"><span class="p5 not-end">エントリーでポイント<b>5</b>倍</span></p>
+        <p class="price"><span class="p5 not-end">エントリーでポイント<b><span class="not-gold">5</span><span class="only-gold">7</span></b>倍</span></p>
         <div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/4901880897581-ec/" target="_blank" rel="noopener">価格・詳細を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10014955&amp;itype=1" target="_blank" rel="noopener" aria-label="ヱビス 5種セット（EC限定） YEV3DECをお気に入りに登録" title="お気に入りに登録"></a></div>
       </div>
     </div>
@@ -1383,7 +1465,7 @@ header{background:#fbf3e0}
         <ul><li>350ml × 10缶・500ml × 2缶</li><li>一番搾り6・黒生3・プレミアム3</li></ul>
         <p class="note">いつもの一番搾りに、黒生とプレミアムを加えた3種のセット。麦のうまみの違いを飲み比べられます。</p>
         <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>一番搾り好きの方には、この3種セット。いつもの味と、ちょっと贅沢な味を一緒に楽しめます。</p></div>
-        <p class="price"><span class="p5 not-end">エントリーでポイント<b>5</b>倍</span></p>
+        <p class="price"><span class="p5 not-end">エントリーでポイント<b><span class="not-gold">5</span><span class="only-gold">7</span></b>倍</span></p>
         <div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/4901411089706/" target="_blank" rel="noopener">価格・詳細を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10022468&amp;itype=1" target="_blank" rel="noopener" aria-label="キリン 一番搾り 3種飲み比べセット K-IPF3をお気に入りに登録" title="お気に入りに登録"></a></div>
       </div>
     </div>
@@ -1439,7 +1521,7 @@ header{background:#fbf3e0}
 
 <section class="daily" id="daily">
   <div class="daily-inner">
-  <div class="shead"><img src="img/kagamimochi.webp" width="580" height="572" alt="" loading="lazy"><h2>お正月の食卓に。<br>普段のお酒も、ケースで</h2><p><span class="not-end">いつもの銘柄のまとめ買いにも、<br class="sp-br">エントリーでポイント5倍。</span><span class="only-end">いつもの銘柄を、まとめ買いで。</span></p></div>
+  <div class="shead"><img src="img/kagamimochi.webp" width="580" height="572" alt="" loading="lazy"><h2>お正月の食卓に。<br>普段のお酒も、ケースで</h2><p><span class="not-end">いつもの銘柄のまとめ買いにも、<br class="sp-br">エントリーでポイント<span class="not-gold">5</span><span class="only-gold">7</span>倍。</span><span class="only-end">いつもの銘柄を、まとめ買いで。</span></p></div>
   <div class="dgrid">
 <a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901004035400-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-superdry.jpg" width="600" height="600" alt="アサヒ スーパードライ 350ml 1ケース" loading="lazy"><small>アサヒ</small><b>スーパードライ</b><i>350ml × 24本</i></a>
 <a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901411175201-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-ichiban.jpg" width="600" height="600" alt="キリン 一番搾り 350ml 1ケース" loading="lazy"><small>キリン</small><b>一番搾り</b><i>350ml × 24本</i></a>
@@ -1501,7 +1583,7 @@ header{background:#fbf3e0}
   <p>20歳未満の者の飲酒は法律で禁止されています。20歳未満の方への酒類の販売はいたしません。</p>
   <a class="to-top" href="#top">特集ページのトップへ</a>
 </footer>
-<div class="floating"><span class="not-end">エントリーで店内全品5倍</span><a href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener" class="btn not-end">エントリーする</a><span class="only-end">新春 お酒のギフト特集</span><a href="#original" class="btn only-end">ギフトを選ぶ</a></div>
+<div class="floating"><span class="only-gold">朝9:59まで 最大15倍</span><span class="not-end not-gold">エントリーで店内全品5倍</span><a href="#point" class="btn only-gold">エントリーする</a><a href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener" class="btn not-end not-gold">エントリーする</a><span class="only-end">新春 お酒のギフト特集</span><a href="#original" class="btn only-end">ギフトを選ぶ</a></div>
 <script>/* 見出し：行末の「、。」」と行頭の「「」を半角分詰める */
 document.querySelectorAll('h2').forEach(h=>{
   h.innerHTML=h.innerHTML
@@ -1589,7 +1671,7 @@ function card(p,i){
     <h3>${p.name}</h3>
     <p class="spec">${p.id} ｜ ${p.spec}</p>
     <p class="inside">${p.inside}</p>
-    <p class="price"><span class="p5 not-end">エントリーでポイント<b>5</b>倍</span></p><p class="ship">本州送料無料</p></div>
+    <p class="price"><span class="p5 not-end">エントリーでポイント<b><span class="not-gold">5</span><span class="only-gold">7</span></b>倍</span></p><p class="ship">本州送料無料</p></div>
     <div class="btn-row"><a class="btn red buy" href="${link(p)}" target="_blank" rel="noopener"><span class="pc">価格・詳細を見る</span><span class="sp">価格を見る</span></a><a class="btn fav" href="${FAV(p.rid)}" target="_blank" rel="noopener" aria-label="${p.name} ${p.id}をお気に入りに登録" title="お気に入りに登録"></a></div>
   </article>`;
 }
@@ -1603,7 +1685,7 @@ document.querySelector('#orig-grid').innerHTML=originals.map(o=>`<article class=
     <h3>${o.name}</h3>
     <p class="spec">${o.id} ｜ ${o.spec}</p>
     <p class="inside">${o.inside}</p>
-    <p class="price"><span class="p5 not-end">エントリーでポイント<b>5</b>倍</span></p><p class="ship">${o.ship||'本州送料無料'}</p></div>
+    <p class="price"><span class="p5 not-end">エントリーでポイント<b><span class="not-gold">5</span><span class="only-gold">7</span></b>倍</span></p><p class="ship">${o.ship||'本州送料無料'}</p></div>
     <div class="btn-row"><a class="btn red buy" href="${ITEM+o.url}/" target="_blank" rel="noopener"><span class="pc">価格・詳細を見る</span><span class="sp">価格を見る</span></a><a class="btn fav" href="${FAV(o.rid)}" target="_blank" rel="noopener" aria-label="${o.name}をお気に入りに登録" title="お気に入りに登録"></a></div>
   </article>`).join('');
 /* オリジナルギフト：種類で絞り込み */

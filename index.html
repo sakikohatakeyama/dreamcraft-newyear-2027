@@ -1405,6 +1405,11 @@ h1,h2,.shead h2,.point-head h2,.feature h2,.eto h2,.closing h2,.pickup h3,.way h
 html .ways .way .num .etn,html.p-wd .ways .way .num .etn{font-size:15px}html.p-wd .ways .way .num{gap:9px}@media(min-width:1001px){html.p-wd .ways .way .num .es{font-size:25px}html.p-wd:not(.p-gold) .ways .way .num .es{font-size:23px}}
 .tq{margin-right:0}
 .fv img{display:block;width:100%;height:auto;max-width:none}
+/* 「エントリー 1」は枠の上端に、左右いっぱいの帯で */
+.ways .way{position:relative}
+html.p-fes .ways .way{padding-top:62px}
+html .ways .way .num .etn,html.p-wd .ways .way .num .etn{position:absolute;left:0;right:0;top:0;border-radius:0;font-size:18px;line-height:24px;padding:9px 8px 10px;text-align:center}
+@media(max-width:760px){html.p-fes .ways .way{padding-top:56px}html .ways .way .num .etn,html.p-wd .ways .way .num .etn{font-size:17px;padding:8px 8px 9px}}
 
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>

@@ -1369,6 +1369,35 @@ h1,h2,.shead h2,.point-head h2,.feature h2,.eto h2,.closing h2,.pickup h3,.way h
 /* エントリー枠：店内全品→ワンダフルデー→ポイントアップ祭（右端）の列幅。先頭の枠には区切り線を付けない */
 .way.five{border-left:0!important;border-top:0!important}
 @media(min-width:1001px){html.p-fes .ways{grid-template-columns:1fr 1.18fr}html.p-wd.p-gold .ways{grid-template-columns:1fr 1fr 1.42fr}html.p-wd:not(.p-gold) .ways{grid-template-columns:1.12fr 1fr 1.2fr}}
+/* ===== FV（Photoshop案の配置） ===== */
+.fv svg{display:block;width:100%;height:auto;overflow:visible;font-family:Jost,"Noto Sans JP",sans-serif;font-weight:700}
+.fv .go{fill:#f2d58a}.fv .wh{fill:#fff}.fv .nu{font-weight:600}.fv .ar{letter-spacing:.02em}
+.fv-btn{display:block;background:#fff;color:#bd141c;text-align:center;font-weight:700;text-decoration:none;border-radius:6px;letter-spacing:.05em;line-height:1.3}
+.fv-btn::after{content:"";display:inline-block;width:.42em;height:.42em;border-top:3px solid;border-right:3px solid;transform:rotate(45deg);margin-left:.55em;vertical-align:.13em}
+.fv-btn:hover{background:#f2d58a;opacity:1}
+.fv-note{margin:0;color:#fff;font-weight:500;line-height:1.5}
+.fv-tate{position:absolute;margin:0;writing-mode:vertical-rl;color:#fff;font-weight:700;white-space:nowrap;z-index:3}
+@media(min-width:761px){
+ .hero-copy{left:133px;top:104px;width:478px}
+ .fv-btn{margin-top:22px;padding:16px 10px;font-size:29px}
+ .fv-note{margin-top:11px;font-size:16px;letter-spacing:.03em;white-space:nowrap}
+ .fv-tate{right:78px;top:44px;font-size:26px;letter-spacing:.12em;line-height:50px}
+ html.p-end .hero-copy{top:112px}
+}
+@media(max-width:760px){
+ .hero-copy{max-width:430px}
+ .fv-btn{margin-top:18px;padding:13px 8px;font-size:min(5.8vw,26px)}
+ .fv-note{margin-top:9px;font-size:min(3.3vw,14px);text-align:center}
+ .fv-tate{right:4.6vw;bottom:33vw;font-size:4vw;letter-spacing:.08em;line-height:7.2vw}
+}
+/* エントリー枠：「エントリー 1」は小さなラベル、期間のことばを大きく */
+.ways .way .num{flex-direction:column;align-items:center;gap:9px;margin-bottom:2px}
+.ways .way .num .etn{display:inline-block;font-size:15px;font-weight:700;letter-spacing:.06em;line-height:1.3;background:#bd141c;color:#fff;border-radius:4px;padding:4px 13px 5px}
+.ways .way.five .num .etn{background:#f2d58a;color:#8c0f18}
+.ways .way .num .es{font-size:25px;font-weight:700;letter-spacing:.04em;line-height:1.3;color:#bd141c}
+.ways .way.five .num .es{color:#f2d58a}
+@media(min-width:1001px){html.p-wd .ways .way .num .es{font-size:23px}html.p-wd .ways .way h3{font-size:25px}}
+@media(max-width:760px){.ways .way .num .es{font-size:min(6vw,25px)}.ways .way .num .etn{font-size:14.5px}}
 
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
@@ -1408,16 +1437,19 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
     <picture class="hero-pic"><source media="(max-width:760px)" srcset="img/fv-sp.webp" width="1100" height="904"><img src="img/fv-pc.webp" width="2100" height="960" alt="ベレー帽とサングラスの羊がビールを掲げているイラスト" fetchpriority="high"></picture>
     <canvas class="fx" aria-hidden="true"></canvas>
     <div class="hero-copy">
-      <p class="catch not-end">お酒のギフトも、お得にGET</p>
-      <h1 class="only-gold"><span class="pre">元日の朝9:59まで</span><span class="mx">エントリーで<br class="sp-br">ポイント最大</span><span class="big"><b>9</b>倍</span></h1>
-      <h1 class="only-wd not-gold"><span class="pre">元日の23:59まで</span><span class="mx">エントリーで<br class="sp-br">ポイント最大</span><span class="big"><b class="n7">7</b>倍</span></h1>
-      <h1 class="only-fes not-wd"><span class="r1">新春<i><em>3日間限定</em><b>1.1</b><span class="wk">（金）</span>0:00から<br><b>1.3</b><span class="wk">（日）</span>23:59まで</i></span>ポイント<br>アップ祭</h1>
-      <h1 class="only-after"><span class="pre">2月1日まで、店内全品</span><span class="mx">エントリーで<br class="sp-br">ポイント</span><span class="big"><b>5</b>倍</span></h1>
+      <h1 class="fv only-gold" aria-label="元日の朝9:59まで エントリーでポイント最大9倍"><svg viewBox="0 0 478 330" aria-hidden="true"><defs><path id="arc9" d="M160.4 189A106.6 106.6 0 0 1 373.6 189"/></defs><text class="go" x="239" y="44" text-anchor="middle" font-size="56">元日の朝9:59まで</text><text class="go ar" font-size="28"><textPath href="#arc9" startOffset="46%" text-anchor="middle">エントリーで</textPath></text><text class="wh" x="0" y="231" font-size="39.5">ポイント</text><text class="wh" x="-2" y="318" font-size="81">最大</text><text class="go nu" x="266" y="325" text-anchor="middle" font-size="306">9</text><text class="wh" x="480" y="317" text-anchor="end" font-size="118">倍</text></svg></h1>
+      <h1 class="fv only-wd not-gold" aria-label="元日の23:59まで エントリーでポイント最大7倍"><svg viewBox="0 0 478 330" aria-hidden="true"><defs><path id="arc7" d="M150 106A331 331 0 0 1 382 106"/></defs><text class="go" x="239" y="44" text-anchor="middle" font-size="56">元日の23:59まで</text><text class="go ar" font-size="28"><textPath href="#arc7" startOffset="50%" text-anchor="middle">エントリーで</textPath></text><text class="wh" x="0" y="231" font-size="39.5">ポイント</text><text class="wh" x="-2" y="318" font-size="81">最大</text><text class="go nu" x="266" y="325" text-anchor="middle" font-size="306">7</text><text class="wh" x="480" y="317" text-anchor="end" font-size="118">倍</text></svg></h1>
+      <h1 class="fv only-fes not-wd" aria-label="新春ポイントアップ祭 店内全品エントリーでポイント5倍"><svg viewBox="0 0 478 330" aria-hidden="true"><defs><path id="arc5a" d="M150 106A331 331 0 0 1 382 106"/></defs><text class="go" x="239" y="44" text-anchor="middle" font-size="46">新春ポイントアップ祭</text><text class="go ar" font-size="28"><textPath href="#arc5a" startOffset="50%" text-anchor="middle">エントリーで</textPath></text><text class="wh" x="0" y="270" font-size="39.5">店内全品</text><text class="wh" x="-2" y="318" font-size="39.5">ポイント</text><text class="go nu" x="260" y="325" text-anchor="middle" font-size="306">5</text><text class="wh" x="480" y="317" text-anchor="end" font-size="118">倍</text></svg></h1>
+      <h1 class="fv only-after" aria-label="2月1日の朝9:59まで 店内全品エントリーでポイント5倍"><svg viewBox="0 0 478 330" aria-hidden="true"><defs><path id="arc5b" d="M150 106A331 331 0 0 1 382 106"/></defs><text class="go" x="239" y="44" text-anchor="middle" font-size="50">2月1日の朝9:59まで</text><text class="go ar" font-size="28"><textPath href="#arc5b" startOffset="50%" text-anchor="middle">エントリーで</textPath></text><text class="wh" x="0" y="270" font-size="39.5">店内全品</text><text class="wh" x="-2" y="318" font-size="39.5">ポイント</text><text class="go nu" x="260" y="325" text-anchor="middle" font-size="306">5</text><text class="wh" x="480" y="317" text-anchor="end" font-size="118">倍</text></svg></h1>
       <h1 class="only-end"><span class="r1">新春</span>お酒の<br>ギフト特集</h1>
-      <a class="gold-entry only-gold" href="#point"><span class="lead"><b>1.1</b><span class="wk">（金）</span><b>0:00</b>〜<b>9:59</b> 2つが重なる10時間</span><span class="row"><span><i>店内全品</i><b class="n7">7</b>倍</span><span><i>ワンダフルデー</i><b>3</b>倍</span></span><span class="pu"><b>新春ポイントアップ祭</b>お買い物合計金額に応じてさらにポイントUP！</span><span class="g">エントリーする</span><span class="c">※9倍は合計3,000円（税込）以上のお買い物の場合。<br class="sp-br">獲得上限があります</span></a>
-      <a class="gold-entry only-wd not-gold" href="#point"><span class="lead"><b>1.1</b><span class="wk">（金）</span><b>10:00</b>〜<b>23:59</b> 2つが重なる14時間</span><span class="row"><span><i>店内全品</i><b>5</b>倍</span><span><i>ワンダフルデー</i><b>3</b>倍</span></span><span class="pu"><b>新春ポイントアップ祭</b>お買い物合計金額に応じてさらにポイントUP！</span><span class="g">エントリーする</span><span class="c">※7倍は合計3,000円（税込）以上のお買い物の場合。<br class="sp-br">獲得上限があります</span></a>
-      <a class="hero-entry not-end not-wd" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener"><span class="x"><b>5</b>倍</span><span class="a"><span class="only-fes">さらに店内全品<br><span class="etn">エントリーで</span>ポイント</span><span class="only-after">ご購入の前に、まずはこちら</span></span><span class="d"><b>1.1</b><span class="wk">（金）</span><b>10:00</b>〜<b>2.1</b><span class="wk">（月）</span><b>9:59</b></span><span class="g">エントリーする</span></a>
+      <a class="fv-btn only-wd" href="#point">エントリーはこちらから</a>
+      <a class="fv-btn not-end not-wd" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener">エントリーはこちらから</a>
+      <a class="fv-btn only-end" href="#original">ギフトを選ぶ</a>
+      <p class="fv-note only-gold">※9倍は合計3,000円（税込）以上のお買い物の場合。</p>
+      <p class="fv-note only-wd not-gold">※7倍は合計3,000円（税込）以上のお買い物の場合。</p>
+      <p class="fv-note only-fes not-wd">※新春ポイントアップ祭は、別にエントリーが必要です。</p>
     </div>
+    <p class="fv-tate not-end">いつものお酒もギフトも<br>お得にゲットだメェ〜</p>
   </div>
 </section>
 
@@ -1931,7 +1963,7 @@ document.querySelectorAll('canvas.fx').forEach(c=>{
   const bit=top=>({x:R(0,w),y:top?R(-60,-10):R(-h,h),w:R(6,11),l:R(9,16),c:C[Math.random()*C.length|0],v:R(34,72),s:R(.8,2.2),p:R(0,6.3),r:R(0,6.3),k:R(-1.6,1.6),o:Math.random()<.28});
   function size(){const d=Math.min(devicePixelRatio||1,2);w=c.offsetWidth;h=c.offsetHeight;c.width=w*d;c.height=h*d;ctx.setTransform(d,0,0,d,0,0);bits=Array.from({length:sp()?20:42},()=>bit(false))}
   /* 菊の花火：細い金の筋が尾を引いて開き、しだれながら瞬いて消える */
-  function boom(){const m=sp();const P=c.closest('.hero')?(m?[[.88,.5],[.1,.54],[.5,.52]]:[[.47,.17],[.44,.5],[.5,.3]]):(m?[[.12,.1],[.88,.1],[.5,.5]]:[[.1,.2],[.2,.45],[.9,.22],[.8,.45]]),k=P[Math.random()*P.length|0];
+  function boom(){const m=sp();const P=c.closest('.hero')?(m?[[.88,.5],[.1,.54],[.5,.52]]:[[.47,.13],[.05,.42],[.84,.13]]):(m?[[.12,.1],[.88,.1],[.5,.5]]:[[.1,.2],[.2,.45],[.9,.22],[.8,.45]]),k=P[Math.random()*P.length|0];
     const S=m?R(58,82):R(100,145),p=[];[[40,1,.09],[26,.66,.16],[12,.34,.2]].forEach(([n,s,j],q)=>{const o=R(0,6.3);for(let i=0;i<(m?n*.75|0:n);i++){const a=o+i/(m?n*.75|0:n)*6.2832+R(-.09,.09),v=s*R(1-j,1+j);p.push([Math.cos(a)*v,Math.sin(a)*v,q,R(0,6.3),R(.82,1)])}});
     fw.push({x:(k[0]+R(-.02,.02))*w,y:(k[1]+R(-.03,.03))*h,t:0,S,p})}
   function draw(t){raf=0;if(!vis||document.hidden||mq.matches){last=0;return}

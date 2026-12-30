@@ -1642,6 +1642,14 @@ html.kg main :is(h1,h2,h3,h4,p,li,b,small,span,a,button,figcaption),html.kg sect
 /* スマホ：見出しの「エントリーで」を数字に近づける */
 @media(max-width:760px){.original .shead h2 .only-fes .n9{margin-left:-.07em}}
 @media(max-width:760px){html:not(.p-wd) .original .shead h2 .only-fes .n9{margin:0 -.02em 0 .01em}}
+/* 横長の目玉商品：価格と購入ボタンを大きく */
+.original .pickup .yen{font-size:46px;margin:20px 0 14px;line-height:1}
+.original .pickup .yen small{font-size:.42em}
+.original .pickup .btn-row{gap:12px;margin:0}
+.original .pickup .btn-row .buy{flex:1 1 auto;width:auto;max-width:none;min-height:68px;font-size:23px}
+.original .pickup .btn.fav{flex:none;width:60px;min-width:60px;height:60px;min-height:60px;font-size:1.35em}
+@media(max-width:1100px) and (min-width:761px){.original .pickup .yen{font-size:36px}.original .pickup .btn-row .buy{min-height:58px;font-size:19px}.original .pickup .btn.fav{width:52px;min-width:52px;height:52px;min-height:52px}}
+@media(max-width:760px){.original .pickup .yen{font-size:min(9.6vw,46px);margin:16px 0 12px}.original .pickup .btn-row{gap:10px}.original .pickup .btn-row .buy{min-height:60px;font-size:20px}.original .pickup .btn.fav{width:52px;min-width:52px;height:52px;min-height:52px}}
 
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>

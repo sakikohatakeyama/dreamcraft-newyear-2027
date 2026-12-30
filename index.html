@@ -1632,6 +1632,12 @@ main .pickup ul li,main .pickup .note,main .pickup .note span,main .bb-say p{fon
 .original .shead h2 .medama{display:block;font-size:1.8em;line-height:1.15;letter-spacing:.06em;margin-right:-.06em;margin-bottom:.12em}
 @media(max-width:760px){.original .shead h2 .medama{font-size:1.75em}}
 
+/* 改行：言葉の切れ目だけで折り返す（印はkaigyo.jsが入れる） */
+html.kg main :is(h1,h2,h3,h4,p,li,b,small,span,a,button,figcaption),html.kg section :is(h1,h2,h3,h4,p,li,b,small,span,a,button,figcaption){word-break:keep-all!important;overflow-wrap:anywhere!important}
+/* 羊の横の文を少し内側へ */
+@media(max-width:760px){.pickup-sec .shead p,.point-head p{padding-left:12px}}
+@media(max-width:760px){.pickup-sec .shead p{font-size:min(4.3vw,17.5px)!important;letter-spacing:0}}
+
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
 </head>
@@ -1949,7 +1955,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
   <p class="x3more only-fes"><button type="button" class="btn" aria-expanded="false" aria-controls="x3list">もっと見る</button></p>
   <p class="stocknote center"><span class="only-gold">※11倍は、商品ポイント3倍（通常1倍を含む）に、店内全品7倍の特典6倍とワンダフルデーの2倍を合わせた倍率です。<br>両方にエントリーが必要です。獲得上限は、店内全品7倍が10,000ポイント、ワンダフルデーが1,000ポイント（期間限定）です。</span><span class="only-wd not-gold">※9倍は、商品ポイント3倍（通常1倍を含む）に、店内全品5倍の特典4倍とワンダフルデーの2倍を合わせた倍率です。<br>両方にエントリーが必要です。獲得上限は、店内全品5倍が3,000ポイント、ワンダフルデーが1,000ポイント（期間限定）です。</span><span class="only-fes not-wd">※7倍は、商品ポイント3倍（通常1倍を含む）に、店内全品5倍の特典4倍を合わせた倍率です。<br>エントリー特典の獲得上限は3,000ポイント（期間限定）です。</span><span class="only-fes"><br>商品ポイント3倍は1月3日23:59までです。</span><br>価格は変わることがあります。最新の価格・在庫は、各商品ページでご確認ください。</p>
 </div>
-<h3 class="more-h">こちらの飲み比べギフトも<br class="sp-br">チェック</h3><div class="filters orig-f" role="group" aria-label="オリジナルギフトを種類で絞り込む">
+<h3 class="more-h">こちらの<br class="sp-br">飲み比べギフトもチェック</h3><div class="filters orig-f" role="group" aria-label="オリジナルギフトを種類で絞り込む">
       <button type="button" aria-pressed="true" data-orig="all">すべて</button>
       <button type="button" aria-pressed="false" data-orig="beer">ビール</button>
       <button type="button" aria-pressed="false" data-orig="sake">日本酒</button>
@@ -1990,7 +1996,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
 </section>
 <section class="pickup-sec dark" id="pickup">
   <div class="pickup-inner">
-    <div class="shead"><h2>ギフトに迷ったら<br>定番メーカーギフト</h2><img src="img/hitsuji-beer.webp" width="900" height="768" alt="" loading="lazy"><p>まずはサントリー・アサヒ・サッポロ・キリンから、<br class="pc-br">イチオシを1つずつ。</p></div>
+    <div class="shead"><h2>ギフトに迷ったら<br>定番メーカーギフト</h2><img src="img/hitsuji-beer.webp" width="900" height="768" alt="" loading="lazy"><p>まずは<br class="sp-br">サントリー・アサヒ・<br class="sp-br">サッポロ・キリンから、<br>イチオシを1つずつ。</p></div>
     <div class="pickup">
       <span class="ribbon">迷ったら、まずこのセット</span>
       <a class="ph" href="https://item.rakuten.co.jp/d-craft/4901777297517/" target="_blank" rel="noopener"><img src="img/item-vm3s.png" width="587" height="377" alt="プレモル 5種セット VM3S" loading="lazy"></a>
@@ -2410,6 +2416,32 @@ document.querySelectorAll('.x3more button').forEach(b=>b.addEventListener('click
   l.classList.add('open');b.setAttribute('aria-expanded','true');b.parentElement.hidden=true;
   const n=l.children[6]&&l.children[6].querySelector('a');if(n)n.focus({preventScroll:true});
 }));
+</script>
+<script>
+/* 改行：iPhone（Safari）でも、言葉の途中で切れないように、切ってよい所にだけ目に見えない印を入れる */
+(()=>{const Z='\u200b',K='[\\u4e00-\\u9fff々〆]',H='[ぁ-ん]';
+  /* 途中で切らない言葉 */
+  const keep=/飲み比べ|食べ比べ|贈り物|買い物|買い上げ|まとめ買い|詰め合わせ|組み合わせ|問い合わせ|申し込み|受け取り|取り寄せ|取り扱い|手土産|晴れ風|晴れやか|香るエール|こだわり酒場|雪の茅舎|結芽の奏|[\u4e00-\u9fff]+の瀧|麦とホップ|追い足し|生まれ年|味わい深い|引き立[つて]|似顔絵|思い出|早い者勝ち|持ち帰り|盛り上が|送り先|届け先|売り切れ|飲みやす|飲みごたえ|のどごし|[このそどあ]の[\u4e00-\u9fff]+/g;
+  /* 長いので、ここなら切ってよい言葉 */
+  const soft=[[/マスターズドリーム/g,'マスターズ|ドリーム'],[/プレミアム(エール|ブラック|ビール)/g,'プレミアム|$1'],[/(ギフト|ビール|デザイン|飲み比べ|ファミリー|ダブル|お祭り)(セット|ボックス)/g,'$1|$2'],[/ジョッキ缶/g,'ジョッキ缶'],[/チューハイ(など)/g,'チューハイ|$1'],[/パーフェクトサントリービール/g,'パーフェクト|サントリー|ビール'],[/ウイスキー(セット|グラス)/g,'ウイスキー|$1']];
+  const re=(s,f)=>new RegExp(s,f||'g');
+  const cut=t=>{
+    const hold=[];
+    t=t.replace(/ × (?=各?\d)/g,'\u00a0×\u00a0');
+    t=t.replace(keep,m=>{hold.push(m);return '\ue000'+String.fromCharCode(0xe100+hold.length-1)+'\ue001'});
+    const J='[\\u4e00-\\u9fff々ァ-ヶA-Za-z0-9「『（\\ue000]';
+    t=t.replace(re('([・、。｜＋])(?=[^、。）」』・\\s])'),'$1|').replace(re('([）」』])(?=[^ぁ-んー、。）」』・\\s])'),'$1|')
+       .replace(re('('+H+')(?=[おご](?:'+K+'|\\ue000))'),'$1|')
+       .replace(re('('+H+'|\\ue001)(?=[「『（])'),'$1|')
+       .replace(re('('+H+')(?='+J+')'),(m,a,i,s)=>/[おご]/.test(a)&&(i===0||/[^ぁ-ん]/.test(s[i-1]))?m:a+'|');
+    t=t.replace(/\ue000([\ue100-\uf8ff])\ue001/g,(m,c)=>hold[c.charCodeAt(0)-0xe100]);
+    soft.forEach(([a,b])=>{t=t.replace(a,b)});
+    return t.replace(/\|+/g,Z)};
+  const w=document.createTreeWalker(document.body,4),L=[];let n;
+  while(n=w.nextNode())if(/[ぁ-んァ-ヶ\u4e00-\u9fff]/.test(n.data)&&n.data.length>4&&!n.data.includes('|')&&!n.parentElement.closest('script,style,noscript,textarea,input,.pvbar'))L.push(n);
+  L.forEach(x=>{const c=cut(x.data);if(c!==x.data)x.data=c});
+  document.documentElement.classList.add('kg');
+})();
 </script>
 </body>
 </html>

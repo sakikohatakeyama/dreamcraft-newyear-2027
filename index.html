@@ -1511,6 +1511,25 @@ html .ways .way .num .etn,html.p-wd .ways .way .num .etn{position:absolute;left:
 @media(min-width:1101px){.p5box{flex-wrap:nowrap;justify-content:space-between;gap:16px;padding:20px 26px}}
 .p5grid .dcard img{aspect-ratio:1;object-fit:contain}
 
+.opick .tag.p5tag{background:#bd141c;border-color:#bd141c;color:#fff;font-weight:700}
+.pickup .yen{font-size:25px}.grid .product .yen,.mini .yen{font-size:18px}.ncard .yen,.dcard .yen,.eto-item .yen{font-size:18px}
+@media(max-width:1100px) and (min-width:761px){.grid .product .yen,.mini .yen,.ncard .yen,.dcard .yen,.eto-item .yen{font-size:15.5px}}
+@media(max-width:760px){.pickup .yen{font-size:22px}.grid .product .yen,.mini .yen,.ncard .yen,.dcard .yen,.eto-item .yen{font-size:min(4.2vw,20px)}}
+
+.opick .tag.p5tag,.duo .p5tag{background:#bd141c;border-color:#bd141c;color:#fff;font-weight:700}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:0 0 40px}
+.duo .dcard{display:grid;grid-template-columns:46% 1fr;grid-template-rows:1fr auto auto auto auto 1fr;column-gap:22px;text-align:left;align-items:start;padding:18px;border:1.5px solid #dcb255;border-radius:8px;background:#fffaf0;justify-items:start}
+.duo .dcard img{grid-column:1;grid-row:1/7;width:100%;height:auto;aspect-ratio:1;object-fit:contain;margin:0;align-self:center;border-radius:6px}
+.duo .dcard>:not(img){grid-column:2;text-align:left;margin-left:0;margin-right:0}
+.duo .p5tag{align-self:end;font-size:13px;line-height:1;padding:6px 10px;border-radius:3px;margin-bottom:10px}
+.duo .dcard b{font-size:20px;line-height:1.45;word-break:auto-phrase}.duo .dcard i{font-size:14.5px}
+.duo .dcard .yen{font-size:21px;margin-top:12px}.duo .dcard .yen b{font-size:1.85em;line-height:1}
+@media(max-width:1100px) and (min-width:761px){.duo .dcard{grid-template-columns:1fr;grid-template-rows:none;padding:16px}.duo .dcard img,.duo .dcard>:not(img){grid-column:1;grid-row:auto}.duo .p5tag{margin-top:12px}}
+@media(max-width:760px){.duo{gap:12px;margin-bottom:28px}.duo .dcard{display:flex;flex-direction:column;align-items:center;padding:12px 8px 14px}.duo .dcard>:not(img){text-align:center}.duo .p5tag{align-self:center;margin:10px 0 8px;font-size:12px}.duo .dcard b{font-size:16px}.duo .dcard i{font-size:13px}.duo .dcard .yen{font-size:min(4.2vw,20px);margin-top:auto;padding-top:10px}.opick .ribbon{white-space:nowrap}}
+.duo{margin-top:26px}
+@media(max-width:1100px) and (min-width:761px){.p5grid .dcard .yen{font-size:12.5px}}
+@media(max-width:760px){.duo{margin-top:16px}}
+
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
 </head>
@@ -1633,7 +1652,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
   </div>
 </section>
 <section class="p5sec" id="point5">
-  <div class="shead"><h2>おすすめギフト10品<br>エントリーで<br class="sp-br">ポイント<b class="n9">9</b>倍</h2></div>
+  <div class="shead"><h2>おすすめギフト<br>エントリーで<br class="sp-br">ポイント<b class="n9">9</b>倍</h2></div>
   <div class="p5box">
     <p class="p5sum"><span><i>商品ポイント</i><b>5</b>倍</span><em>＋</em><span><i>エントリー特典</i><b>4</b>倍</span></p>
     <p class="p5when"><b>1.1</b><span class="wk">（金）</span><b>10:00</b>〜<br class="sp-br"><b>2.1</b><span class="wk">（月）</span><b>9:59</b></p>
@@ -1662,7 +1681,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
       <div>
         <span class="lead">DREAM CRAFT ｜ 30種の飲み比べ</span>
         <h3>ビール祭り福袋 30種セット</h3>
-        <div class="tags"><span class="tag">30種</span><span class="tag">本州送料無料</span></div>
+        <div class="tags"><span class="tag p5tag">ポイント5倍</span><span class="tag">30種</span><span class="tag">本州送料無料</span></div>
         <ul><li>30種・30本</li><li>4大メーカーの定番から、よなよなエールなどのクラフトビールまで</li></ul>
         <p class="note">いつもの銘柄も、はじめて飲む銘柄も、1本ずつ全部ちがう30種。<span class="only-fes">お正月の集まりで並べて選ぶのも楽しい、新年らしい福袋です。</span><span class="only-after">家族や友人と、並べて選ぶ時間も楽しい福袋です。</span></p>
         <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>新年会の手土産に、これ一箱。みんなで選びながら乾杯できますよ。</p></div>
@@ -1670,19 +1689,25 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
       </div>
     </div>
     <div class="pickup rev">
-      <span class="ribbon">限定醸造入りの究極15種</span>
-      <a class="ph photo" href="https://item.rakuten.co.jp/d-craft/2101900000171/" target="_blank" rel="noopener"><img src="img/gft-g.jpg" width="600" height="600" alt="究極15種 ビールセット Gセット" loading="lazy"></a>
+      <span class="ribbon">ノンアル12種を飲み比べ</span>
+      <a class="ph photo" href="https://item.rakuten.co.jp/d-craft/2140110000779/" target="_blank" rel="noopener"><img src="img/gft-f.jpg" width="600" height="600" alt="ノンアルコールビール 12種セット Fセット" loading="lazy"></a>
       <div>
-        <span class="lead">DREAM CRAFT ｜ 15種の飲み比べ</span>
-        <h3>究極15種 ビールセット</h3>
-        <div class="tags"><span class="tag">Gセット</span><span class="tag">本州送料無料</span></div>
-        <ul><li>350ml × 15缶</li><li>マスターズドリーム 水泉動・干支デザイン缶・オリオンビールなど15種</li></ul>
-        <p class="note">4大メーカーのプレミアムビールに、限定醸造の水泉動や干支デザイン缶、オリオンビールまで。ドリームクラフトが選んだ15種を一箱に詰めました。</p>
-        <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>お店で組んだ自慢のセットです。ビール好きの方に贈れば、きっと話が弾みますよ。</p></div>
-        <p class="yen"><b>5,380</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2101900000171/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10008901&amp;itype=1" target="_blank" rel="noopener" aria-label="究極15種 ビールセット Gセットをお気に入りに登録" title="お気に入りに登録"></a></div>
+        <span class="lead">DREAM CRAFT ｜ 12種の飲み比べ</span>
+        <h3>ノンアルコールビール 12種セット</h3>
+        <div class="tags"><span class="tag p5tag">ポイント5倍</span><span class="tag">Fセット</span><span class="tag">送料無料</span></div>
+        <ul><li>350ml × 12缶</li><li>オールフリー・ドライゼロ・カラダフリー・バドワイザー ZEROなど12種</li></ul>
+        <p class="note">運転する日も、休肝日も、みんなと一緒に乾杯。メーカーごとの味のちがいを楽しめる、ノンアルビールだけの12種です。</p>
+        <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>お酒を飲まない方への贈りものに迷ったら、これ。12本ぜんぶ味がちがいますよ。</p></div>
+        <p class="yen"><b>3,281</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2140110000779/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10015083&amp;itype=1" target="_blank" rel="noopener" aria-label="ノンアルコールビール 12種セット Fセットをお気に入りに登録" title="お気に入りに登録"></a></div>
       </div>
     </div>
-    </div><div class="filters orig-f" role="group" aria-label="オリジナルギフトを種類で絞り込む">
+    <div class="duo"><a class="dcard" href="https://item.rakuten.co.jp/d-craft/2101900000300/" target="_blank" rel="noopener"><img src="img/gft-s.jpg" width="600" height="600" alt="サッポロ ビールセット" loading="lazy"><span class="tag p5tag">ポイント5倍</span><small>ビール</small><b>サッポロ ビールセット</b><i>350ml × 12缶<br>＋おつまみ2個</i><p class="yen"><b>4,380</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2140110000694/" target="_blank" rel="noopener"><img src="img/gft-d.jpg" width="600" height="600" alt="糖質ゼロ・糖質オフ 12種セット" loading="lazy"><span class="tag p5tag">ポイント5倍</span><small>ビール</small><b>糖質ゼロ・糖質オフ 12種セット</b><i>350ml × 12缶</i><p class="yen"><b>3,980</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2101900000157/" target="_blank" rel="noopener"><img src="img/gft-z.jpg" width="600" height="600" alt="国産ビール12種飲み比べセット" loading="lazy"><span class="tag p5tag">ポイント5倍</span><small>ビール</small><b>国産ビール<br>12種飲み比べセット</b><i>350ml × 12缶</i><p class="yen"><b>3,998</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2180070000044/" target="_blank" rel="noopener"><img src="img/set-highball24.jpg" width="600" height="600" alt="究極のハイボール缶 24種セット" loading="lazy"><span class="tag p5tag">ポイント5倍</span><small>ハイボール</small><b>究極のハイボール缶 24種セット</b><i>24種・24本</i><p class="yen"><b>6,899</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2180060000085/" target="_blank" rel="noopener"><img src="img/p5-matsui.jpg" width="600" height="600" alt="マツイウイスキー 3本セット" loading="lazy"><span class="tag p5tag">ポイント5倍</span><small>ウイスキー</small><b>マツイウイスキー 3本セット</b><i>倉吉・鳥取・山陰<br>各200ml</i><p class="yen"><b>3,397</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2180060000092/" target="_blank" rel="noopener"><img src="img/p5-matsui5.jpg" width="600" height="600" alt="マツイウイスキー 5本セット" loading="lazy"><span class="tag p5tag">ポイント5倍</span><small>ウイスキー</small><b>マツイウイスキー 5本セット</b><i>倉吉・鳥取・山陰<br>5種 各200ml</i><p class="yen"><b>4,799</b>円<small>（税込）</small></p></a>
+</div></div><div class="filters orig-f" role="group" aria-label="オリジナルギフトを種類で絞り込む">
       <button type="button" aria-pressed="true" data-orig="all">すべて</button>
       <button type="button" aria-pressed="false" data-orig="beer">ビール</button>
       <button type="button" aria-pressed="false" data-orig="sake">日本酒</button>
@@ -1983,7 +2008,8 @@ function card(p,i){
 document.querySelector('#masters-grid').innerHTML=products.filter(p=>p.cat==='limited'&&p.brand==='suntory').map(p=>`<a class="mini" href="${link(p)}" target="_blank" rel="noopener"><img src="img/${p.img}" width="${p.w}" height="${p.h}" alt="${p.name} ${p.id}" loading="lazy"><span class="q">水泉動 <b>×${(p.inside.match(/水泉動(\d)/)||[])[1]||''}本</b></span><span class="nm">${p.id}｜${p.spec.replace('350ml × ','')}</span>${yen(p.url).replace(/(<\/?)p\b/g,"$1span")}<span class="go">商品を見る ›</span></a>`).join('');
 document.querySelector('#all-grid').innerHTML=products.map(card).join('');
 document.querySelector('#brands').innerHTML=Object.entries(BRANDS).map(([k,b])=>`<button type="button" class="brand-card" data-brand="${k}" aria-pressed="false" style="--bc:${b.c}"><span class="en">${b.en}</span><b>${b.name}</b><small>商品を見る</small></button>`).join('');
-document.querySelector('#orig-grid').innerHTML=originals.map(o=>`<article class="product" data-orig="${o.cat}">
+const FEAT=['2101900000423','2140110000779','2101900000300','2140110000694','2101900000157','2180070000044'];
+document.querySelector('#orig-grid').innerHTML=originals.map(o=>`<article class="product" data-orig="${o.cat}"${FEAT.includes(o.url)?' data-feat="1" hidden':''}>
     <div class="tags">${o.nonalc?'<span class="tag nonalc">ノンアルコール</span>':''}<span class="tag">${o.tag}</span>${o.ships?`<span class="tag when">${o.ships}</span>`:whenTag(o.when)}</div>
     <a class="ph photo cover" href="${ITEM+o.url}/" target="_blank" rel="noopener"><img src="img/${o.img}" width="600" height="600" alt="${o.name} ${o.id}" loading="lazy"></a>
     <div class="info"><p class="maker orig">${o.cat==="light"?(o.nonalc?"ノンアルコール":"ハイボール・チューハイ"):ORIG_CAT[o.cat]}</p>
@@ -1994,7 +2020,7 @@ document.querySelector('#orig-grid').innerHTML=originals.map(o=>`<article class=
   </article>`).join('');
 /* オリジナルギフト：種類で絞り込み */
 (()=>{const oc=[...document.querySelectorAll('#orig-grid .product')],ob=[...document.querySelectorAll('[data-orig]')].filter(b=>b.tagName==='BUTTON');
-  ob.forEach(b=>b.addEventListener('click',()=>{oc.forEach(c=>{c.hidden=!(b.dataset.orig==='all'||c.dataset.orig===b.dataset.orig);c.classList.add('in')});ob.forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));const n=oc.filter(c=>!c.hidden).length,g=document.querySelector('#orig-grid');g.classList.toggle('single',n===1);g.classList.toggle('double',n===2);if(window.fitText)window.fitText()}))})();
+  ob.forEach(b=>b.addEventListener('click',()=>{oc.forEach(c=>{c.hidden=!(b.dataset.orig==='all'?!c.dataset.feat:c.dataset.orig===b.dataset.orig);c.classList.add('in')});ob.forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));const n=oc.filter(c=>!c.hidden).length,g=document.querySelector('#orig-grid');g.classList.toggle('single',n===1);g.classList.toggle('double',n===2);if(window.fitText)window.fitText()}))})();
 document.querySelector('#eto-row').innerHTML=products.filter(p=>p.eto).map(p=>`<a class="eto-item" href="${link(p)}" target="_blank" rel="noopener"><div class="ph${p.photo?' photo':''}"><img src="img/${p.img}" width="${p.w}" height="${p.h}" alt="${p.name} ${p.id}" loading="lazy"></div><div><span class="et">${p.eto}</span><b>${p.name}</b><small>${p.id}｜${p.spec}</small>${yen(p.url).replace(/(<\/?)p\b/g,"$1span")}<span class="go">商品を見る ›</span></div></a>`).join('');
 
 /* 吹き出し（PC）：折り返し後の右の余白をなくす */

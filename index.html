@@ -1625,6 +1625,10 @@ main .pickup ul li,main .pickup .note,main .pickup .note span,main .bb-say p{fon
 .x3more .btn:after{content:"";width:9px;height:9px;border-right:2.5px solid;border-bottom:2.5px solid;transform:translateY(-3px) rotate(45deg)}
 .x3 .x3g{margin-bottom:0}.x3 .x3g.open{margin-bottom:24px}}
 
+/* 13倍・11倍の画像は横長なので、9倍と文字の大きさをそろえる */
+@media(min-width:761px){.fv.only-gold img,.fv.only-wd img{width:104%;margin-left:-2%}}
+@media(max-width:760px){.fv.only-gold,.fv.only-wd{width:79vw}}
+
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
 </head>
@@ -1663,15 +1667,15 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
     <picture class="hero-pic"><source media="(max-width:760px)" srcset="img/fv-sp.webp" width="1100" height="1030"><img src="img/fv-pc.webp" width="2100" height="960" alt="ベレー帽とサングラスの羊がビールを掲げているイラスト" fetchpriority="high"></picture>
     <canvas class="fx" aria-hidden="true"></canvas>
     <div class="hero-copy">
-      <h1 class="fv only-gold"><img src="img/fv-t1.webp" width="876" height="613" alt="元日の朝9:59まで エントリーでポイント最大9倍"></h1>
-      <h1 class="fv only-wd not-gold"><img src="img/fv-t2.webp" width="874" height="618" alt="元日の23:59まで エントリーでポイント最大7倍"></h1>
-      <h1 class="fv only-fes not-wd"><img src="img/fv-t3.webp" width="881" height="618" alt="新春ポイントアップ祭 店内全品エントリーでポイント5倍"></h1>
+      <h1 class="fv only-gold"><img src="img/fv-m1.webp" width="966" height="618" alt="元日の朝9:59まで エントリーでポイント最大13倍"></h1>
+      <h1 class="fv only-wd not-gold"><img src="img/fv-m2.webp" width="948" height="618" alt="元日の23:59まで エントリーでポイント最大11倍"></h1>
+      <h1 class="fv only-fes not-wd"><img src="img/fv-m3.webp" width="890" height="615" alt="新春ポイントアップ祭 エントリーでポイント最大9倍"></h1>
       <h1 class="fv only-after"><img src="img/fv-t4.webp" width="874" height="629" alt="1月中はずーっと！ 店内全品エントリーでポイント5倍"></h1>
       <a class="fv-btn only-wd" href="#point">エントリーはこちらから</a>
       <a class="fv-btn not-end not-wd" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener">エントリーはこちらから</a>
-      <p class="fv-note only-gold">※9倍は合計3,000円（税込）以上のお買い物の場合。</p>
-      <p class="fv-note only-wd not-gold">※7倍は合計3,000円（税込）以上のお買い物の場合。</p>
-      <p class="fv-note only-fes not-wd">※新春ポイントアップ祭は、別にエントリーが必要です。</p>
+      <p class="fv-note only-gold"><span class="nb">※13倍は目玉商品を、</span><span class="nb">合計3,000円（税込）以上お買い上げの場合。</span></p>
+      <p class="fv-note only-wd not-gold"><span class="nb">※11倍は目玉商品を、</span><span class="nb">合計3,000円（税込）以上お買い上げの場合。</span></p>
+      <p class="fv-note only-fes not-wd">※9倍は目玉商品をお買い上げの場合。<br>※新春ポイントアップ祭は、別にエントリーが必要です。</p>
     </div>
     <p class="fv-tate not-end">いつものお酒もギフトも<br>お得にゲットだメェ〜</p>
   </div>
@@ -1683,9 +1687,9 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
 <section class="point not-end" id="point">
   <div class="point-inner">
     <div class="point-head">
-      <div class="only-gold"><h2>エントリーは3つ。<br>朝9:59までが<span class="tt pc-only">、</span><br class="sp-br">いちばんお得。</h2><p><span class="nb">店内全品7倍と</span><span class="nb">ワンダフルデーで、</span><span class="nb">最大9倍。</span><br><span class="nb">ポイントアップ祭の分は、</span><span class="nb">お買い物の</span><span class="nb">合計金額に応じて</span><span class="nb">上乗せされます。</span></p></div>
-      <div class="only-wd not-gold"><h2>エントリーは3つ。<br>お買い物の前に<span class="tt pc-only">、</span><br class="sp-br">忘れずに。</h2><p><span class="nb">店内全品5倍と</span><span class="nb">ワンダフルデーで、</span><span class="nb">最大7倍。</span><br><span class="nb">ポイントアップ祭の分は、</span><span class="nb">お買い物の</span><span class="nb">合計金額に応じて</span><span class="nb">上乗せされます。</span></p></div>
-      <div class="only-fes not-wd"><h2>エントリーは2つ。<br>お買い物の前に<span class="tt pc-only">、</span><br class="sp-br">忘れずに。</h2><p><span class="nb">当店の5倍と、</span><span class="nb">楽天市場のお祭り。</span><br class="sp-br"><span class="nb">どちらも</span><span class="nb">エントリーが</span><span class="nb">必要です。</span></p></div>
+      <div class="only-gold"><h2>エントリーは3つ。<br>朝9:59までが<span class="tt pc-only">、</span><br class="sp-br">いちばんお得。</h2><p><span class="nb">目玉商品なら、</span><span class="nb">エントリーで</span><span class="nb">最大13倍。</span><br><span class="nb">ポイントアップ祭の分は、</span><span class="nb">お買い物の</span><span class="nb">合計金額に応じて</span><span class="nb">上乗せされます。</span></p></div>
+      <div class="only-wd not-gold"><h2>エントリーは3つ。<br>お買い物の前に<span class="tt pc-only">、</span><br class="sp-br">忘れずに。</h2><p><span class="nb">目玉商品なら、</span><span class="nb">エントリーで</span><span class="nb">最大11倍。</span><br><span class="nb">ポイントアップ祭の分は、</span><span class="nb">お買い物の</span><span class="nb">合計金額に応じて</span><span class="nb">上乗せされます。</span></p></div>
+      <div class="only-fes not-wd"><h2>エントリーは2つ。<br>お買い物の前に<span class="tt pc-only">、</span><br class="sp-br">忘れずに。</h2><p><span class="nb">目玉商品なら、</span><span class="nb">エントリーで</span><span class="nb">最大9倍。</span><br class="sp-br"><span class="nb">どちらも</span><span class="nb">エントリーが</span><span class="nb">必要です。</span></p></div>
       <div class="only-after"><h2>エントリーで、<br>店内全品<br class="sp-br">ポイント5倍。</h2><p>2月1日<span class="wk">（月）</span>9:59まで。<br class="sp-br">まとめ買いにも、贈り物にも。</p></div>
       <img class="point-sheep" src="img/hitsuji-suwari.webp" width="620" height="619" alt="">
     </div>
@@ -1726,9 +1730,10 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
       </div>
     </div>
     <ul class="point-notes">
-      <li class="only-gold">※最大9倍：通常ポイント1倍に、店内全品7倍（+6倍）とワンダフルデー（+2倍）の特典を合わせた倍率です。両方にエントリーが必要で、それぞれ獲得上限があります。新春ポイントアップ祭の特典は含みません。</li>
-      <li class="only-wd not-gold">※最大7倍：通常ポイント1倍に、店内全品5倍（+4倍）とワンダフルデー（+2倍）の特典を合わせた倍率です。両方にエントリーが必要で、それぞれ獲得上限があります。新春ポイントアップ祭の特典は含みません。</li>
+      <li class="only-gold">※最大13倍：目玉商品の商品ポイント5倍（通常1倍を含む）に、店内全品7倍（+6倍）とワンダフルデー（+2倍）の特典を合わせた倍率です。目玉商品以外の倍率は、商品により異なります。両方にエントリーが必要で、それぞれ獲得上限があります。新春ポイントアップ祭の特典は含みません。</li>
+      <li class="only-wd not-gold">※最大11倍：目玉商品の商品ポイント5倍（通常1倍を含む）に、店内全品5倍（+4倍）とワンダフルデー（+2倍）の特典を合わせた倍率です。目玉商品以外の倍率は、商品により異なります。両方にエントリーが必要で、それぞれ獲得上限があります。新春ポイントアップ祭の特典は含みません。</li>
       <li class="only-gold">※店内全品ポイント7倍：獲得上限は10,000ポイント（期間限定）、特典ポイントは2027年2月18日頃に進呈予定です。予約購入・定期購入などは対象外です。</li>
+      <li class="only-fes not-wd">※最大9倍：目玉商品の商品ポイント5倍（通常1倍を含む）に、店内全品5倍（+4倍）の特典を合わせた倍率です。目玉商品以外の倍率は、商品により異なります。新春ポイントアップ祭の特典は含みません。</li>
       <li class="not-gold">※店内全品ポイント5倍：獲得上限は3,000ポイント（期間限定）、特典ポイントは2027年3月18日頃に進呈予定です。予約購入・定期購入などは対象外です。</li>
       <li class="only-wd">※ワンダフルデー：1月1日のお買い物合計3,000円（税込）以上が対象です。エントリー前のお買い物は対象になりません。獲得上限は1,000ポイント（期間限定）です。</li>
       <li class="only-fes">※新春ポイントアップ祭：期間中の楽天市場でのお買い物合計金額（税込・送料別・クーポン適用後）に応じた倍率です。エントリー前のお買い物は対象になりません。獲得上限は5,000ポイント（期間限定）、特典ポイントは2027年2月15日頃に付与予定です。</li>
@@ -2156,7 +2161,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
   <p>20歳未満の者の飲酒は法律で禁止されています。20歳未満の方への酒類の販売はいたしません。</p>
   <a class="to-top" href="#top">特集ページのトップへ</a>
 </footer>
-<div class="floating"><span class="only-gold">エントリーで最大9倍</span><span class="only-wd not-gold">エントリーで最大7倍</span><span class="not-end not-wd">エントリーで店内全品5倍</span><a href="#point" class="btn only-wd">エントリーする</a><a href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener" class="btn not-end not-wd">エントリーする</a></div>
+<div class="floating"><span class="only-gold">エントリーで最大13倍</span><span class="only-wd not-gold">エントリーで最大11倍</span><span class="only-fes not-wd">エントリーで最大9倍</span><span class="only-after">エントリーで店内全品5倍</span><a href="#point" class="btn only-wd">エントリーする</a><a href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener" class="btn not-end not-wd">エントリーする</a></div>
 <script>/* 見出し：行末の「、。」」と行頭の「「」を半角分詰める */
 document.querySelectorAll('h2').forEach(h=>{
   h.innerHTML=h.innerHTML

@@ -1366,6 +1366,9 @@ h1,h2,.shead h2,.point-head h2,.feature h2,.eto h2,.closing h2,.pickup h3,.way h
 .gold-entry .pu b{display:block;font-size:17px;font-weight:700;color:#bd141c;letter-spacing:.04em}
 @media(min-width:761px){html.p-wd .hero h1 .big b{font-size:164px}html.p-wd .hero h1 .big{font-size:72px}html.p-wd .hero h1 .mx{margin-bottom:8px}.hero-copy .gold-entry{margin-top:10px}}
 @media(max-width:760px){.gold-entry .pu{font-size:min(3.45vw,15px);letter-spacing:0}.gold-entry .pu b{font-size:min(4.5vw,19px)}}
+/* エントリー枠：店内全品→ワンダフルデー→ポイントアップ祭（右端）の列幅。先頭の枠には区切り線を付けない */
+.way.five{border-left:0!important;border-top:0!important}
+@media(min-width:1001px){html.p-fes .ways{grid-template-columns:1fr 1.18fr}html.p-wd.p-gold .ways{grid-template-columns:1fr 1fr 1.42fr}html.p-wd:not(.p-gold) .ways{grid-template-columns:1.12fr 1fr 1.2fr}}
 
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
@@ -1426,7 +1429,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
     <div class="point-head">
       <div class="only-gold"><h2>エントリーは3つ。<br>朝9:59までが<span class="tt">、</span>いちばんお得。</h2><p>店内全品7倍とワンダフルデーで、最大9倍。<br>ポイントアップ祭の分は、<br class="sp-br">お買い物の合計金額に応じて上乗せされます。</p></div>
       <div class="only-wd not-gold"><h2>エントリーは3つ。<br>お買い物の前に<span class="tt">、</span>忘れずに。</h2><p>店内全品5倍とワンダフルデーで、最大7倍。<br>ポイントアップ祭の分は、<br class="sp-br">お買い物の合計金額に応じて上乗せされます。</p></div>
-      <div class="only-fes not-wd"><h2>エントリーは2つ。<br>お買い物の前に<span class="tt">、</span>忘れずに。</h2><p>楽天市場のお祭りと、当店の5倍。<br class="sp-br">どちらもエントリーが必要です。</p></div>
+      <div class="only-fes not-wd"><h2>エントリーは2つ。<br>お買い物の前に<span class="tt">、</span>忘れずに。</h2><p>当店の5倍と、楽天市場のお祭り。<br class="sp-br">どちらもエントリーが必要です。</p></div>
       <div class="only-after"><h2>エントリーで、<br>店内全品<br class="sp-br">ポイント5倍。</h2><p>2月1日<span class="wk">（月）</span>9:59まで。<br class="sp-br">まとめ買いにも、贈り物にも。</p></div>
       <img class="point-sheep" src="img/hitsuji-suwari.webp" width="620" height="619" alt="">
     </div>
@@ -1438,27 +1441,27 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
         <p class="huge"><b class="n7">7</b>倍</p>
         <a class="go-btn" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202612017x" target="_blank" rel="noopener">7倍にエントリー</a>
       </div>
-      <div class="way only-fes">
-        <p class="num"><span class="etn">エントリー <span class="only-gold">2</span><span class="not-gold">1</span></span><span class="es">楽天市場の3日間</span></p>
-        <h3>新春ポイントアップ祭</h3>
-        <p class="when"><b>1.1</b><span class="wk">（金）</span><b>0:00</b>〜<b>1.3</b><span class="wk">（日）</span><b>23:59</b></p>
-        <ol class="steps"><li><span class="bar"><b>2</b>倍</span><i>5,000円</i>以上</li><li><span class="bar"><b>3</b>倍</span><i>10,000円</i>以上</li><li><span class="bar"><b>5</b>倍</span><i>30,000円</i>以上</li><li><span class="bar"><b class="n7">7</b>倍</span><i>45,000円</i>以上</li></ol>
-        <a class="go-btn" href="https://event.rakuten.co.jp/newyear/campaign/pointup/" target="_blank" rel="noopener">ポイントアップ祭にエントリー</a>
-      </div>
       <div class="way five not-gold">
-        <p class="num only-fes"><span class="etn">エントリー 2</span><span class="es">ドリームクラフトの1ヶ月</span></p>
+        <p class="num only-fes"><span class="etn">エントリー 1</span><span class="es">ドリームクラフトの1ヶ月</span></p>
         <h3>店内全品ポイント</h3>
         <p class="when"><b>1.1</b><span class="wk">（金）</span><b>10:00</b>〜<b>2.1</b><span class="wk">（月）</span><b>9:59</b></p>
         <p class="huge"><b>5</b>倍</p>
         <a class="go-btn" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener">5倍にエントリー</a>
       </div>
       <div class="way wonder only-wd">
-        <p class="num"><span class="etn">エントリー 3</span><span class="es">元日だけ</span></p>
+        <p class="num"><span class="etn">エントリー 2</span><span class="es">元日だけ</span></p>
         <h3>ワンダフルデー</h3>
         <p class="when"><b>1.1</b><span class="wk">（金）</span><b>0:00</b>〜<b>23:59</b></p>
         <p class="huge"><b>3</b>倍</p>
         <p class="cond">合計3,000円（税込）以上のお買い物</p>
         <a class="go-btn" href="https://event.rakuten.co.jp/newyear/campaign/wonderful/" target="_blank" rel="noopener">3倍にエントリー</a>
+      </div>
+      <div class="way only-fes">
+        <p class="num"><span class="etn">エントリー <span class="only-wd">3</span><span class="not-wd">2</span></span><span class="es">楽天市場の3日間</span></p>
+        <h3>新春ポイントアップ祭</h3>
+        <p class="when"><b>1.1</b><span class="wk">（金）</span><b>0:00</b>〜<b>1.3</b><span class="wk">（日）</span><b>23:59</b></p>
+        <ol class="steps"><li><span class="bar"><b>2</b>倍</span><i>5,000円</i>以上</li><li><span class="bar"><b>3</b>倍</span><i>10,000円</i>以上</li><li><span class="bar"><b>5</b>倍</span><i>30,000円</i>以上</li><li><span class="bar"><b class="n7">7</b>倍</span><i>45,000円</i>以上</li></ol>
+        <a class="go-btn" href="https://event.rakuten.co.jp/newyear/campaign/pointup/" target="_blank" rel="noopener">ポイントアップ祭にエントリー</a>
       </div>
     </div>
     <p class="ten only-gold">10:00からの店内全品ポイントは5倍に変わります。<br class="sp-br">5倍には、あらためてエントリーが必要です。</p>
@@ -1466,9 +1469,9 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
       <li class="only-gold">※最大9倍：通常ポイント1倍に、店内全品7倍（+6倍）とワンダフルデー（+2倍）の特典を合わせた倍率です。両方にエントリーが必要で、それぞれ獲得上限があります。新春ポイントアップ祭の特典は含みません。</li>
       <li class="only-wd not-gold">※最大7倍：通常ポイント1倍に、店内全品5倍（+4倍）とワンダフルデー（+2倍）の特典を合わせた倍率です。両方にエントリーが必要で、それぞれ獲得上限があります。新春ポイントアップ祭の特典は含みません。</li>
       <li class="only-gold">※店内全品ポイント7倍：獲得上限は10,000ポイント（期間限定）、特典ポイントは2027年2月18日頃に進呈予定です。予約購入・定期購入などは対象外です。</li>
+      <li class="not-gold">※店内全品ポイント5倍：獲得上限は3,000ポイント（期間限定）、特典ポイントは2027年3月18日頃に進呈予定です。予約購入・定期購入などは対象外です。</li>
       <li class="only-wd">※ワンダフルデー：1月1日のお買い物合計3,000円（税込）以上が対象です。エントリー前のお買い物は対象になりません。獲得上限は1,000ポイント（期間限定）です。</li>
       <li class="only-fes">※新春ポイントアップ祭：期間中の楽天市場でのお買い物合計金額（税込・送料別・クーポン適用後）に応じた倍率です。エントリー前のお買い物は対象になりません。獲得上限は5,000ポイント（期間限定）、特典ポイントは2027年2月15日頃に付与予定です。</li>
-      <li class="not-gold">※店内全品ポイント5倍：獲得上限は3,000ポイント（期間限定）、特典ポイントは2027年3月18日頃に進呈予定です。予約購入・定期購入などは対象外です。</li>
       <li>※特典ポイントは、購入画面の獲得予定ポイントには表示されません。倍率には通常ポイント1倍を含みます。くわしくは各エントリーページをご確認ください。</li>
     </ul>
   </div>

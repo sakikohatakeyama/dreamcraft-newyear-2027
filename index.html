@@ -1580,6 +1580,16 @@ html .ways .way .num .etn,html.p-wd .ways .way .num .etn{position:absolute;left:
 }
 @media(min-width:1101px){.grid .product .tags{gap:5px}.grid .product .tag{font-size:14.5px;padding:5px 8px;white-space:nowrap}}
 @media(max-width:760px){.grid:not(.single) .product .tag{white-space:nowrap;padding-left:5px;padding-right:5px;letter-spacing:0;font-size:min(3.2vw,14px)}}
+.original .p5box{flex-direction:column;flex-wrap:nowrap;justify-content:center;gap:14px;padding:26px 28px 24px}
+.p5when{font-size:24px;line-height:1.2}.p5when b{font-size:36px}.p5when .wk{font-size:.8em}
+.p5box .p5sum{gap:18px;font-size:22px}.p5box .p5sum i{font-size:18px}.p5box .p5sum b{font-size:42px}
+.p5gos{display:flex;gap:14px;justify-content:center}.p5gos .p5go{min-width:320px;justify-content:center;text-align:center;white-space:nowrap}
+.p5n{margin:0;font-size:15px;line-height:1.5}
+@media(max-width:1100px) and (min-width:761px){.p5box .p5sum{gap:10px;font-size:18px}.p5box .p5sum i{font-size:15px}.p5box .p5sum b{font-size:34px}}
+@media(max-width:760px){.original .p5box{padding:18px 12px;gap:12px}.p5when{font-size:18px}.p5when b{font-size:min(7.2vw,34px)}
+.p5box .p5sum{gap:7px;font-size:16px;align-items:flex-end;white-space:nowrap}.p5box .p5sum i{font-size:min(3.4vw,15px);line-height:1.35;margin-bottom:4px}.p5box .p5sum b{font-size:34px}
+.p5gos{flex-direction:column;width:100%;align-items:center;gap:9px}.p5gos .p5go{min-width:0;width:100%;max-width:320px}.p5n{font-size:13px;text-align:center}}
+@media(max-width:760px){.p5box .p5sum{width:100%;justify-content:center;gap:min(2vw,10px)}.p5box .p5sum span{flex:0 1 auto}.p5box .p5sum em{padding-bottom:8px}}
 
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
@@ -1633,7 +1643,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
   </div>
 </section>
 
-<nav class="nav" aria-label="特集メニュー"><a class="nav-title" href="https://www.rakuten.co.jp/d-craft/" target="_blank" rel="noopener" aria-label="ドリームクラフト＆ビッグボス 楽天市場店 トップページへ">DREAM CRAFT</a><button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="lbl">MENU</span></button><div class="nav-links" id="nav-links"><a class="not-end" href="#point">ポイントアップ</a><a href="#original">おすすめギフト</a><a href="#naire">名入れ</a><a href="#pickup">メーカーギフト</a><a href="#eto">干支デザイン</a><a href="#daily">普段のお酒</a><a href="#noshi"><span class="only-fes">お年賀のし</span><span class="only-after">のし</span></a></div></nav>
+<nav class="nav" aria-label="特集メニュー"><a class="nav-title" href="https://www.rakuten.co.jp/d-craft/" target="_blank" rel="noopener" aria-label="ドリームクラフト＆ビッグボス 楽天市場店 トップページへ">DREAM CRAFT</a><button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="lbl">MENU</span></button><div class="nav-links" id="nav-links"><a class="not-end" href="#point">ポイントアップ</a><a href="#original"><span class="only-fes">目玉商品</span><span class="only-after">おすすめギフト</span></a><a href="#naire">名入れ</a><a href="#pickup">メーカーギフト</a><a href="#eto">干支デザイン</a><a href="#daily">普段のお酒</a><a href="#noshi"><span class="only-fes">お年賀のし</span><span class="only-after">のし</span></a></div></nav>
 
 <!-- ===== 2. ポイントアップ ===== -->
 <section class="point not-end" id="point">
@@ -1704,11 +1714,26 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
 </section>
 <section class="original" id="original">
   <div class="original-inner">
-    <span id="point5"></span><div class="shead"><h2>おすすめギフト<br>エントリーで<br class="sp-br">ポイント<b class="n9"><span class="only-fes">9</span><span class="only-after">5</span></b>倍</h2></div>
-  <div class="p5box">
-    <p class="p5sum only-fes"><span><i>商品ポイント</i><b>5</b>倍</span><em>＋</em><span><i>エントリー特典</i><b>4</b>倍</span></p>
-    <p class="p5when"><span class="only-fes"><b>1.1</b><span class="wk">（金）</span><b>10:00</b>〜<b>1.3</b><span class="wk">（日）</span><b>23:59</b></span><span class="only-after"><b>2.1</b><span class="wk">（月）</span><b>9:59</b>まで</span></p>
-    <a class="p5go" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener">店内全品5倍にエントリー</a>
+    <span id="point5"></span><div class="shead"><h2><span class="only-fes">目玉商品<br>エントリーで<b class="n9"><span class="only-gold">13</span><span class="only-wd not-gold">11</span><span class="not-wd">9</span></b>倍</span><span class="only-after">おすすめギフト<br>エントリーで<br class="sp-br">ポイント<b class="n9">5</b>倍</span></h2></div>
+  <div class="p5box only-gold">
+    <p class="p5when"><b>1.1</b><span class="wk">（金）</span><b>0:00</b>〜<b>9:59</b></p>
+    <p class="p5sum"><span><i>商品ポイント</i><b>5</b>倍</span><em>＋</em><span><i>店内全品の<br class="sp-br">特典</i><b>6</b>倍</span><em>＋</em><span><i>ワンダフルデーの<br class="sp-br">特典</i><b>2</b>倍</span></p>
+    <div class="p5gos"><a class="p5go" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202612017x" target="_blank" rel="noopener">店内全品7倍にエントリー</a><a class="p5go" href="https://event.rakuten.co.jp/newyear/campaign/wonderful/" target="_blank" rel="noopener">ワンダフルデーにエントリー</a></div><p class="p5n">※ワンダフルデーは、合計3,000円（税込）以上のお買い物が対象です。</p>
+  </div>
+<div class="p5box only-wd not-gold">
+    <p class="p5when"><b>1.1</b><span class="wk">（金）</span><b>10:00</b>〜<b>23:59</b></p>
+    <p class="p5sum"><span><i>商品ポイント</i><b>5</b>倍</span><em>＋</em><span><i>店内全品の<br class="sp-br">特典</i><b>4</b>倍</span><em>＋</em><span><i>ワンダフルデーの<br class="sp-br">特典</i><b>2</b>倍</span></p>
+    <div class="p5gos"><a class="p5go" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener">店内全品5倍にエントリー</a><a class="p5go" href="https://event.rakuten.co.jp/newyear/campaign/wonderful/" target="_blank" rel="noopener">ワンダフルデーにエントリー</a></div><p class="p5n">※ワンダフルデーは、合計3,000円（税込）以上のお買い物が対象です。</p>
+  </div>
+<div class="p5box only-fes not-wd">
+    <p class="p5when"><b>1.2</b><span class="wk">（土）</span><b>0:00</b>〜<b>1.3</b><span class="wk">（日）</span><b>23:59</b></p>
+    <p class="p5sum"><span><i>商品ポイント</i><b>5</b>倍</span><em>＋</em><span><i>店内全品の<br class="sp-br">特典</i><b>4</b>倍</span></p>
+    <div class="p5gos"><a class="p5go" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener">店内全品5倍にエントリー</a></div>
+  </div>
+<div class="p5box only-after">
+    <p class="p5when"><b>2.1</b><span class="wk">（月）</span><b>9:59</b>まで</p>
+    
+    <div class="p5gos"><a class="p5go" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener">店内全品5倍にエントリー</a></div>
   </div>
 
     <div class="pickup-inner opick"><div class="pickup">
@@ -1717,7 +1742,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
       <div>
         <span class="lead">30種の飲み比べ</span>
         <h3>ビール祭り福袋 30種セット</h3>
-        <div class="tags"><span class="tag p5tag only-fes">エントリーで9倍</span><span class="tag">30種</span><span class="tag">本州送料無料</span></div>
+        <div class="tags"><span class="tag">30種</span><span class="tag">本州送料無料</span></div>
         <ul><li>30種・30本</li><li>4大メーカーの定番から、よなよなエールなどのクラフトビールまで</li></ul>
         <p class="note">いつもの銘柄も、はじめて飲む銘柄も、1本ずつ全部ちがう30種。<span class="only-fes">お正月の集まりで並べて選ぶのも楽しい、新年らしい福袋です。</span><span class="only-after">家族や友人と、並べて選ぶ時間も楽しい福袋です。</span></p>
         <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>新年会の手土産に、これ一箱。みんなで選びながら乾杯できますよ。</p></div>
@@ -1730,7 +1755,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
       <div>
         <span class="lead">12種の飲み比べ</span>
         <h3>ノンアルコールビール 12種セット</h3>
-        <div class="tags"><span class="tag p5tag only-fes">エントリーで9倍</span><span class="tag">Fセット</span><span class="tag">送料無料</span></div>
+        <div class="tags"><span class="tag">Fセット</span><span class="tag">送料無料</span></div>
         <ul><li>350ml × 12缶</li><li>オールフリー・ドライゼロ・カラダフリー・バドワイザー ZEROなど12種</li></ul>
         <p class="note">運転する日も、休肝日も、みんなと一緒に乾杯。メーカーごとの味のちがいを楽しめる、ノンアルビールだけの12種です。</p>
         <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>お酒を飲まない方への贈りものに迷ったら、これ。12本ぜんぶ味がちがいますよ。</p></div>
@@ -1738,30 +1763,30 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
       </div>
     </div>
     <div class="duo"><article class="duoc"><a class="ph" href="https://item.rakuten.co.jp/d-craft/4901777270022/" target="_blank" rel="noopener"><img src="img/item-bpf3s.png" width="600" height="600" alt="プレモル ギフトセット" loading="lazy"></a>
-<span class="tag p5tag only-fes">エントリーで9倍</span><small class="mk">サントリー</small><h3>プレモル ギフトセット</h3><p class="sp">350ml × 12缶</p><p class="in">ザ・プレミアム・モルツ12本</p>
+<small class="mk">サントリー</small><h3>プレモル ギフトセット</h3><p class="sp">350ml × 12缶</p><p class="in">ザ・プレミアム・モルツ12本</p>
 <p class="yen"><b>2,766</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/4901777270022/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10022420&amp;itype=1" target="_blank" rel="noopener" aria-label="プレモル ギフトセットをお気に入りに登録" title="お気に入りに登録"></a></div></article>
 <article class="duoc"><a class="ph" href="https://item.rakuten.co.jp/d-craft/4901880897581-ec/" target="_blank" rel="noopener"><img src="img/yev3dec.jpg" width="600" height="600" alt="ヱビス 5種セット" loading="lazy"></a>
-<span class="tag p5tag only-fes">エントリーで9倍</span><small class="mk">サッポロ</small><h3>ヱビス 5種セット</h3><p class="sp">350ml × 11缶</p><p class="in">ヱビス2・プレミアムエール2・プレミアムブラック2・星月夜2・麦紡ぐ3</p>
+<small class="mk">サッポロ</small><h3>ヱビス 5種セット</h3><p class="sp">350ml × 11缶</p><p class="in">ヱビス2・プレミアムエール2・プレミアムブラック2・星月夜2・麦紡ぐ3</p>
 <p class="yen"><b>2,957</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/4901880897581-ec/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10014955&amp;itype=1" target="_blank" rel="noopener" aria-label="ヱビス 5種セットをお気に入りに登録" title="お気に入りに登録"></a></div></article>
 <article class="duoc"><a class="ph" href="https://item.rakuten.co.jp/d-craft/2101900000300/" target="_blank" rel="noopener"><img src="img/gft-s.jpg" width="600" height="600" alt="サッポロ ビールセット" loading="lazy"></a>
-<span class="tag p5tag only-fes">エントリーで9倍</span><small class="mk">ビール</small><h3>サッポロ ビールセット</h3><p class="sp">350ml × 12缶<br class="sp-br">＋おつまみ2個</p><p class="in">ラガー2・黒ラベル2・ヱビス4種など12本＋チーズスナック2個</p>
+<small class="mk">ビール</small><h3>サッポロ ビールセット</h3><p class="sp">350ml × 12缶<br class="sp-br">＋おつまみ2個</p><p class="in">ラガー2・黒ラベル2・ヱビス4種など12本＋チーズスナック2個</p>
 <p class="yen"><b>4,380</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2101900000300/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10019763&amp;itype=1" target="_blank" rel="noopener" aria-label="サッポロ ビールセットをお気に入りに登録" title="お気に入りに登録"></a></div></article>
 <article class="duoc"><a class="ph" href="https://item.rakuten.co.jp/d-craft/2140110000694/" target="_blank" rel="noopener"><img src="img/gft-d.jpg" width="600" height="600" alt="糖質ゼロ・糖質オフ 12種セット" loading="lazy"></a>
-<span class="tag p5tag only-fes">エントリーで9倍</span><small class="mk">ビール</small><h3>糖質ゼロ・糖質オフ 12種セット</h3><p class="sp">350ml × 12缶</p><p class="in">一番搾り 糖質ゼロ・パーフェクトサントリービール・極ZEROなど12種</p>
+<small class="mk">ビール</small><h3>糖質ゼロ・糖質オフ 12種セット</h3><p class="sp">350ml × 12缶</p><p class="in">一番搾り 糖質ゼロ・パーフェクトサントリービール・極ZEROなど12種</p>
 <p class="yen"><b>3,980</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2140110000694/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10022164&amp;itype=1" target="_blank" rel="noopener" aria-label="糖質ゼロ・糖質オフ 12種セットをお気に入りに登録" title="お気に入りに登録"></a></div></article>
 <article class="duoc"><a class="ph" href="https://item.rakuten.co.jp/d-craft/2180070000044/" target="_blank" rel="noopener"><img src="img/set-highball24.jpg" width="600" height="600" alt="究極のハイボール缶 24種セット" loading="lazy"></a>
-<span class="tag p5tag only-fes">エントリーで9倍</span><small class="mk">ハイボール</small><h3>究極のハイボール缶 24種セット</h3><p class="sp">24種・24本</p><p class="in">角ハイボール・トリス・大山・山陰・カバランなど24種</p>
+<small class="mk">ハイボール</small><h3>究極のハイボール缶 24種セット</h3><p class="sp">24種・24本</p><p class="in">角ハイボール・トリス・大山・山陰・カバランなど24種</p>
 <p class="yen"><b>6,899</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2180070000044/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10024347&amp;itype=1" target="_blank" rel="noopener" aria-label="究極のハイボール缶 24種セットをお気に入りに登録" title="お気に入りに登録"></a></div></article>
 <article class="duoc"><a class="ph" href="https://item.rakuten.co.jp/d-craft/2180060000085/" target="_blank" rel="noopener"><img src="img/p5-matsui.jpg" width="600" height="600" alt="マツイウイスキー 3本セット" loading="lazy"></a>
-<span class="tag p5tag only-fes">エントリーで9倍</span><small class="mk">ウイスキー</small><h3>マツイウイスキー 3本セット</h3><p class="sp">200ml × 3本</p><p class="in">倉吉・鳥取・山陰の飲み比べ</p>
+<small class="mk">ウイスキー</small><h3>マツイウイスキー 3本セット</h3><p class="sp">200ml × 3本</p><p class="in">倉吉・鳥取・山陰の飲み比べ</p>
 <p class="yen"><b>3,397</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2180060000085/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10024468&amp;itype=1" target="_blank" rel="noopener" aria-label="マツイウイスキー 3本セットをお気に入りに登録" title="お気に入りに登録"></a></div></article>
 <article class="duoc"><a class="ph" href="https://item.rakuten.co.jp/d-craft/2180060000092/" target="_blank" rel="noopener"><img src="img/p5-matsui5.jpg" width="600" height="600" alt="マツイウイスキー 5本セット" loading="lazy"></a>
-<span class="tag p5tag only-fes">エントリーで9倍</span><small class="mk">ウイスキー</small><h3>マツイウイスキー 5本セット</h3><p class="sp">200ml × 5本</p><p class="in">倉吉 シェリーカスク・鳥取2種・山陰2種。専用ギフトボックス入り</p>
+<small class="mk">ウイスキー</small><h3>マツイウイスキー 5本セット</h3><p class="sp">200ml × 5本</p><p class="in">倉吉 シェリーカスク・鳥取2種・山陰2種。専用ギフトボックス入り</p>
 <p class="yen"><b>4,799</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2180060000092/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10024469&amp;itype=1" target="_blank" rel="noopener" aria-label="マツイウイスキー 5本セットをお気に入りに登録" title="お気に入りに登録"></a></div></article>
 <article class="duoc"><a class="ph" href="https://item.rakuten.co.jp/d-craft/2199010000167/" target="_blank" rel="noopener"><img src="img/p5-tsumami.jpg" width="600" height="600" alt="菊正宗 ご当地つまみ 11種" loading="lazy"></a>
-<span class="tag p5tag only-fes">エントリーで9倍</span><small class="mk">おつまみ</small><h3>菊正宗 ご当地つまみ 11種</h3><p class="sp">11種・11袋</p><p class="in">お酒に合う、全国のご当地の味を食べ比べ</p>
+<small class="mk">おつまみ</small><h3>菊正宗 ご当地つまみ 11種</h3><p class="sp">11種・11袋</p><p class="in">お酒に合う、全国のご当地の味を食べ比べ</p>
 <p class="yen"><b>3,580</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2199010000167/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10024789&amp;itype=1" target="_blank" rel="noopener" aria-label="菊正宗 ご当地つまみ 11種をお気に入りに登録" title="お気に入りに登録"></a></div></article>
-</div></div><p class="stocknote center"><span class="only-fes">※9倍は、商品ポイント5倍（通常1倍を含む）に、エントリー特典の4倍を合わせた倍率です。<br>商品ポイント5倍は1月3日23:59までです。</span><span class="only-after">※5倍は、通常ポイント1倍を含みます。</span><br>エントリー特典の獲得上限は3,000ポイント<br class="sp-br">（期間限定）です。</p><h3 class="more-h">こちらの飲み比べギフトも<br class="sp-br">チェック</h3><div class="filters orig-f" role="group" aria-label="オリジナルギフトを種類で絞り込む">
+</div></div><p class="stocknote center"><span class="only-gold">※13倍は、商品ポイント5倍（通常1倍を含む）に、店内全品7倍の特典6倍とワンダフルデーの2倍を合わせた倍率です。<br>両方にエントリーが必要です。獲得上限は、店内全品7倍が10,000ポイント、ワンダフルデーが1,000ポイント（期間限定）です。</span><span class="only-wd not-gold">※11倍は、商品ポイント5倍（通常1倍を含む）に、店内全品5倍の特典4倍とワンダフルデーの2倍を合わせた倍率です。<br>両方にエントリーが必要です。獲得上限は、店内全品5倍が3,000ポイント、ワンダフルデーが1,000ポイント（期間限定）です。</span><span class="only-fes not-wd">※9倍は、商品ポイント5倍（通常1倍を含む）に、店内全品5倍の特典4倍を合わせた倍率です。<br>エントリー特典の獲得上限は3,000ポイント（期間限定）です。</span><span class="only-fes"><br>商品ポイント5倍は1月3日23:59までです。</span><span class="only-after">※5倍は、通常ポイント1倍を含みます。<br>エントリー特典の獲得上限は3,000ポイント（期間限定）です。</span></p><h3 class="more-h">こちらの飲み比べギフトも<br class="sp-br">チェック</h3><div class="filters orig-f" role="group" aria-label="オリジナルギフトを種類で絞り込む">
       <button type="button" aria-pressed="true" data-orig="all">すべて</button>
       <button type="button" aria-pressed="false" data-orig="beer">ビール</button>
       <button type="button" aria-pressed="false" data-orig="sake">日本酒</button>

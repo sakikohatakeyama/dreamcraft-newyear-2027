@@ -1530,6 +1530,15 @@ html .ways .way .num .etn,html.p-wd .ways .way .num .etn{position:absolute;left:
 @media(max-width:1100px) and (min-width:761px){.p5grid .dcard .yen{font-size:12.5px}}
 @media(max-width:760px){.duo{margin-top:16px}}
 
+.original .shead h2 .n9{font-family:Jost,sans-serif;font-weight:600;font-size:1.9em;line-height:.8;color:#ffe08a;margin:0 .06em;letter-spacing:0}
+.original .shead{margin-bottom:22px}.original .p5box{position:relative;z-index:1;color:#2a1613;margin-bottom:52px}
+.more-h{color:#fff;text-align:center;font-size:30px;font-weight:700;letter-spacing:.05em;line-height:1.4;margin:64px 0 22px}
+@media(max-width:760px){.original .p5box{margin-bottom:44px}.more-h{font-size:min(6.6vw,30px);margin:44px 0 18px}}
+.duo .dcard .p5tag{color:#fff}
+@media(min-width:1001px){html.p-wd:not(.p-gold) .ways .way.five:not(.solo) .huge{font-size:74px;margin:8px 0 0;flex-wrap:nowrap}html.p-wd:not(.p-gold) .ways .way.five:not(.solo) .huge b{font-size:290px;line-height:.8}}
+.p5when .only-after{font-size:1.15em}
+@media(min-width:1001px){html.p-fes:not(.p-wd) .ways .way.five:not(.solo) .huge{font-size:80px;margin:8px 0 0;flex-wrap:nowrap}html.p-fes:not(.p-wd) .ways .way.five:not(.solo) .huge b{font-size:290px;line-height:.8}}
+
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
 </head>
@@ -1582,7 +1591,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
   </div>
 </section>
 
-<nav class="nav" aria-label="特集メニュー"><a class="nav-title" href="https://www.rakuten.co.jp/d-craft/" target="_blank" rel="noopener" aria-label="ドリームクラフト＆ビッグボス 楽天市場店 トップページへ">DREAM CRAFT</a><button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="lbl">MENU</span></button><div class="nav-links" id="nav-links"><a class="not-end" href="#point">ポイントアップ</a><a href="#original">オリジナルギフト</a><a href="#naire">名入れ</a><a href="#pickup">メーカーギフト</a><a href="#eto">干支デザイン</a><a href="#daily">普段のお酒</a><a href="#noshi"><span class="only-fes">お年賀のし</span><span class="only-after">のし</span></a></div></nav>
+<nav class="nav" aria-label="特集メニュー"><a class="nav-title" href="https://www.rakuten.co.jp/d-craft/" target="_blank" rel="noopener" aria-label="ドリームクラフト＆ビッグボス 楽天市場店 トップページへ">DREAM CRAFT</a><button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="lbl">MENU</span></button><div class="nav-links" id="nav-links"><a class="not-end" href="#point">ポイントアップ</a><a href="#original">おすすめギフト</a><a href="#naire">名入れ</a><a href="#pickup">メーカーギフト</a><a href="#eto">干支デザイン</a><a href="#daily">普段のお酒</a><a href="#noshi"><span class="only-fes">お年賀のし</span><span class="only-after">のし</span></a></div></nav>
 
 <!-- ===== 2. ポイントアップ ===== -->
 <section class="point not-end" id="point">
@@ -1644,44 +1653,29 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
 <section class="choose" id="choose">
   <div class="shead"><h2><span class="only-wd">新年の乾杯は、<br class="sp-br">うまいお酒で</span><span class="not-wd">贈るお酒も<span class="gap"></span><br class="sp-br">いつものお酒も</span></h2><p>贈る相手に合わせて選べるギフトを中心に、<br class="pc-br">普段のお酒までそろえました。</p></div>
   <div class="choices">
-    <a class="choice" href="#original"><div class="top"><h3>お店で組んだ、<br>オリジナルギフト</h3></div><img src="img/fukubukuro30.jpg" alt="" loading="lazy"><p>ビールも日本酒も、当店が選んだ飲み比べ。</p><span class="linktext">オリジナルを見る</span></a>
+    <a class="choice" href="#original"><div class="top"><h3>贈って喜ばれる、<br>おすすめギフト</h3></div><img src="img/fukubukuro30.jpg" alt="" loading="lazy"><p>ビールもウイスキーも、当店が選んだギフト。</p><span class="linktext">おすすめを見る</span></a>
     <a class="choice" href="#naire"><div class="top"><h3>世界にひとつの、<br>名入れのお酒</h3></div><img src="img/na-kaku.jpg" alt="" loading="lazy"><p>お名前や写真を入れて、特別な一本に。</p><span class="linktext">名入れを見る</span></a>
     <a class="choice" href="#pickup"><div class="top"><h3>安心の定番、<br>メーカーギフト</h3></div><img src="img/ye3d.jpg" alt="" loading="lazy"><p>サントリー・アサヒ・キリン・サッポロから。</p><span class="linktext">メーカーギフトを見る</span></a>
     <a class="choice" href="#eto"><div class="top"><h3><span class="only-fes">お正月らしく、<br>干支デザイン缶</span><span class="only-after">今だけの、<br>干支デザイン缶</span></h3></div><img src="img/item-bpck3s.png" alt="" loading="lazy"><p><span class="only-fes">2027年「未」の缶で、お年賀の手土産にも。</span><span class="only-after">2027年「未」の缶で、ちょっとした手土産にも。</span></p><span class="linktext">干支デザインを見る</span></a>
     <a class="choice" href="#daily"><div class="top"><h3>自分に、家族に。<br>普段のお酒</h3></div><img src="img/cs-superdry.jpg" alt="" loading="lazy"><p>いつもの一杯も、<span class="not-end">ケースでまとめて<span class="not-gold">5</span><span class="only-gold">7</span>倍。</span></p><span class="linktext">普段のお酒を見る</span></a>
   </div>
 </section>
-<section class="p5sec" id="point5">
-  <div class="shead"><h2>おすすめギフト<br>エントリーで<br class="sp-br">ポイント<b class="n9">9</b>倍</h2></div>
-  <div class="p5box">
-    <p class="p5sum"><span><i>商品ポイント</i><b>5</b>倍</span><em>＋</em><span><i>エントリー特典</i><b>4</b>倍</span></p>
-    <p class="p5when"><b>1.1</b><span class="wk">（金）</span><b>10:00</b>〜<br class="sp-br"><b>2.1</b><span class="wk">（月）</span><b>9:59</b></p>
-    <a class="p5go" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener">店内全品5倍にエントリー</a>
-  </div>
-  <div class="dgrid p5grid">
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2101900000423/" target="_blank" rel="noopener"><img src="img/fukubukuro30.jpg" width="600" height="600" alt="ビール祭り福袋 30種セット" loading="lazy"><small>ビール</small><b>ビール祭り福袋 30種セット</b><i>30種・30本</i><p class="yen"><b>9,188</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901777270022/" target="_blank" rel="noopener"><img src="img/item-bpf3s.png" width="600" height="600" alt="プレモル ギフトセット" loading="lazy"><small>サントリー</small><b>プレモル ギフトセット</b><i>350ml × 12缶</i><p class="yen"><b>2,766</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901880897581-ec/" target="_blank" rel="noopener"><img src="img/yev3dec.jpg" width="600" height="600" alt="ヱビス 5種セット" loading="lazy"><small>サッポロ</small><b>ヱビス 5種セット</b><i>350ml × 11缶</i><p class="yen"><b>2,957</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2101900000300/" target="_blank" rel="noopener"><img src="img/gft-s.jpg" width="600" height="600" alt="サッポロ ビールセット" loading="lazy"><small>サッポロ</small><b>サッポロ ビールセット</b><i>350ml × 12缶</i><p class="yen"><b>4,380</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2140110000694/" target="_blank" rel="noopener"><img src="img/gft-d.jpg" width="600" height="600" alt="健康志向の ビール12種" loading="lazy"><small>糖質ゼロ・糖質オフ</small><b>健康志向の ビール12種</b><i>350ml × 12缶</i><p class="yen"><b>3,980</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2180070000044/" target="_blank" rel="noopener"><img src="img/set-highball24.jpg" width="600" height="600" alt="究極の ハイボール缶 24種" loading="lazy"><small>ハイボール</small><b>究極の ハイボール缶 24種</b><i>24種・24本</i><p class="yen"><b>6,899</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2140110000779/" target="_blank" rel="noopener"><img src="img/gft-f.jpg" width="600" height="600" alt="ノンアルビール 12種セット" loading="lazy"><small>ノンアルコール</small><b>ノンアルビール 12種セット</b><i>350ml × 12本</i><p class="yen"><b>3,281</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2180060000085/" target="_blank" rel="noopener"><img src="img/p5-matsui.jpg" width="600" height="600" alt="マツイウイスキー 3本セット" loading="lazy"><small>ウイスキー</small><b>マツイウイスキー 3本セット</b><i>倉吉・鳥取・山陰<br>各200ml</i><p class="yen"><b>3,397</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2180060000092/" target="_blank" rel="noopener"><img src="img/p5-matsui5.jpg" width="600" height="600" alt="マツイウイスキー 5本セット" loading="lazy"><small>ウイスキー</small><b>マツイウイスキー 5本セット</b><i>倉吉・鳥取・山陰<br>5種 各200ml</i><p class="yen"><b>4,799</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2199010000167/" target="_blank" rel="noopener"><img src="img/p5-tsumami.jpg" width="600" height="600" alt="菊正宗 ご当地つまみ 11種" loading="lazy"><small>おつまみ</small><b>菊正宗 ご当地つまみ 11種</b><i>全国の味を11袋</i><p class="yen"><b>3,580</b>円<small>（税込）</small></p></a>
-  </div>
-  <p class="stocknote center">※9倍は、商品ポイント5倍（通常1倍を含む）に、エントリー特典の4倍を合わせた倍率です。<br>エントリー特典の獲得上限は3,000ポイント<br class="sp-br">（期間限定）です。</p>
-</section>
 <section class="original" id="original">
   <div class="original-inner">
-    <div class="shead"><h2>ドリームクラフトの<br>オリジナルギフト</h2><p>お店で組んだ飲み比べセット。<br class="sp-br">ビールはもちろん、<br class="pc-br">ノンアル・ハイボール・ウイスキー・日本酒まで。</p></div>
+    <span id="point5"></span><div class="shead"><h2>おすすめギフト<br>エントリーで<br class="sp-br">ポイント<b class="n9"><span class="only-fes">9</span><span class="only-after">5</span></b>倍</h2></div>
+  <div class="p5box">
+    <p class="p5sum only-fes"><span><i>商品ポイント</i><b>5</b>倍</span><em>＋</em><span><i>エントリー特典</i><b>4</b>倍</span></p>
+    <p class="p5when"><span class="only-fes"><b>1.1</b><span class="wk">（金）</span><b>10:00</b>〜<b>1.3</b><span class="wk">（日）</span><b>23:59</b></span><span class="only-after"><b>2.1</b><span class="wk">（月）</span><b>9:59</b>まで</span></p>
+    <a class="p5go" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener">店内全品5倍にエントリー</a>
+  </div>
+
     <div class="pickup-inner opick"><div class="pickup">
       <span class="ribbon">全部ちがう30種が届く</span>
       <a class="ph photo" href="https://item.rakuten.co.jp/d-craft/2101900000423/" target="_blank" rel="noopener"><img src="img/fukubukuro30.jpg" width="600" height="600" alt="ビール祭り福袋 30種セット 30種" loading="lazy"></a>
       <div>
         <span class="lead">DREAM CRAFT ｜ 30種の飲み比べ</span>
         <h3>ビール祭り福袋 30種セット</h3>
-        <div class="tags"><span class="tag p5tag">ポイント5倍</span><span class="tag">30種</span><span class="tag">本州送料無料</span></div>
+        <div class="tags"><span class="tag p5tag only-fes">ポイント5倍</span><span class="tag">30種</span><span class="tag">本州送料無料</span></div>
         <ul><li>30種・30本</li><li>4大メーカーの定番から、よなよなエールなどのクラフトビールまで</li></ul>
         <p class="note">いつもの銘柄も、はじめて飲む銘柄も、1本ずつ全部ちがう30種。<span class="only-fes">お正月の集まりで並べて選ぶのも楽しい、新年らしい福袋です。</span><span class="only-after">家族や友人と、並べて選ぶ時間も楽しい福袋です。</span></p>
         <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>新年会の手土産に、これ一箱。みんなで選びながら乾杯できますよ。</p></div>
@@ -1694,20 +1688,22 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
       <div>
         <span class="lead">DREAM CRAFT ｜ 12種の飲み比べ</span>
         <h3>ノンアルコールビール 12種セット</h3>
-        <div class="tags"><span class="tag p5tag">ポイント5倍</span><span class="tag">Fセット</span><span class="tag">送料無料</span></div>
+        <div class="tags"><span class="tag p5tag only-fes">ポイント5倍</span><span class="tag">Fセット</span><span class="tag">送料無料</span></div>
         <ul><li>350ml × 12缶</li><li>オールフリー・ドライゼロ・カラダフリー・バドワイザー ZEROなど12種</li></ul>
         <p class="note">運転する日も、休肝日も、みんなと一緒に乾杯。メーカーごとの味のちがいを楽しめる、ノンアルビールだけの12種です。</p>
         <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>お酒を飲まない方への贈りものに迷ったら、これ。12本ぜんぶ味がちがいますよ。</p></div>
         <p class="yen"><b>3,281</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2140110000779/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10015083&amp;itype=1" target="_blank" rel="noopener" aria-label="ノンアルコールビール 12種セット Fセットをお気に入りに登録" title="お気に入りに登録"></a></div>
       </div>
     </div>
-    <div class="duo"><a class="dcard" href="https://item.rakuten.co.jp/d-craft/2101900000300/" target="_blank" rel="noopener"><img src="img/gft-s.jpg" width="600" height="600" alt="サッポロ ビールセット" loading="lazy"><span class="tag p5tag">ポイント5倍</span><small>ビール</small><b>サッポロ ビールセット</b><i>350ml × 12缶<br>＋おつまみ2個</i><p class="yen"><b>4,380</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2140110000694/" target="_blank" rel="noopener"><img src="img/gft-d.jpg" width="600" height="600" alt="糖質ゼロ・糖質オフ 12種セット" loading="lazy"><span class="tag p5tag">ポイント5倍</span><small>ビール</small><b>糖質ゼロ・糖質オフ 12種セット</b><i>350ml × 12缶</i><p class="yen"><b>3,980</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2101900000157/" target="_blank" rel="noopener"><img src="img/gft-z.jpg" width="600" height="600" alt="国産ビール12種飲み比べセット" loading="lazy"><span class="tag p5tag">ポイント5倍</span><small>ビール</small><b>国産ビール<br>12種飲み比べセット</b><i>350ml × 12缶</i><p class="yen"><b>3,998</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2180070000044/" target="_blank" rel="noopener"><img src="img/set-highball24.jpg" width="600" height="600" alt="究極のハイボール缶 24種セット" loading="lazy"><span class="tag p5tag">ポイント5倍</span><small>ハイボール</small><b>究極のハイボール缶 24種セット</b><i>24種・24本</i><p class="yen"><b>6,899</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2180060000085/" target="_blank" rel="noopener"><img src="img/p5-matsui.jpg" width="600" height="600" alt="マツイウイスキー 3本セット" loading="lazy"><span class="tag p5tag">ポイント5倍</span><small>ウイスキー</small><b>マツイウイスキー 3本セット</b><i>倉吉・鳥取・山陰<br>各200ml</i><p class="yen"><b>3,397</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2180060000092/" target="_blank" rel="noopener"><img src="img/p5-matsui5.jpg" width="600" height="600" alt="マツイウイスキー 5本セット" loading="lazy"><span class="tag p5tag">ポイント5倍</span><small>ウイスキー</small><b>マツイウイスキー 5本セット</b><i>倉吉・鳥取・山陰<br>5種 各200ml</i><p class="yen"><b>4,799</b>円<small>（税込）</small></p></a>
-</div></div><div class="filters orig-f" role="group" aria-label="オリジナルギフトを種類で絞り込む">
+    <div class="duo"><a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901777270022/" target="_blank" rel="noopener"><img src="img/item-bpf3s.png" width="600" height="600" alt="プレモル ギフトセット" loading="lazy"><span class="tag p5tag only-fes">ポイント5倍</span><small>サントリー</small><b>プレモル ギフトセット</b><i>350ml × 12缶</i><p class="yen"><b>2,766</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901880897581-ec/" target="_blank" rel="noopener"><img src="img/yev3dec.jpg" width="600" height="600" alt="ヱビス 5種セット" loading="lazy"><span class="tag p5tag only-fes">ポイント5倍</span><small>サッポロ</small><b>ヱビス 5種セット</b><i>350ml × 11缶</i><p class="yen"><b>2,957</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2101900000300/" target="_blank" rel="noopener"><img src="img/gft-s.jpg" width="600" height="600" alt="サッポロ ビールセット" loading="lazy"><span class="tag p5tag only-fes">ポイント5倍</span><small>ビール</small><b>サッポロ ビールセット</b><i>350ml × 12缶<br>＋おつまみ2個</i><p class="yen"><b>4,380</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2140110000694/" target="_blank" rel="noopener"><img src="img/gft-d.jpg" width="600" height="600" alt="糖質ゼロ・糖質オフ 12種セット" loading="lazy"><span class="tag p5tag only-fes">ポイント5倍</span><small>ビール</small><b>糖質ゼロ・糖質オフ 12種セット</b><i>350ml × 12缶</i><p class="yen"><b>3,980</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2180070000044/" target="_blank" rel="noopener"><img src="img/set-highball24.jpg" width="600" height="600" alt="究極のハイボール缶 24種セット" loading="lazy"><span class="tag p5tag only-fes">ポイント5倍</span><small>ハイボール</small><b>究極のハイボール缶 24種セット</b><i>24種・24本</i><p class="yen"><b>6,899</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2180060000085/" target="_blank" rel="noopener"><img src="img/p5-matsui.jpg" width="600" height="600" alt="マツイウイスキー 3本セット" loading="lazy"><span class="tag p5tag only-fes">ポイント5倍</span><small>ウイスキー</small><b>マツイウイスキー 3本セット</b><i>倉吉・鳥取・山陰<br>各200ml</i><p class="yen"><b>3,397</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2180060000092/" target="_blank" rel="noopener"><img src="img/p5-matsui5.jpg" width="600" height="600" alt="マツイウイスキー 5本セット" loading="lazy"><span class="tag p5tag only-fes">ポイント5倍</span><small>ウイスキー</small><b>マツイウイスキー 5本セット</b><i>倉吉・鳥取・山陰<br>5種 各200ml</i><p class="yen"><b>4,799</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2199010000167/" target="_blank" rel="noopener"><img src="img/p5-tsumami.jpg" width="600" height="600" alt="菊正宗ご当地つまみ 11種" loading="lazy"><span class="tag p5tag only-fes">ポイント5倍</span><small>おつまみ</small><b>菊正宗<br>ご当地つまみ 11種</b><i>全国の味を11袋</i><p class="yen"><b>3,580</b>円<small>（税込）</small></p></a>
+</div></div><p class="stocknote center"><span class="only-fes">※9倍は、商品ポイント5倍（通常1倍を含む）に、エントリー特典の4倍を合わせた倍率です。<br>商品ポイント5倍は1月3日23:59までです。</span><span class="only-after">※5倍は、通常ポイント1倍を含みます。</span><br>エントリー特典の獲得上限は3,000ポイント<br class="sp-br">（期間限定）です。</p><h3 class="more-h">ほかの飲み比べギフト</h3><div class="filters orig-f" role="group" aria-label="オリジナルギフトを種類で絞り込む">
       <button type="button" aria-pressed="true" data-orig="all">すべて</button>
       <button type="button" aria-pressed="false" data-orig="beer">ビール</button>
       <button type="button" aria-pressed="false" data-orig="sake">日本酒</button>
@@ -2008,7 +2004,7 @@ function card(p,i){
 document.querySelector('#masters-grid').innerHTML=products.filter(p=>p.cat==='limited'&&p.brand==='suntory').map(p=>`<a class="mini" href="${link(p)}" target="_blank" rel="noopener"><img src="img/${p.img}" width="${p.w}" height="${p.h}" alt="${p.name} ${p.id}" loading="lazy"><span class="q">水泉動 <b>×${(p.inside.match(/水泉動(\d)/)||[])[1]||''}本</b></span><span class="nm">${p.id}｜${p.spec.replace('350ml × ','')}</span>${yen(p.url).replace(/(<\/?)p\b/g,"$1span")}<span class="go">商品を見る ›</span></a>`).join('');
 document.querySelector('#all-grid').innerHTML=products.map(card).join('');
 document.querySelector('#brands').innerHTML=Object.entries(BRANDS).map(([k,b])=>`<button type="button" class="brand-card" data-brand="${k}" aria-pressed="false" style="--bc:${b.c}"><span class="en">${b.en}</span><b>${b.name}</b><small>商品を見る</small></button>`).join('');
-const FEAT=['2101900000423','2140110000779','2101900000300','2140110000694','2101900000157','2180070000044'];
+const FEAT=['2101900000423','2140110000779','2101900000300','2140110000694','2180070000044'];
 document.querySelector('#orig-grid').innerHTML=originals.map(o=>`<article class="product" data-orig="${o.cat}"${FEAT.includes(o.url)?' data-feat="1" hidden':''}>
     <div class="tags">${o.nonalc?'<span class="tag nonalc">ノンアルコール</span>':''}<span class="tag">${o.tag}</span>${o.ships?`<span class="tag when">${o.ships}</span>`:whenTag(o.when)}</div>
     <a class="ph photo cover" href="${ITEM+o.url}/" target="_blank" rel="noopener"><img src="img/${o.img}" width="600" height="600" alt="${o.name} ${o.id}" loading="lazy"></a>

@@ -1549,6 +1549,37 @@ html .ways .way .num .etn,html.p-wd .ways .way .num .etn{position:absolute;left:
 .duoc>*{max-width:100%}.duoc .in,.duoc h3{overflow-wrap:anywhere}@media(max-width:760px){.duoc .in{word-break:normal}}
 @media(max-width:360px){.grid .product .yen{font-size:4.4vw}}
 @media(max-width:760px){#orig-grid .maker{font-size:min(3.2vw,14px);letter-spacing:0;white-space:nowrap}}
+@media(max-width:760px){
+.grid:not(.single) .product{padding:10px 10px 12px}
+.grid:not(.single) .product .tags{margin:0;line-height:1.3;gap:4px}
+.grid:not(.single) .product .ph{margin:6px 0 8px}
+.grid:not(.single) .product .maker,.duoc .mk{display:none}
+.grid:not(.single) .product h3{line-height:1.35}
+.grid:not(.single) .product .spec{margin:3px 0 0;font-size:12px;line-height:1.45}
+.grid:not(.single) .product .inside,.duoc .in{font-size:12px;line-height:1.5;margin:2px 0 0;word-break:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.grid:not(.single) .product .ship{margin:2px 0 0;font-size:11px;line-height:1.4}
+.grid:not(.single) .product .yen,.duoc .yen{padding:5px 0 6px;line-height:1.1}
+.grid:not(.single) .product .btn-row .buy,.duoc .btn-row .buy{min-height:38px}
+.grid:not(.single) .product .btn.fav,.duoc .btn.fav{width:36px;min-width:36px;height:36px;min-height:36px}
+.duoc{padding:10px 10px 12px}.duoc .ph{margin-bottom:8px}.duoc .p5tag{margin-bottom:6px;padding:5px 8px}.duoc h3{line-height:1.35;margin-bottom:3px}.duoc .sp{font-size:13px;margin:0}
+}
+@media(min-width:761px){
+.grid .product .tag{font-size:15px;padding:5px 10px}
+.grid .product .maker{font-size:16px}.grid .product h3{font-size:22px;line-height:1.4}
+.grid .product .spec{font-size:16px;line-height:1.5}.grid .product .inside{font-size:17px;line-height:1.6}.grid .product .ship{font-size:15.5px;margin-bottom:0}
+.grid .product .yen{font-size:25px;padding:10px 0}.grid .product .btn-row .buy{font-size:18px;min-height:52px}
+.duoc .mk{font-size:16px}.duoc h3{font-size:26px}.duoc .sp{font-size:18px}.duoc .in{font-size:17px}.duoc .btn-row .buy{font-size:18px}
+.ncard,.dcard{font-size:16px}
+}
+@media(min-width:761px) and (max-width:1100px){.grid .product h3{font-size:18px}.grid .product .inside,.grid .product .spec{font-size:15px}.grid .product .tag,.grid .product .maker,.grid .product .ship{font-size:14px}.grid .product .yen{font-size:18px}.grid .product .btn-row .buy{font-size:15px;min-height:46px}.duoc h3{font-size:21px}.duoc .in{font-size:16px}}
+@media(max-width:760px){
+.grid:not(.single) .product h3,.duoc h3{font-size:min(4.2vw,20px)}
+.grid:not(.single) .product .tag{font-size:12.5px}
+.grid:not(.single) .product .spec{font-size:13.5px}.grid:not(.single) .product .inside,.duoc .in{font-size:14px}.grid:not(.single) .product .ship{font-size:13px}.duoc .sp{font-size:14.5px}
+.grid:not(.single) .product .btn-row .buy,.duoc .btn-row .buy{font-size:14.5px;min-height:40px}
+}
+@media(min-width:1101px){.grid .product .tags{gap:5px}.grid .product .tag{font-size:14.5px;padding:5px 8px;white-space:nowrap}}
+@media(max-width:760px){.grid:not(.single) .product .tag{white-space:nowrap;padding-left:5px;padding-right:5px;letter-spacing:0;font-size:min(3.2vw,14px)}}
 
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
@@ -2003,13 +2034,13 @@ const originals=[
  {cat:'light',rid:'10021737',id:'30種',name:'チューハイ 30種 お祭りセット',spec:'30本',inside:'贅沢搾り・氷結・Slat・本搾りなど30種',url:'2114900000515',img:'set-chuhai30.jpg',tag:'新年会にもぴったり',when:'now'},
  {cat:'light',rid:'10019859',id:'24種',name:'究極のノンアルコール 24種セット',spec:'350ml × 24缶',inside:'ビールテイスト11種・サワーテイスト13種',url:'2131820000111',img:'set-nonal24.jpg',tag:'お酒を飲まない方へ',when:'now',ship:'送料無料',nonalc:true},
  {cat:'whisky',rid:'10014279',id:'5種',name:'世界のウイスキー 5種セット',spec:'180ml・200ml × 5本＋<span style="display:inline-block">麻の葉文様コースター</span>',inside:'角瓶・ジムビーム・ブラック＆ホワイト・ホワイトホース・デュワーズ',url:'2108120000431',img:'gft-whisky5.jpg',tag:'麻の葉コースター付き',when:'now'},
- {cat:'sake',rid:'10021295',id:'5選 vol.2',name:'金賞受賞酒 5選',spec:'300ml × 5本',inside:'北秋田 大吟醸・奥の松・蓬莱・仁勇・七賢',url:'2180010000745',img:'gft-sake5-2.jpg',tag:'金賞受賞酒の飲み比べ',when:'now',ships:'1月15日以降発送'},
+ {cat:'sake',rid:'10021295',id:'5選 vol.2',name:'金賞受賞酒 5選',spec:'300ml × 5本',inside:'北秋田 大吟醸・奥の松・蓬莱・仁勇・七賢',url:'2180010000745',img:'gft-sake5-2.jpg',tag:'金賞受賞酒の飲み比べ',when:'now',ships:'1/15以降発送'},
  {cat:'sake',rid:'10017025',id:'8選 vol.1',name:'辛口 王道飲み比べ 8選',spec:'180ml × 8本',inside:'八海山・初孫・高清水・梅一輪・土佐鶴など辛口8種',url:'2180010000332',img:'gft-sake8-1.jpg',tag:'辛口好きの方へ',when:'now'},
- {cat:'sake',rid:'10021224',id:'5選 vol.3',name:'大吟醸 5選',spec:'300ml × 5本',inside:'会津ほまれ・千曲錦・北秋田・京姫・千姫',url:'2180010000752',img:'gft-sake5-3.jpg',tag:'大吟醸だけの5本',when:'now',ships:'1月15日以降発送'},
+ {cat:'sake',rid:'10021224',id:'5選 vol.3',name:'大吟醸 5選',spec:'300ml × 5本',inside:'会津ほまれ・千曲錦・北秋田・京姫・千姫',url:'2180010000752',img:'gft-sake5-3.jpg',tag:'大吟醸だけの5本',when:'now',ships:'1/15以降発送'},
  {cat:'sake',rid:'10015745',id:'7選 vol.1',name:'日本酒 7選',spec:'180ml × 7本＋冷酒グラス2個',inside:'八海山・一ノ蔵・玉乃光・賀茂鶴など7県の地酒',url:'2180010000271',img:'gft-sake7-1.jpg',tag:'冷酒グラス付き',when:'now'},
  {cat:'sake',rid:'10019068',id:'7選 vol.2',name:'日本酒 7選（獺祭入り）',spec:'180ml × 7本＋冷酒グラス2個',inside:'獺祭 純米大吟醸45・八海山・一ノ蔵・谷川岳・玉乃光など7種',url:'2180010000271-co',img:'gft-sake7-2.jpg',tag:'獺祭入り・グラス付き',when:'now'},
  {cat:'sake',rid:'10024277',id:'香雅 3選',name:'香雅 -Koga- 大吟醸 3本セット',spec:'300ml × 3本＋グラス・枡',inside:'幻の瀧・高清水・玉乃光 の大吟醸、日本酒グラス2個・枡2個',url:'2180010000790',img:'gft-koga3.jpg',tag:'グラス・枡付き',when:'now'},
- {cat:'sake',rid:'10021283',id:'5選 vol.1',name:'全国酒どころ5県代表 5選',spec:'300ml × 5本',inside:'八海山・千曲錦・喜多屋・結芽の奏・日本盛 の純米大吟醸など',url:'2180010000738',img:'gft-sake5-1.jpg',tag:'5県の銘酒を飲み比べ',when:'now',ships:'1月15日以降発送'},
+ {cat:'sake',rid:'10021283',id:'5選 vol.1',name:'全国酒どころ5県代表 5選',spec:'300ml × 5本',inside:'八海山・千曲錦・喜多屋・結芽の奏・日本盛 の純米大吟醸など',url:'2180010000738',img:'gft-sake5-1.jpg',tag:'5県の銘酒を飲み比べ',when:'now',ships:'1/15以降発送'},
  {cat:'sake',rid:'10016779',id:'8選 vol.2',name:'旨飲み 8選（純米大吟醸 八海山入り）',spec:'180ml × 8本',inside:'八海山 純米大吟醸・五橋・雪の茅舎・澤乃井など8種',url:'2180010000325',img:'gft-sake8-2.jpg',tag:'八海山入り',when:'now'}
 ].filter(o=>!o.off);
 const link=p=>ITEM+p.url+'/';

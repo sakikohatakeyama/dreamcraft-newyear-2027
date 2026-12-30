@@ -1441,6 +1441,23 @@ html .ways .way .num .etn,html.p-wd .ways .way .num .etn{position:absolute;left:
 @media(max-width:760px){.point-head p{font-size:min(15px,4vw)}.ways{grid-template-columns:minmax(0,1fr)!important}.ways .way{min-width:0}}
 @media(max-width:350px){.ways .way .steps{gap:5px}.ways .way .steps i{font-size:12.5px}.ways .way .when{font-size:14px}}
 @media(max-width:350px){html .ways .way h3{font-size:22px;white-space:nowrap}}
+/* ===== お年賀以外ののし ===== */
+.noshi-more{margin:52px 0 44px;text-align:center}
+.noshi-more h3{font-size:32px;font-weight:700;letter-spacing:.05em;line-height:1.4;color:#2a1613;margin:0}
+.noshi-more > p{margin:10px 0 24px;font-size:16px;font-weight:500;line-height:1.8;color:#3a2520}
+.fig6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.fig6 figure{margin:0;background:#fff;border:1.5px solid #dcc48a;border-radius:6px;overflow:hidden;text-align:left}
+.fig6 img{display:block;width:100%;height:auto;border-bottom:1px solid #ecdcb4}
+.fig6 figcaption{padding:12px 14px 14px;font-size:15px;font-weight:500;line-height:1.6;color:#3a2520}
+.fig6 figcaption b{display:block;font-size:20px;font-weight:700;letter-spacing:.05em;color:#2a1613}
+.noshi-btn{display:block;width:min(420px,100%);margin:28px auto 0;padding:17px 12px;border-radius:6px;background:linear-gradient(100deg,#f3dfa2,#dcb255 55%,#c0933d);color:#2a1613;font-size:18px;font-weight:700;letter-spacing:.05em;text-align:center;text-decoration:none}
+.noshi-btn::after{content:"";display:inline-block;width:.45em;height:.45em;border-top:2.5px solid;border-right:2.5px solid;transform:rotate(45deg);margin-left:.7em;vertical-align:.12em}
+@media(max-width:760px){
+ .noshi-more{margin:44px 0 36px}.noshi-more h3{font-size:min(7.2vw,38px)}.noshi-more > p{font-size:15px;margin-bottom:20px}
+ .fig6{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .fig6 figcaption{padding:10px 10px 12px;font-size:13.5px}.fig6 figcaption b{font-size:18px}
+ .noshi-btn{font-size:17px}
+}
 
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
@@ -1752,6 +1769,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
       <figure><img src="img/noshi-onenga-mizuhiki.jpg" width="826" height="584" alt="御年賀のし 水引の蝶結び" loading="lazy"><figcaption><b>御年賀 蝶結び</b>どなたにも贈りやすい水引</figcaption></figure>
       <figure><img src="img/noshi-naire-onenga.jpg" width="826" height="584" alt="御年賀のしに名入れをしたイメージ" loading="lazy"><figcaption><b>名入れもできます</b>水引の下に贈り主のお名前を</figcaption></figure>
     </div>
+    <div class="noshi-more"><h3>内祝や御祝ののしも<br class="sp-br">選べます</h3><p>出産内祝い・誕生日・応援など、<br class="sp-br">お店オリジナルのデザインもあります。</p><div class="fig6"><figure><img src="img/noshi-uchiiwai.webp" width="560" height="396" alt="内祝ののし" loading="lazy"><figcaption><b>内祝</b>ご結婚の内祝いに</figcaption></figure><figure><img src="img/noshi-iwai.webp" width="560" height="396" alt="御祝ののし" loading="lazy"><figcaption><b>御祝</b>いろいろなお祝いに</figcaption></figure><figure><img src="img/noshi-orei.webp" width="560" height="396" alt="御礼ののし" loading="lazy"><figcaption><b>御礼</b>感謝の気持ちに</figcaption></figure><figure><img src="img/noshi-kotobuki.webp" width="560" height="396" alt="寿ののし" loading="lazy"><figcaption><b>寿</b>ご結婚のお祝いに</figcaption></figure><figure><img src="img/noshi-kaiki.webp" width="560" height="396" alt="快気祝ののし" loading="lazy"><figcaption><b>快気祝</b>お見舞いのお返しに</figcaption></figure><figure><img src="img/noshi-shinchiku.webp" width="560" height="396" alt="新築御祝ののし" loading="lazy"><figcaption><b>新築御祝</b>新居のお祝いに</figcaption></figure></div><a class="noshi-btn" href="https://www.rakuten.co.jp/d-craft/contents/gift_nosi/" target="_blank" rel="noopener">のしの種類をもっと見る</a></div>
     <ul class="noshi-notes">
       <li><b>お年賀の時期</b>松の内（1月7日、地域によっては1月15日）までに贈るのが一般的です。</li>
       <li><b>金額のわかるものは同梱なし</b>領収書など、金額のわかるものは商品に入っておりません。</li>

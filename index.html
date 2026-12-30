@@ -1471,6 +1471,8 @@ html .ways .way .num .etn,html.p-wd .ways .way .num .etn{position:absolute;left:
  .ways .way.solo h3{font-size:min(8vw,44px)}
  .ways .way.solo .huge{font-size:min(14vw,78px)}.ways .way.solo .huge b{font-size:min(35vw,196px)}
 }
+.noshi-more h3{font-size:clamp(28px,3.5vw,48px);line-height:1.45}
+@media(max-width:760px){.noshi-more h3{font-size:min(9.2vw,50px);line-height:1.36}}
 
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
@@ -1524,7 +1526,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
   </div>
 </section>
 
-<nav class="nav" aria-label="特集メニュー"><a class="nav-title" href="https://www.rakuten.co.jp/d-craft/" target="_blank" rel="noopener" aria-label="ドリームクラフト＆ビッグボス 楽天市場店 トップページへ">DREAM CRAFT</a><button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="lbl">MENU</span></button><div class="nav-links" id="nav-links"><a class="not-end" href="#point">ポイントアップ</a><a href="#original">オリジナルギフト</a><a href="#naire">名入れ</a><a href="#pickup">メーカーギフト</a><a href="#eto">干支デザイン</a><a href="#daily">普段のお酒</a><a href="#noshi">お年賀のし</a></div></nav>
+<nav class="nav" aria-label="特集メニュー"><a class="nav-title" href="https://www.rakuten.co.jp/d-craft/" target="_blank" rel="noopener" aria-label="ドリームクラフト＆ビッグボス 楽天市場店 トップページへ">DREAM CRAFT</a><button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="lbl">MENU</span></button><div class="nav-links" id="nav-links"><a class="not-end" href="#point">ポイントアップ</a><a href="#original">オリジナルギフト</a><a href="#naire">名入れ</a><a href="#pickup">メーカーギフト</a><a href="#eto">干支デザイン</a><a href="#daily">普段のお酒</a><a href="#noshi"><span class="only-fes">お年賀のし</span><span class="only-after">のし</span></a></div></nav>
 
 <!-- ===== 2. ポイントアップ ===== -->
 <section class="point not-end" id="point">
@@ -1779,15 +1781,21 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
 </section>
 <section class="noshi" id="noshi">
   <div class="noshi-inner">
-    <div class="shead"><h2>お年賀のしも<span class="tt pc-only">、</span><br class="sp-br">無料で。</h2><p>ご注文時に選ぶだけ。お名前も入れられます。</p></div>
-    <div class="fig3">
+    <div class="shead"><h2><span class="only-fes">お年賀</span><span class="only-after">贈り物の</span>のしも<span class="tt pc-only">、</span><br class="sp-br">無料で。</h2><p>ご注文時に選ぶだけ。お名前も入れられます。</p></div>
+    <div class="fig3 only-after">
+      <figure><img src="img/noshi-iwai.webp" width="560" height="396" alt="御祝ののし" loading="lazy"><figcaption><b>御祝</b>いろいろなお祝いに</figcaption></figure>
+      <figure><img src="img/noshi-orei.webp" width="560" height="396" alt="御礼ののし" loading="lazy"><figcaption><b>御礼</b>感謝の気持ちに</figcaption></figure>
+      <figure><img src="img/noshi-kotobuki.webp" width="560" height="396" alt="寿ののし" loading="lazy"><figcaption><b>寿</b>ご結婚のお祝いに</figcaption></figure>
+    </div>
+    <div class="fig3 only-fes">
       <figure><img src="img/noshi-onenga.jpg" width="826" height="584" alt="お年賀のし 2027年 未年の羊と梅のデザイン" loading="lazy"><figcaption><b>2027年 ひつじ年デザイン</b>羊と梅の、晴れやかなのし</figcaption></figure>
       <figure><img src="img/noshi-onenga-mizuhiki.jpg" width="826" height="584" alt="御年賀のし 水引の蝶結び" loading="lazy"><figcaption><b>御年賀 蝶結び</b>どなたにも贈りやすい水引</figcaption></figure>
       <figure><img src="img/noshi-naire-onenga.jpg" width="826" height="584" alt="御年賀のしに名入れをしたイメージ" loading="lazy"><figcaption><b>名入れもできます</b>水引の下に贈り主のお名前を</figcaption></figure>
     </div>
-    <div class="noshi-more"><h3>内祝や誕生日ののしも<br class="sp-br">選べます</h3><p>御祝・御礼・寿・快気祝など、<br class="sp-br">いろいろなのしをご用意しています。</p><div class="noshi-bn"><a href="https://www.rakuten.co.jp/d-craft/contents/gift_nosi/" target="_blank" rel="noopener"><img src="img/noshi-bn-baby.jpg" width="600" height="600" alt="出産祝いのお返しギフト 出産内祝い専用のし 男の子用・女の子用" loading="lazy"></a><a href="https://www.rakuten.co.jp/d-craft/contents/gift_nosi/" target="_blank" rel="noopener"><img src="img/noshi-bn-birthday.jpg" width="800" height="800" alt="誕生日プレゼントに 誕生祝い専用のし 誕生日A・誕生日B" loading="lazy"></a><a href="https://www.rakuten.co.jp/d-craft/contents/gift_nosi/" target="_blank" rel="noopener"><img src="img/noshi-bn-valentine.jpg" width="800" height="800" alt="バレンタインギフト ビッグボスオリジナル バレンタインのし無料" loading="lazy"></a></div><a class="noshi-btn" href="https://www.rakuten.co.jp/d-craft/contents/gift_nosi/" target="_blank" rel="noopener">のしの種類をもっと見る</a></div>
+    <div class="noshi-more"><h3>内祝や誕生日の<br class="sp-br">のしも選べます</h3><p>快気祝・新築御祝・応援など、<br class="sp-br">いろいろなのしをご用意しています。</p><div class="noshi-bn"><a href="https://www.rakuten.co.jp/d-craft/contents/gift_nosi/" target="_blank" rel="noopener"><img src="img/noshi-bn-baby.jpg" width="600" height="600" alt="出産祝いのお返しギフト 出産内祝い専用のし 男の子用・女の子用" loading="lazy"></a><a href="https://www.rakuten.co.jp/d-craft/contents/gift_nosi/" target="_blank" rel="noopener"><img src="img/noshi-bn-birthday.jpg" width="800" height="800" alt="誕生日プレゼントに 誕生祝い専用のし 誕生日A・誕生日B" loading="lazy"></a><a href="https://www.rakuten.co.jp/d-craft/contents/gift_nosi/" target="_blank" rel="noopener"><img src="img/noshi-bn-valentine.jpg" width="800" height="800" alt="バレンタインギフト ビッグボスオリジナル バレンタインのし無料" loading="lazy"></a></div><a class="noshi-btn" href="https://www.rakuten.co.jp/d-craft/contents/gift_nosi/" target="_blank" rel="noopener">のしの種類をもっと見る</a></div>
     <ul class="noshi-notes">
-      <li><b>お年賀の時期</b>松の内（1月7日、地域によっては1月15日）までに贈るのが一般的です。</li>
+      <li class="only-after"><b>お名前も入れられます</b>水引の下に、贈り主のお名前をお入れします。</li>
+      <li class="only-fes"><b>お年賀の時期</b>松の内（1月7日、地域によっては1月15日）までに贈るのが一般的です。</li>
       <li><b>金額のわかるものは同梱なし</b>領収書など、金額のわかるものは商品に入っておりません。</li>
       <li><b>ご注文前にご確認を</b>ご注文確定後ののし変更・依頼主変更・キャンセルはお受けできません。</li>
     </ul>

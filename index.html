@@ -1426,6 +1426,21 @@ html .ways .way .num .etn,html.p-wd .ways .way .num .etn{position:absolute;left:
 @media(max-width:760px){html:not(.p-wd) .hero-copy{background-position:-10vw 14.2vw,72.6vw 11.6vw;background-size:35.5vw auto,30vw auto}}
 @media(max-width:760px){h2 .tt.pc-only{display:none}}
 @media(min-width:761px){h2 .tt.pc-only{margin-right:0}}
+/* ===== スマホの見出しは全コーナー中央・大きめ。説明文は羊の横に ===== */
+.nb{display:inline-block}
+@media(max-width:760px){
+ .shead h2,.pickup-sec .shead h2,.eto h2,.feature h2{font-size:min(9.2vw,50px);text-align:center;line-height:1.36}
+ .point-head h2{font-size:min(9.7vw,52px);text-align:center;line-height:1.32}
+ .point-head p{max-width:none;margin:16px 0 0;padding:0 min(40vw,220px) 22px 0;min-height:min(42vw,232px);align-content:center;text-align:left}
+ .point-sheep{position:absolute;right:2px;bottom:-9px;width:min(37.5vw,205px);margin:0}
+ .pickup-sec .shead{grid-template-columns:1fr auto;column-gap:10px;align-items:end}
+ .pickup-sec .shead h2{grid-column:1/3;grid-row:1}
+ .pickup-sec .shead p{grid-column:1;grid-row:2;align-self:center;text-align:left}
+ .pickup-sec .shead img{grid-column:2;grid-row:2;width:min(36vw,200px);margin:8px 0 0}
+}
+@media(max-width:760px){.point-head p{font-size:min(15px,4vw)}.ways{grid-template-columns:minmax(0,1fr)!important}.ways .way{min-width:0}}
+@media(max-width:350px){.ways .way .steps{gap:5px}.ways .way .steps i{font-size:12.5px}.ways .way .when{font-size:14px}}
+@media(max-width:350px){html .ways .way h3{font-size:22px;white-space:nowrap}}
 
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
@@ -1487,9 +1502,9 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
 <section class="point not-end" id="point">
   <div class="point-inner">
     <div class="point-head">
-      <div class="only-gold"><h2>エントリーは3つ。<br>朝9:59までが<span class="tt pc-only">、</span><br class="sp-br">いちばんお得。</h2><p>店内全品7倍とワンダフルデーで、最大9倍。<br>ポイントアップ祭の分は、<br class="sp-br">お買い物の合計金額に応じて上乗せされます。</p></div>
-      <div class="only-wd not-gold"><h2>エントリーは3つ。<br>お買い物の前に<span class="tt">、</span>忘れずに。</h2><p>店内全品5倍とワンダフルデーで、最大7倍。<br>ポイントアップ祭の分は、<br class="sp-br">お買い物の合計金額に応じて上乗せされます。</p></div>
-      <div class="only-fes not-wd"><h2>エントリーは2つ。<br>お買い物の前に<span class="tt">、</span>忘れずに。</h2><p>当店の5倍と、楽天市場のお祭り。<br class="sp-br">どちらもエントリーが必要です。</p></div>
+      <div class="only-gold"><h2>エントリーは3つ。<br>朝9:59までが<span class="tt pc-only">、</span><br class="sp-br">いちばんお得。</h2><p><span class="nb">店内全品7倍と</span><span class="nb">ワンダフルデーで、</span><span class="nb">最大9倍。</span><br><span class="nb">ポイントアップ祭の分は、</span><span class="nb">お買い物の</span><span class="nb">合計金額に応じて</span><span class="nb">上乗せされます。</span></p></div>
+      <div class="only-wd not-gold"><h2>エントリーは3つ。<br>お買い物の前に<span class="tt pc-only">、</span><br class="sp-br">忘れずに。</h2><p><span class="nb">店内全品5倍と</span><span class="nb">ワンダフルデーで、</span><span class="nb">最大7倍。</span><br><span class="nb">ポイントアップ祭の分は、</span><span class="nb">お買い物の</span><span class="nb">合計金額に応じて</span><span class="nb">上乗せされます。</span></p></div>
+      <div class="only-fes not-wd"><h2>エントリーは2つ。<br>お買い物の前に<span class="tt pc-only">、</span><br class="sp-br">忘れずに。</h2><p><span class="nb">当店の5倍と、</span><span class="nb">楽天市場のお祭り。</span><br class="sp-br"><span class="nb">どちらも</span><span class="nb">エントリーが</span><span class="nb">必要です。</span></p></div>
       <div class="only-after"><h2>エントリーで、<br>店内全品<br class="sp-br">ポイント5倍。</h2><p>2月1日<span class="wk">（月）</span>9:59まで。<br class="sp-br">まとめ買いにも、贈り物にも。</p></div>
       <img class="point-sheep" src="img/hitsuji-suwari.webp" width="620" height="619" alt="">
     </div>
@@ -1665,7 +1680,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
   <div class="eto-main">
     <div>
       
-      <h2>2027年は<span class="tt">、</span>ひつじ年。<br>干支缶で乾杯しよう</h2>
+      <h2>2027年は<span class="tt pc-only">、</span><br class="sp-br">ひつじ年。<br>干支缶で乾杯しよう</h2>
       <p>2027年の干支「未」をあしらった、お正月らしいデザイン缶。<br>新年の食卓にも、お年賀の手土産にも。<br>並べるだけで、お正月気分に。</p>
       <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>羊の缶に出会えるのは12年に一度。新年会の手土産にもおすすめです。</p></div>
     </div>
@@ -1710,7 +1725,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
 
 <section class="daily" id="daily">
   <div class="daily-inner">
-  <div class="shead"><img src="img/kagamimochi.webp" width="580" height="572" alt="" loading="lazy"><h2><span class="only-fes">お正月</span><span class="only-after">毎日</span><span class="only-end">毎日</span>の食卓に。<br>普段のお酒も<span class="tt">、</span>ケースで</h2><p><span class="not-end">いつもの銘柄のまとめ買いにも、<br class="sp-br">エントリーでポイント<span class="not-gold">5</span><span class="only-gold">7</span>倍。</span><span class="only-end">いつもの銘柄を、まとめ買いで。</span></p></div>
+  <div class="shead"><img src="img/kagamimochi.webp" width="580" height="572" alt="" loading="lazy"><h2><span class="only-fes">お正月</span><span class="only-after">毎日</span><span class="only-end">毎日</span>の食卓に。<br>普段のお酒も<span class="tt pc-only">、</span><br class="sp-br">ケースで</h2><p><span class="not-end">いつもの銘柄のまとめ買いにも、<br class="sp-br">エントリーでポイント<span class="not-gold">5</span><span class="only-gold">7</span>倍。</span><span class="only-end">いつもの銘柄を、まとめ買いで。</span></p></div>
   <div class="dgrid">
 <a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901004035400-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-superdry.jpg" width="600" height="600" alt="アサヒ スーパードライ 350ml 1ケース" loading="lazy"><small>アサヒ</small><b>スーパードライ</b><i>350ml × 24本</i></a>
 <a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901411175201-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-ichiban.jpg" width="600" height="600" alt="キリン 一番搾り 350ml 1ケース" loading="lazy"><small>キリン</small><b>一番搾り</b><i>350ml × 24本</i></a>
@@ -1731,7 +1746,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
 </section>
 <section class="noshi" id="noshi">
   <div class="noshi-inner">
-    <div class="shead"><h2>お年賀のしも<span class="tt">、</span>無料で。</h2><p>ご注文時に選ぶだけ。お名前も入れられます。</p></div>
+    <div class="shead"><h2>お年賀のしも<span class="tt pc-only">、</span><br class="sp-br">無料で。</h2><p>ご注文時に選ぶだけ。お名前も入れられます。</p></div>
     <div class="fig3">
       <figure><img src="img/noshi-onenga.jpg" width="826" height="584" alt="お年賀のし 2027年 未年の羊と梅のデザイン" loading="lazy"><figcaption><b>2027年 ひつじ年デザイン</b>羊と梅の、晴れやかなのし</figcaption></figure>
       <figure><img src="img/noshi-onenga-mizuhiki.jpg" width="826" height="584" alt="御年賀のし 水引の蝶結び" loading="lazy"><figcaption><b>御年賀 蝶結び</b>どなたにも贈りやすい水引</figcaption></figure>

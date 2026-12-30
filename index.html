@@ -1516,28 +1516,38 @@ html .ways .way .num .etn,html.p-wd .ways .way .num .etn{position:absolute;left:
 @media(max-width:1100px) and (min-width:761px){.grid .product .yen,.mini .yen,.ncard .yen,.dcard .yen,.eto-item .yen{font-size:15.5px}}
 @media(max-width:760px){.pickup .yen{font-size:22px}.grid .product .yen,.mini .yen,.ncard .yen,.dcard .yen,.eto-item .yen{font-size:min(4.2vw,20px)}}
 
-.opick .tag.p5tag,.duo .p5tag{background:#bd141c;border-color:#bd141c;color:#fff;font-weight:700}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:0 0 40px}
-.duo .dcard{display:grid;grid-template-columns:46% 1fr;grid-template-rows:1fr auto auto auto auto 1fr;column-gap:22px;text-align:left;align-items:start;padding:18px;border:1.5px solid #dcb255;border-radius:8px;background:#fffaf0;justify-items:start}
-.duo .dcard img{grid-column:1;grid-row:1/7;width:100%;height:auto;aspect-ratio:1;object-fit:contain;margin:0;align-self:center;border-radius:6px}
-.duo .dcard>:not(img){grid-column:2;text-align:left;margin-left:0;margin-right:0}
-.duo .p5tag{align-self:end;font-size:13px;line-height:1;padding:6px 10px;border-radius:3px;margin-bottom:10px}
-.duo .dcard b{font-size:20px;line-height:1.45;word-break:auto-phrase}.duo .dcard i{font-size:14.5px}
-.duo .dcard .yen{font-size:21px;margin-top:12px}.duo .dcard .yen b{font-size:1.85em;line-height:1}
-@media(max-width:1100px) and (min-width:761px){.duo .dcard{grid-template-columns:1fr;grid-template-rows:none;padding:16px}.duo .dcard img,.duo .dcard>:not(img){grid-column:1;grid-row:auto}.duo .p5tag{margin-top:12px}}
-@media(max-width:760px){.duo{gap:12px;margin-bottom:28px}.duo .dcard{display:flex;flex-direction:column;align-items:center;padding:12px 8px 14px}.duo .dcard>:not(img){text-align:center}.duo .p5tag{align-self:center;margin:10px 0 8px;font-size:12px}.duo .dcard b{font-size:16px}.duo .dcard i{font-size:13px}.duo .dcard .yen{font-size:min(4.2vw,20px);margin-top:auto;padding-top:10px}.opick .ribbon{white-space:nowrap}}
-.duo{margin-top:26px}
+.opick .tag.p5tag{background:#bd141c;border-color:#bd141c;color:#fff;font-weight:700}
 @media(max-width:1100px) and (min-width:761px){.p5grid .dcard .yen{font-size:12.5px}}
-@media(max-width:760px){.duo{margin-top:16px}}
 
 .original .shead h2 .n9{font-family:Jost,sans-serif;font-weight:600;font-size:1.9em;line-height:.8;color:#ffe08a;margin:0 .06em;letter-spacing:0}
 .original .shead{margin-bottom:22px}.original .p5box{position:relative;z-index:1;color:#2a1613;margin-bottom:52px}
 .more-h{color:#fff;text-align:center;font-size:30px;font-weight:700;letter-spacing:.05em;line-height:1.4;margin:64px 0 22px}
 @media(max-width:760px){.original .p5box{margin-bottom:44px}.more-h{font-size:min(6.6vw,30px);margin:44px 0 18px}}
-.duo .dcard .p5tag{color:#fff}
 .p5when .only-after{font-size:1.15em}
 
 @media(min-width:761px){html.p-wd .ways .way.five:not(.solo) .huge{font-size:58px;margin:18px 0 17px}html.p-wd .ways .way.five:not(.solo) .huge b{font-size:212px}}
+
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:26px 0 40px}
+.duoc{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:22px 26px 26px;border:1.5px solid #dcb255;border-radius:8px;background:#fffaf0;color:#2a1613}
+.duoc .ph{display:block;width:100%;height:auto;aspect-ratio:4/3;background:none;margin:0 0 18px;padding:0}.duoc .ph img{display:block;width:100%;height:100%;object-fit:contain;border-radius:6px}
+.duoc .p5tag{font-size:16px;line-height:1;padding:8px 13px;border-radius:3px;margin:0 0 12px}
+.duoc .mk{font-size:14.5px;font-weight:700;color:#8a6414;margin:0 0 4px}
+.duoc h3{font-size:24px;font-weight:700;line-height:1.4;letter-spacing:.03em;margin:0 0 8px;word-break:auto-phrase}
+.duoc .sp{font-size:16px;font-weight:700;line-height:1.5;margin:0 0 4px}.duoc .in{font-size:15px;line-height:1.65;margin:0;word-break:auto-phrase}
+.duoc .yen{font-size:30px;margin:auto 0 0;padding:16px 0 14px}.duoc .btn-row{width:100%;margin:0}.duoc .btn-row .buy{min-height:52px;font-size:17px}.duoc .btn.fav{width:50px;min-width:50px;height:50px;min-height:50px}
+.pickup .yen{font-size:32px}.yen small,.ncard .yen small,.dcard .yen small,.eto-item .yen small{font-size:.58em}
+.grid .product .yen,.mini .yen{font-size:22px}.ncard .yen,.dcard .yen,.eto-item .yen{font-size:20px}
+@media(max-width:1100px) and (min-width:761px){.grid .product .yen,.mini .yen,.ncard .yen,.dcard .yen,.eto-item .yen{font-size:17px}}
+@media(max-width:760px){.duo{gap:10px;margin:16px 0 28px}.duoc{padding:10px 10px 14px}.duoc .ph{aspect-ratio:1;margin-bottom:10px}.duoc .p5tag{font-size:min(3.4vw,15px);padding:6px 9px;margin-bottom:9px}.duoc .mk{font-size:13px}.duoc h3{font-size:min(4.4vw,20px);margin-bottom:6px}.duoc .sp{font-size:14px}.duoc .in{font-size:13px;line-height:1.6}
+.pickup .yen{font-size:28px}.duoc .yen{font-size:min(5.2vw,25px);padding:12px 0 10px}.duoc .btn-row{gap:6px}.duoc .btn-row .buy{min-width:0;min-height:44px;font-size:14px;padding:6px 4px}.duoc .btn.fav{width:40px;min-width:40px;height:40px;min-height:40px}
+.grid .product .yen,.mini .yen,.ncard .yen,.dcard .yen,.eto-item .yen{font-size:min(4.8vw,23px)}}
+.duoc .ph,.duoc .ph img{aspect-ratio:auto;height:auto}.duoc .ph{max-width:380px;margin:0 auto 18px}.duoc .ph img{aspect-ratio:1}
+.duoc .yen{font-size:33px}
+@media(max-width:760px){.duoc .ph{max-width:none;margin-bottom:10px}
+.yen small,.ncard .yen small,.dcard .yen small,.eto-item .yen small{font-size:.46em}.pickup .yen small{font-size:.58em}
+.duoc .yen,.grid .product .yen,.mini .yen,.ncard .yen,.dcard .yen,.eto-item .yen{font-size:min(4.6vw,23px)}}
+.duoc>*{max-width:100%}.duoc .in,.duoc h3{overflow-wrap:anywhere}@media(max-width:760px){.duoc .in{word-break:normal}}
+@media(max-width:360px){.grid .product .yen{font-size:4.4vw}}
 
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
@@ -1673,7 +1683,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
       <span class="ribbon">全部ちがう30種が届く</span>
       <a class="ph photo" href="https://item.rakuten.co.jp/d-craft/2101900000423/" target="_blank" rel="noopener"><img src="img/fukubukuro30.jpg" width="600" height="600" alt="ビール祭り福袋 30種セット 30種" loading="lazy"></a>
       <div>
-        <span class="lead">DREAM CRAFT ｜ 30種の飲み比べ</span>
+        <span class="lead">30種の飲み比べ</span>
         <h3>ビール祭り福袋 30種セット</h3>
         <div class="tags"><span class="tag p5tag only-fes">エントリーで9倍</span><span class="tag">30種</span><span class="tag">本州送料無料</span></div>
         <ul><li>30種・30本</li><li>4大メーカーの定番から、よなよなエールなどのクラフトビールまで</li></ul>
@@ -1686,7 +1696,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
       <span class="ribbon">ノンアル12種を飲み比べ</span>
       <a class="ph photo" href="https://item.rakuten.co.jp/d-craft/2140110000779/" target="_blank" rel="noopener"><img src="img/gft-f.jpg" width="600" height="600" alt="ノンアルコールビール 12種セット Fセット" loading="lazy"></a>
       <div>
-        <span class="lead">DREAM CRAFT ｜ 12種の飲み比べ</span>
+        <span class="lead">12種の飲み比べ</span>
         <h3>ノンアルコールビール 12種セット</h3>
         <div class="tags"><span class="tag p5tag only-fes">エントリーで9倍</span><span class="tag">Fセット</span><span class="tag">送料無料</span></div>
         <ul><li>350ml × 12缶</li><li>オールフリー・ドライゼロ・カラダフリー・バドワイザー ZEROなど12種</li></ul>
@@ -1695,14 +1705,30 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
         <p class="yen"><b>3,281</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2140110000779/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10015083&amp;itype=1" target="_blank" rel="noopener" aria-label="ノンアルコールビール 12種セット Fセットをお気に入りに登録" title="お気に入りに登録"></a></div>
       </div>
     </div>
-    <div class="duo"><a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901777270022/" target="_blank" rel="noopener"><img src="img/item-bpf3s.png" width="600" height="600" alt="プレモル ギフトセット" loading="lazy"><span class="tag p5tag only-fes">エントリーで9倍</span><small>サントリー</small><b>プレモル ギフトセット</b><i>350ml × 12缶</i><p class="yen"><b>2,766</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901880897581-ec/" target="_blank" rel="noopener"><img src="img/yev3dec.jpg" width="600" height="600" alt="ヱビス 5種セット" loading="lazy"><span class="tag p5tag only-fes">エントリーで9倍</span><small>サッポロ</small><b>ヱビス 5種セット</b><i>350ml × 11缶</i><p class="yen"><b>2,957</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2101900000300/" target="_blank" rel="noopener"><img src="img/gft-s.jpg" width="600" height="600" alt="サッポロ ビールセット" loading="lazy"><span class="tag p5tag only-fes">エントリーで9倍</span><small>ビール</small><b>サッポロ ビールセット</b><i>350ml × 12缶<br>＋おつまみ2個</i><p class="yen"><b>4,380</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2140110000694/" target="_blank" rel="noopener"><img src="img/gft-d.jpg" width="600" height="600" alt="糖質ゼロ・糖質オフ 12種セット" loading="lazy"><span class="tag p5tag only-fes">エントリーで9倍</span><small>ビール</small><b>糖質ゼロ・糖質オフ 12種セット</b><i>350ml × 12缶</i><p class="yen"><b>3,980</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2180070000044/" target="_blank" rel="noopener"><img src="img/set-highball24.jpg" width="600" height="600" alt="究極のハイボール缶 24種セット" loading="lazy"><span class="tag p5tag only-fes">エントリーで9倍</span><small>ハイボール</small><b>究極のハイボール缶 24種セット</b><i>24種・24本</i><p class="yen"><b>6,899</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2180060000085/" target="_blank" rel="noopener"><img src="img/p5-matsui.jpg" width="600" height="600" alt="マツイウイスキー 3本セット" loading="lazy"><span class="tag p5tag only-fes">エントリーで9倍</span><small>ウイスキー</small><b>マツイウイスキー 3本セット</b><i>倉吉・鳥取・山陰<br>各200ml</i><p class="yen"><b>3,397</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2180060000092/" target="_blank" rel="noopener"><img src="img/p5-matsui5.jpg" width="600" height="600" alt="マツイウイスキー 5本セット" loading="lazy"><span class="tag p5tag only-fes">エントリーで9倍</span><small>ウイスキー</small><b>マツイウイスキー 5本セット</b><i>倉吉・鳥取・山陰<br>5種 各200ml</i><p class="yen"><b>4,799</b>円<small>（税込）</small></p></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/2199010000167/" target="_blank" rel="noopener"><img src="img/p5-tsumami.jpg" width="600" height="600" alt="菊正宗ご当地つまみ 11種" loading="lazy"><span class="tag p5tag only-fes">エントリーで9倍</span><small>おつまみ</small><b>菊正宗<br>ご当地つまみ 11種</b><i>全国の味を11袋</i><p class="yen"><b>3,580</b>円<small>（税込）</small></p></a>
+    <div class="duo"><article class="duoc"><a class="ph" href="https://item.rakuten.co.jp/d-craft/4901777270022/" target="_blank" rel="noopener"><img src="img/item-bpf3s.png" width="600" height="600" alt="プレモル ギフトセット" loading="lazy"></a>
+<span class="tag p5tag only-fes">エントリーで9倍</span><small class="mk">サントリー</small><h3>プレモル ギフトセット</h3><p class="sp">350ml × 12缶</p><p class="in">ザ・プレミアム・モルツ12本</p>
+<p class="yen"><b>2,766</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/4901777270022/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10022420&amp;itype=1" target="_blank" rel="noopener" aria-label="プレモル ギフトセットをお気に入りに登録" title="お気に入りに登録"></a></div></article>
+<article class="duoc"><a class="ph" href="https://item.rakuten.co.jp/d-craft/4901880897581-ec/" target="_blank" rel="noopener"><img src="img/yev3dec.jpg" width="600" height="600" alt="ヱビス 5種セット" loading="lazy"></a>
+<span class="tag p5tag only-fes">エントリーで9倍</span><small class="mk">サッポロ</small><h3>ヱビス 5種セット</h3><p class="sp">350ml × 11缶</p><p class="in">ヱビス2・プレミアムエール2・プレミアムブラック2・星月夜2・麦紡ぐ3</p>
+<p class="yen"><b>2,957</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/4901880897581-ec/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10014955&amp;itype=1" target="_blank" rel="noopener" aria-label="ヱビス 5種セットをお気に入りに登録" title="お気に入りに登録"></a></div></article>
+<article class="duoc"><a class="ph" href="https://item.rakuten.co.jp/d-craft/2101900000300/" target="_blank" rel="noopener"><img src="img/gft-s.jpg" width="600" height="600" alt="サッポロ ビールセット" loading="lazy"></a>
+<span class="tag p5tag only-fes">エントリーで9倍</span><small class="mk">ビール</small><h3>サッポロ ビールセット</h3><p class="sp">350ml × 12缶<br class="sp-br">＋おつまみ2個</p><p class="in">ラガー2・黒ラベル2・ヱビス4種など12本＋チーズスナック2個</p>
+<p class="yen"><b>4,380</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2101900000300/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10019763&amp;itype=1" target="_blank" rel="noopener" aria-label="サッポロ ビールセットをお気に入りに登録" title="お気に入りに登録"></a></div></article>
+<article class="duoc"><a class="ph" href="https://item.rakuten.co.jp/d-craft/2140110000694/" target="_blank" rel="noopener"><img src="img/gft-d.jpg" width="600" height="600" alt="糖質ゼロ・糖質オフ 12種セット" loading="lazy"></a>
+<span class="tag p5tag only-fes">エントリーで9倍</span><small class="mk">ビール</small><h3>糖質ゼロ・糖質オフ 12種セット</h3><p class="sp">350ml × 12缶</p><p class="in">一番搾り 糖質ゼロ・パーフェクトサントリービール・極ZEROなど12種</p>
+<p class="yen"><b>3,980</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2140110000694/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10022164&amp;itype=1" target="_blank" rel="noopener" aria-label="糖質ゼロ・糖質オフ 12種セットをお気に入りに登録" title="お気に入りに登録"></a></div></article>
+<article class="duoc"><a class="ph" href="https://item.rakuten.co.jp/d-craft/2180070000044/" target="_blank" rel="noopener"><img src="img/set-highball24.jpg" width="600" height="600" alt="究極のハイボール缶 24種セット" loading="lazy"></a>
+<span class="tag p5tag only-fes">エントリーで9倍</span><small class="mk">ハイボール</small><h3>究極のハイボール缶 24種セット</h3><p class="sp">24種・24本</p><p class="in">角ハイボール・トリス・大山・山陰・カバランなど24種</p>
+<p class="yen"><b>6,899</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2180070000044/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10024347&amp;itype=1" target="_blank" rel="noopener" aria-label="究極のハイボール缶 24種セットをお気に入りに登録" title="お気に入りに登録"></a></div></article>
+<article class="duoc"><a class="ph" href="https://item.rakuten.co.jp/d-craft/2180060000085/" target="_blank" rel="noopener"><img src="img/p5-matsui.jpg" width="600" height="600" alt="マツイウイスキー 3本セット" loading="lazy"></a>
+<span class="tag p5tag only-fes">エントリーで9倍</span><small class="mk">ウイスキー</small><h3>マツイウイスキー 3本セット</h3><p class="sp">200ml × 3本</p><p class="in">倉吉・鳥取・山陰の飲み比べ</p>
+<p class="yen"><b>3,397</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2180060000085/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10024468&amp;itype=1" target="_blank" rel="noopener" aria-label="マツイウイスキー 3本セットをお気に入りに登録" title="お気に入りに登録"></a></div></article>
+<article class="duoc"><a class="ph" href="https://item.rakuten.co.jp/d-craft/2180060000092/" target="_blank" rel="noopener"><img src="img/p5-matsui5.jpg" width="600" height="600" alt="マツイウイスキー 5本セット" loading="lazy"></a>
+<span class="tag p5tag only-fes">エントリーで9倍</span><small class="mk">ウイスキー</small><h3>マツイウイスキー 5本セット</h3><p class="sp">200ml × 5本</p><p class="in">倉吉 シェリーカスク・鳥取2種・山陰2種。専用ギフトボックス入り</p>
+<p class="yen"><b>4,799</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2180060000092/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10024469&amp;itype=1" target="_blank" rel="noopener" aria-label="マツイウイスキー 5本セットをお気に入りに登録" title="お気に入りに登録"></a></div></article>
+<article class="duoc"><a class="ph" href="https://item.rakuten.co.jp/d-craft/2199010000167/" target="_blank" rel="noopener"><img src="img/p5-tsumami.jpg" width="600" height="600" alt="菊正宗 ご当地つまみ 11種" loading="lazy"></a>
+<span class="tag p5tag only-fes">エントリーで9倍</span><small class="mk">おつまみ</small><h3>菊正宗 ご当地つまみ 11種</h3><p class="sp">11種・11袋</p><p class="in">お酒に合う、全国のご当地の味を食べ比べ</p>
+<p class="yen"><b>3,580</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2199010000167/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10024789&amp;itype=1" target="_blank" rel="noopener" aria-label="菊正宗 ご当地つまみ 11種をお気に入りに登録" title="お気に入りに登録"></a></div></article>
 </div></div><p class="stocknote center"><span class="only-fes">※9倍は、商品ポイント5倍（通常1倍を含む）に、エントリー特典の4倍を合わせた倍率です。<br>商品ポイント5倍は1月3日23:59までです。</span><span class="only-after">※5倍は、通常ポイント1倍を含みます。</span><br>エントリー特典の獲得上限は3,000ポイント<br class="sp-br">（期間限定）です。</p><h3 class="more-h">ほかの飲み比べギフト</h3><div class="filters orig-f" role="group" aria-label="オリジナルギフトを種類で絞り込む">
       <button type="button" aria-pressed="true" data-orig="all">すべて</button>
       <button type="button" aria-pressed="false" data-orig="beer">ビール</button>

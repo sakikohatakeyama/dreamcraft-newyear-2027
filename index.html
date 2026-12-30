@@ -1650,6 +1650,11 @@ html.kg main :is(h1,h2,h3,h4,p,li,b,small,span,a,button,figcaption),html.kg sect
 .original .pickup .btn.fav{flex:none;width:60px;min-width:60px;height:60px;min-height:60px;font-size:1.35em}
 @media(max-width:1100px) and (min-width:761px){.original .pickup .yen{font-size:36px}.original .pickup .btn-row .buy{min-height:58px;font-size:19px}.original .pickup .btn.fav{width:52px;min-width:52px;height:52px;min-height:52px}}
 @media(max-width:760px){.original .pickup .yen{font-size:min(9.6vw,46px);margin:16px 0 12px}.original .pickup .btn-row{gap:10px}.original .pickup .btn-row .buy{min-height:60px;font-size:20px}.original .pickup .btn.fav{width:52px;min-width:52px;height:52px;min-height:52px}}
+/* 横長の目玉商品：吹き出しを写真の下に（PC） */
+.pickup.rev .phc{order:2}
+@media(min-width:761px){.say-sp{display:none!important}.phc .ph{aspect-ratio:auto}.phc .ph.photo img{width:100%}.phc .bb-say{justify-content:center;margin-top:22px}}
+@media(max-width:760px){.say-pc{display:none!important}.pickup.rev .phc{order:0}}
+@media(min-width:1101px){.original .pickup.rev{grid-template-columns:1fr 1fr}.phc .bb-say{gap:14px}.phc .bb-say p{padding-left:13px;padding-right:11px}}
 
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
@@ -1788,27 +1793,27 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
 
     <div class="pickup-inner opick"><div class="pickup">
       <span class="ribbon">全部ちがう30種が届く</span>
-      <a class="ph photo" href="https://item.rakuten.co.jp/d-craft/2101900000423/" target="_blank" rel="noopener"><img src="img/fukubukuro30.jpg" width="600" height="600" alt="ビール祭り福袋 30種セット 30種" loading="lazy"></a>
+      <div class="phc"><a class="ph photo" href="https://item.rakuten.co.jp/d-craft/2101900000423/" target="_blank" rel="noopener"><img src="img/fukubukuro30.jpg" width="600" height="600" alt="ビール祭り福袋 30種セット 30種" loading="lazy"></a><div class="bb-say say-pc"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>新年会の手土産に、これ一箱。みんなで選びながら乾杯できますよ。</p></div></div>
       <div>
         <span class="lead">30種の飲み比べ</span>
         <h3>ビール祭り福袋 30種セット</h3>
         <div class="tags"><span class="tag">30種</span><span class="tag">本州送料無料</span></div>
         <ul><li>30種・30本</li><li>4大メーカーの定番から、よなよなエールなどのクラフトビールまで</li></ul>
         <p class="note">いつもの銘柄も、はじめて飲む銘柄も、1本ずつ全部ちがう30種。<span class="only-fes">お正月の集まりで並べて選ぶのも楽しい、新年らしい福袋です。</span><span class="only-after">家族や友人と、並べて選ぶ時間も楽しい福袋です。</span></p>
-        <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>新年会の手土産に、これ一箱。みんなで選びながら乾杯できますよ。</p></div>
+        <div class="bb-say say-sp"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>新年会の手土産に、これ一箱。みんなで選びながら乾杯できますよ。</p></div>
         <p class="yen"><b>9,188</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2101900000423/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10023755&amp;itype=1" target="_blank" rel="noopener" aria-label="ビール祭り福袋 30種セット 30種をお気に入りに登録" title="お気に入りに登録"></a></div>
       </div>
     </div>
     <div class="pickup rev">
       <span class="ribbon">ノンアル12種を飲み比べ</span>
-      <a class="ph photo" href="https://item.rakuten.co.jp/d-craft/2140110000779/" target="_blank" rel="noopener"><img src="img/gft-f.jpg" width="600" height="600" alt="ノンアルコールビール 12種セット Fセット" loading="lazy"></a>
+      <div class="phc"><a class="ph photo" href="https://item.rakuten.co.jp/d-craft/2140110000779/" target="_blank" rel="noopener"><img src="img/gft-f.jpg" width="600" height="600" alt="ノンアルコールビール 12種セット Fセット" loading="lazy"></a><div class="bb-say say-pc"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>お酒を飲まない方への贈りものに迷ったら、これ。12本ぜんぶ味がちがいますよ。</p></div></div>
       <div>
         <span class="lead">12種の飲み比べ</span>
         <h3>ノンアルコールビール 12種セット</h3>
         <div class="tags"><span class="tag">Fセット</span><span class="tag">送料無料</span></div>
         <ul><li>350ml × 12缶</li><li>オールフリー・ドライゼロ・カラダフリー・バドワイザー ZEROなど12種</li></ul>
         <p class="note">運転する日も、休肝日も、みんなと一緒に乾杯。メーカーごとの味のちがいを楽しめる、ノンアルビールだけの12種です。</p>
-        <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>お酒を飲まない方への贈りものに迷ったら、これ。12本ぜんぶ味がちがいますよ。</p></div>
+        <div class="bb-say say-sp"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>お酒を飲まない方への贈りものに迷ったら、これ。12本ぜんぶ味がちがいますよ。</p></div>
         <p class="yen"><b>3,281</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2140110000779/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10015083&amp;itype=1" target="_blank" rel="noopener" aria-label="ノンアルコールビール 12種セット Fセットをお気に入りに登録" title="お気に入りに登録"></a></div>
       </div>
     </div>

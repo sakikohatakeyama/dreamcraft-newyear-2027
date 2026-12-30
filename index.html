@@ -1498,6 +1498,18 @@ html .ways .way .num .etn,html.p-wd .ways .way .num .etn{position:absolute;left:
 .p5grid .dcard .yen{margin-top:auto;padding-top:10px}
 @media(max-width:760px){.p5sec{padding:52px 14px 44px}.p5grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
+.p5sec .shead{margin-bottom:22px}.p5sec h2 .n9{font-family:Jost,sans-serif;font-weight:600;font-size:1.9em;line-height:.8;color:#bd141c;margin:0 .06em;letter-spacing:0}
+.p5box{max-width:var(--cw);margin:0 auto 34px;display:flex;align-items:center;justify-content:center;gap:14px 34px;flex-wrap:wrap;background:#fffaf0;border:1.5px solid #dcb255;border-radius:6px;padding:20px 28px}
+.p5sum{display:flex;align-items:center;gap:14px;font-weight:700;font-size:20px;line-height:1.2;margin:0;white-space:nowrap}
+.p5sum i{font-style:normal;font-size:15px;margin-right:6px}.p5sum em{font-style:normal;color:#bd141c;font-size:22px}
+.p5sum b{font-family:Jost,sans-serif;font-weight:600;font-size:36px;color:#bd141c;margin-right:2px}
+.p5when{margin:0;font-size:16px;font-weight:700;line-height:1.4;white-space:nowrap}.p5when b{font-family:Jost,sans-serif;font-weight:600;font-size:22px}
+.p5go{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 48px 8px 28px;background:#bd141c;color:#fff;border-radius:6px;font-weight:700;font-size:17px;text-decoration:none;white-space:nowrap;position:relative}
+.p5go::after{content:"";position:absolute;right:24px;top:50%;width:8px;height:8px;border-top:2px solid;border-right:2px solid;transform:translateY(-50%) rotate(45deg)}
+@media(max-width:1100px) and (min-width:761px){.p5box{gap:12px 22px;padding:18px 14px}}
+@media(max-width:760px){.p5box{flex-direction:column;padding:18px 10px;gap:12px;margin-bottom:24px}.p5sum{gap:8px;font-size:17px;align-items:flex-end}.p5sum span{text-align:center}.p5sum i{display:block;font-size:13px;margin:0}.p5sum em{padding-bottom:6px}.p5when{font-size:15px;text-align:center}.p5when br{display:none}.p5when b{font-size:19px}.p5go{width:100%;max-width:300px;font-size:16px}}
+@media(min-width:1101px){.p5box{flex-wrap:nowrap;justify-content:space-between;gap:16px;padding:20px 26px}}
+
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
 </head>
@@ -1620,7 +1632,12 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
   </div>
 </section>
 <section class="p5sec" id="point5">
-  <div class="shead"><h2>ポイント5倍の<br class="sp-br">おすすめ10品</h2><p>1月1日から、この10品はポイント5倍。<br>贈りものにも、自分のとっておきにも。</p></div>
+  <div class="shead"><h2>この10品は<br>エントリーで<br class="sp-br">ポイント<b class="n9">9</b>倍</h2></div>
+  <div class="p5box">
+    <p class="p5sum"><span><i>商品ポイント</i><b>5</b>倍</span><em>＋</em><span><i>エントリー特典</i><b>4</b>倍</span></p>
+    <p class="p5when"><b>1.1</b><span class="wk">（金）</span><b>10:00</b>〜<br class="sp-br"><b>2.1</b><span class="wk">（月）</span><b>9:59</b></p>
+    <a class="p5go" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener">店内全品5倍にエントリー</a>
+  </div>
   <div class="dgrid p5grid">
 <a class="dcard" href="https://item.rakuten.co.jp/d-craft/2101900000423/" target="_blank" rel="noopener"><img src="img/fukubukuro30.jpg" width="600" height="600" alt="ビール祭り福袋 30種セット" loading="lazy"><small>ビール</small><b>ビール祭り福袋 30種セット</b><i>30種・30本</i><p class="yen"><b>9,188</b>円<small>（税込）</small></p></a>
 <a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901777393370-km1/" target="_blank" rel="noopener"><img src="img/p5-premol.jpg" width="600" height="600" alt="ザ・プレミアム・モルツ" loading="lazy"><small>サントリー</small><b>ザ・プレミアム・モルツ</b><i>350ml × 24本<br>＋神泡サーバー1個</i><p class="yen"><b>5,239</b>円<small>（税込）</small></p></a>
@@ -1633,7 +1650,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
 <a class="dcard" href="https://item.rakuten.co.jp/d-craft/2180060000085/" target="_blank" rel="noopener"><img src="img/p5-matsui.jpg" width="600" height="600" alt="マツイウイスキー 3本セット" loading="lazy"><small>ウイスキー</small><b>マツイウイスキー 3本セット</b><i>倉吉・鳥取・山陰<br>各200ml</i><p class="yen"><b>3,397</b>円<small>（税込）</small></p></a>
 <a class="dcard" href="https://item.rakuten.co.jp/d-craft/2199010000167/" target="_blank" rel="noopener"><img src="img/p5-tsumami.jpg" width="600" height="600" alt="菊正宗 ご当地つまみ 11種" loading="lazy"><small>おつまみ</small><b>菊正宗 ご当地つまみ 11種</b><i>全国の味を11袋</i><p class="yen"><b>3,580</b>円<small>（税込）</small></p></a>
   </div>
-  <p class="stocknote center">※ポイント5倍には、通常ポイント1倍を含みます。<br>ケース商品は、のし・ギフト包装の対象外です。</p>
+  <p class="stocknote center">※9倍は、商品ポイント5倍（通常1倍を含む）に、エントリー特典の4倍を合わせた倍率です。<br>エントリー特典の獲得上限は3,000ポイント<br class="sp-br">（期間限定）です。<br>ケース商品は、のし・ギフト包装の対象外です。</p>
 </section>
 <section class="original" id="original">
   <div class="original-inner">

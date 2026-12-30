@@ -1639,6 +1639,9 @@ html.kg main :is(h1,h2,h3,h4,p,li,b,small,span,a,button,figcaption),html.kg sect
 @media(max-width:760px){.pickup-sec .shead p{font-size:min(4.3vw,17.5px)!important;letter-spacing:0}}
 /* スマホFV：左の雲を数字から離す */
 @media(max-width:760px){html.p-wd .hero-copy{background-position:-20vw 19.8vw,70.7vw 15.4vw}html.p-fes:not(.p-wd) .hero-copy{background-position:-15vw 16.6vw,72.6vw 14vw}}
+/* スマホ：見出しの「エントリーで」を数字に近づける */
+@media(max-width:760px){.original .shead h2 .only-fes .n9{margin-left:-.07em}}
+@media(max-width:760px){html:not(.p-wd) .original .shead h2 .only-fes .n9{margin:0 -.02em 0 .01em}}
 
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
@@ -1686,7 +1689,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
       <a class="fv-btn not-end not-wd" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/monthly/202701015x" target="_blank" rel="noopener">エントリーはこちらから</a>
       <p class="fv-note only-gold"><span class="nb">※13倍は目玉商品を、</span><span class="nb">合計3,000円（税込）以上お買い上げの場合。</span></p>
       <p class="fv-note only-wd not-gold"><span class="nb">※11倍は目玉商品を、</span><span class="nb">合計3,000円（税込）以上お買い上げの場合。</span></p>
-      <p class="fv-note only-fes not-wd">※9倍は目玉商品をお買い上げの場合。<br>※新春ポイントアップ祭は、別にエントリーが必要です。</p>
+      <p class="fv-note only-fes not-wd">※9倍は目玉商品をお買い上げの場合。</p>
     </div>
     <p class="fv-tate not-end">いつものお酒もギフトも<br>お得にゲットだメェ〜</p>
   </div>
@@ -1747,7 +1750,6 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
       <li class="only-fes not-wd">※最大9倍：目玉商品の商品ポイント5倍（通常1倍を含む）に、店内全品5倍（+4倍）の特典を合わせた倍率です。目玉商品以外の倍率は、商品により異なります。新春ポイントアップ祭の特典は含みません。</li>
       <li class="not-gold">※店内全品ポイント5倍：獲得上限は3,000ポイント（期間限定）、特典ポイントは2027年3月18日頃に進呈予定です。予約購入・定期購入などは対象外です。</li>
       <li class="only-wd">※ワンダフルデー：1月1日のお買い物合計3,000円（税込）以上が対象です。エントリー前のお買い物は対象になりません。獲得上限は1,000ポイント（期間限定）です。</li>
-      <li class="only-fes">※新春ポイントアップ祭：期間中の楽天市場でのお買い物合計金額（税込・送料別・クーポン適用後）に応じた倍率です。エントリー前のお買い物は対象になりません。獲得上限は5,000ポイント（期間限定）、特典ポイントは2027年2月15日頃に付与予定です。</li>
       <li>※特典ポイントは、購入画面の獲得予定ポイントには表示されません。倍率には通常ポイント1倍を含みます。くわしくは各エントリーページをご確認ください。</li>
     </ul>
   </div>

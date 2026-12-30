@@ -1474,6 +1474,21 @@ html .ways .way .num .etn,html.p-wd .ways .way .num .etn{position:absolute;left:
 .noshi-more h3{font-size:clamp(28px,3.5vw,48px);line-height:1.45}
 @media(max-width:760px){.noshi-more h3{font-size:min(9.2vw,50px);line-height:1.36}}
 
+/* 価格（12/30） */
+.yen{display:block;margin:8px 0 0;font-size:15px;font-weight:700;line-height:1.2;color:#bd141c;white-space:nowrap}
+.yen b,.dcard .yen b,.eto-item .yen b{display:inline;font-family:Jost,sans-serif;font-weight:600;font-size:1.85em;line-height:1;letter-spacing:0;margin:0 2px 0 0;color:inherit;font-variant-numeric:normal}
+.yen small,.ncard .yen small,.dcard .yen small,.eto-item .yen small{display:inline;margin:0;font-size:.76em;font-weight:500;color:#4d3a34;letter-spacing:0}
+.ncard,.ncard:first-child{grid-row:span 6}
+.ncard .yen{align-self:end;font-size:14.5px;margin-top:8px;line-height:1.2}
+.dcard .yen{font-size:14px}
+.mini .yen{font-size:14px;margin-top:6px}.eto-item .yen{font-size:14.5px}
+.pickup .yen{font-size:19px;margin:16px 0 14px}
+.grid .product .yen{margin:auto 0 0;padding:12px 0}.grid .product .yen+.btn-row{margin-top:0}
+@media(max-width:760px){
+ .ncard .yen,.dcard .yen,.mini .yen,.eto-item .yen{font-size:13px}
+ .product .yen{font-size:min(3.6vw,14.5px)}.pickup .yen{font-size:17px}
+}
+
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
 </head>
@@ -1608,7 +1623,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
         <ul><li>30種・30本</li><li>4大メーカーの定番から、よなよなエールなどのクラフトビールまで</li></ul>
         <p class="note">いつもの銘柄も、はじめて飲む銘柄も、1本ずつ全部ちがう30種。<span class="only-fes">お正月の集まりで並べて選ぶのも楽しい、新年らしい福袋です。</span><span class="only-after">家族や友人と、並べて選ぶ時間も楽しい福袋です。</span></p>
         <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>新年会の手土産に、これ一箱。みんなで選びながら乾杯できますよ。</p></div>
-        <div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2101900000423/" target="_blank" rel="noopener">価格・詳細を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10023755&amp;itype=1" target="_blank" rel="noopener" aria-label="ビール祭り福袋 30種セット 30種をお気に入りに登録" title="お気に入りに登録"></a></div>
+        <p class="yen"><b>9,188</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2101900000423/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10023755&amp;itype=1" target="_blank" rel="noopener" aria-label="ビール祭り福袋 30種セット 30種をお気に入りに登録" title="お気に入りに登録"></a></div>
       </div>
     </div>
     <div class="pickup rev">
@@ -1621,7 +1636,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
         <ul><li>350ml × 15缶</li><li>マスターズドリーム 水泉動・干支デザイン缶・オリオンビールなど15種</li></ul>
         <p class="note">4大メーカーのプレミアムビールに、限定醸造の水泉動や干支デザイン缶、オリオンビールまで。ドリームクラフトが選んだ15種を一箱に詰めました。</p>
         <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>お店で組んだ自慢のセットです。ビール好きの方に贈れば、きっと話が弾みますよ。</p></div>
-        <div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2101900000171/" target="_blank" rel="noopener">価格・詳細を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10008901&amp;itype=1" target="_blank" rel="noopener" aria-label="究極15種 ビールセット Gセットをお気に入りに登録" title="お気に入りに登録"></a></div>
+        <p class="yen"><b>5,380</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/2101900000171/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10008901&amp;itype=1" target="_blank" rel="noopener" aria-label="究極15種 ビールセット Gセットをお気に入りに登録" title="お気に入りに登録"></a></div>
       </div>
     </div>
     </div><div class="filters orig-f" role="group" aria-label="オリジナルギフトを種類で絞り込む">
@@ -1639,16 +1654,16 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
 <section class="naire" id="naire">
   <div class="shead"><h2>世界にひとつ。<br>名入れのお酒を贈る</h2><p>お名前、記念日、思い出の写真。<br class="sp-br">もらった人が飾っておきたくなる一本です。</p></div>
   <div class="ngrid">
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/4901777284289bl/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-kaku.jpg" width="600" height="600" alt="角瓶 名入れ彫刻ボトル" loading="lazy"></span><small>サントリー 角瓶 700ml</small><h3>角瓶<br>名入れ彫刻ボトル</h3><p>いつもの角瓶のラベルに、お名前と記念日を。</p><span class="go">価格・詳細を見る</span></a>
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/85246500576b/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-makers.jpg" width="600" height="600" alt="メーカーズマーク 名入れ彫刻ボトル" loading="lazy"></span><small>メーカーズマーク 700ml</small><h3>メーカーズマーク<br>名入れ彫刻ボトル</h3><p>純正ラベル風のデザインで、名前を彫刻。</p><span class="go">価格・詳細を見る</span></a>
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/4972776941879lb2/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-kurokiri.jpg" width="600" height="600" alt="黒霧島 そっくり名入れラベル" loading="lazy"></span><small>黒霧島 900ml</small><h3>黒霧島<br>そっくり名入れラベル</h3><p>本物そっくりのラベルに、大きくお名前を。</p><span class="go">価格・詳細を見る</span></a>
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/4901411070766lbl-k/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-fourroses.jpg" width="600" height="600" alt="フォアローゼズ 表彰状ラベル" loading="lazy"></span><small>フォアローゼズ 700ml</small><h3>フォアローゼズ<br>表彰状ラベル</h3><p>日頃の感謝を、表彰状にして一本に。</p><span class="go">価格・詳細を見る</span></a>
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/82184045954-won/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-jack.jpg" width="600" height="600" alt="ジャックダニエル 指名手配書ラベル" loading="lazy"></span><small>ジャックダニエル 700ml</small><h3>ジャックダニエル<br>指名手配書ラベル</h3><p>好きな写真で作れる、笑いの起きる一本。</p><span class="go">価格・詳細を見る</span></a>
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/4901777284289lbp/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-kakuphoto.jpg" width="600" height="600" alt="角瓶 写真入りラベル" loading="lazy"></span><small>サントリー 角瓶 700ml</small><h3>角瓶<br>写真入りラベル</h3><p>思い出の写真を、そのままラベルに。</p><span class="go">価格・詳細を見る</span></a>
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/7075963740334lbh/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-felistas.jpg" width="600" height="600" alt="金箔入り スパークリング" loading="lazy"></span><small>フェリスタス 750ml</small><h3>金箔入り<br>スパークリング</h3><p>金箔が舞うお祝いのお酒。ハート型の写真ラベル。</p><span class="go">価格・詳細を見る</span></a>
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/50507733star/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-bombay.jpg" width="600" height="600" alt="ボンベイ 星座の名入れボトル" loading="lazy"></span><small>ボンベイ・サファイア 200ml</small><h3>ボンベイ<br>星座の名入れボトル</h3><p>お誕生日の星座とお名前を、青いボトルに。</p><span class="go">価格・詳細を見る</span></a>
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/2190010000621/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-tumbler.jpg" width="600" height="600" alt="星座の ブルーガラスタンブラー" loading="lazy"></span><small>タンブラー 約500ml</small><h3>星座の<br>ブルーガラスタンブラー</h3><p>お誕生日の星座とお名前を、青いグラスに。</p><span class="go">価格・詳細を見る</span></a>
-<a class="ncard" href="https://item.rakuten.co.jp/d-craft/2190010001192/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-kanban.jpg" width="600" height="600" alt="光る看板 キーホルダー" loading="lazy"></span><small>全16種のデザイン</small><h3>光る看板<br>キーホルダー</h3><p>好きな店名で作れる、小さな看板。</p><span class="go">価格・詳細を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/4901777284289bl/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-kaku.jpg" width="600" height="600" alt="角瓶 名入れ彫刻ボトル" loading="lazy"></span><small>サントリー 角瓶 700ml</small><h3>角瓶<br>名入れ彫刻ボトル</h3><p>いつもの角瓶のラベルに、お名前と記念日を。</p><p class="yen"><b>7,150</b>円<small>（税込）</small></p><span class="go">商品を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/85246500576b/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-makers.jpg" width="600" height="600" alt="メーカーズマーク 名入れ彫刻ボトル" loading="lazy"></span><small>メーカーズマーク 700ml</small><h3>メーカーズマーク<br>名入れ彫刻ボトル</h3><p>純正ラベル風のデザインで、名前を彫刻。</p><p class="yen"><b>7,150</b>円<small>（税込）</small></p><span class="go">商品を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/4972776941879lb2/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-kurokiri.jpg" width="600" height="600" alt="黒霧島 そっくり名入れラベル" loading="lazy"></span><small>黒霧島 900ml</small><h3>黒霧島<br>そっくり名入れラベル</h3><p>本物そっくりのラベルに、大きくお名前を。</p><p class="yen"><b>4,950</b>円<small>（税込）</small></p><span class="go">商品を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/4901411070766lbl-k/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-fourroses.jpg" width="600" height="600" alt="フォアローゼズ 表彰状ラベル" loading="lazy"></span><small>フォアローゼズ 700ml</small><h3>フォアローゼズ<br>表彰状ラベル</h3><p>日頃の感謝を、表彰状にして一本に。</p><p class="yen"><b>5,170</b>円<small>（税込）</small></p><span class="go">商品を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/82184045954-won/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-jack.jpg" width="600" height="600" alt="ジャックダニエル 指名手配書ラベル" loading="lazy"></span><small>ジャックダニエル 700ml</small><h3>ジャックダニエル<br>指名手配書ラベル</h3><p>好きな写真で作れる、笑いの起きる一本。</p><p class="yen"><b>6,050</b>円<small>（税込）</small></p><span class="go">商品を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/4901777284289lbp/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-kakuphoto.jpg" width="600" height="600" alt="角瓶 写真入りラベル" loading="lazy"></span><small>サントリー 角瓶 700ml</small><h3>角瓶<br>写真入りラベル</h3><p>思い出の写真を、そのままラベルに。</p><p class="yen"><b>5,060</b>円<small>（税込）</small></p><span class="go">商品を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/7075963740334lbh/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-felistas.jpg" width="600" height="600" alt="金箔入り スパークリング" loading="lazy"></span><small>フェリスタス 750ml</small><h3>金箔入り<br>スパークリング</h3><p>金箔が舞うお祝いのお酒。ハート型の写真ラベル。</p><p class="yen"><b>4,950</b>円<small>（税込）</small></p><span class="go">商品を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/50507733star/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-bombay.jpg" width="600" height="600" alt="ボンベイ 星座の名入れボトル" loading="lazy"></span><small>ボンベイ・サファイア 200ml</small><h3>ボンベイ<br>星座の名入れボトル</h3><p>お誕生日の星座とお名前を、青いボトルに。</p><p class="yen"><b>4,180</b>円<small>（税込）</small></p><span class="go">商品を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/2190010000621/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-tumbler.jpg" width="600" height="600" alt="星座の ブルーガラスタンブラー" loading="lazy"></span><small>タンブラー 約500ml</small><h3>星座の<br>ブルーガラスタンブラー</h3><p>お誕生日の星座とお名前を、青いグラスに。</p><p class="yen"><b>3,520</b>円<small>（税込）</small></p><span class="go">商品を見る</span></a>
+<a class="ncard" href="https://item.rakuten.co.jp/d-craft/2190010001192/" target="_blank" rel="noopener"><span class="ph"><img src="img/nt-kanban.jpg" width="600" height="600" alt="光る看板 キーホルダー" loading="lazy"></span><small>全16種のデザイン</small><h3>光る看板<br>キーホルダー</h3><p>好きな店名で作れる、小さな看板。</p><p class="yen"><b>2,090</b>円<small>（税込）</small></p><span class="go">商品を見る</span></a>
   </div>
   <p class="more"><a class="btn arrow" href="https://search.rakuten.co.jp/search/mall/%E5%90%8D%E5%85%A5%E3%82%8C/?sid=296346" target="_blank" rel="noopener">名入れギフトをもっと見る</a></p>
   <p class="stocknote center">名入れはお作りする時間をいただきます。<br class="sp-br">入れられる文字やお届け予定は、各商品ページでご確認ください。</p>
@@ -1666,7 +1681,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
         <ul><li>350ml × 11缶</li><li>プレモル4・香るエール3・黒2・マスターズドリーム1・水泉動1</li></ul>
         <p class="note">定番のプレモルから香るエール、黒、マスターズドリーム、冬限定の水泉動まで。5つの味を少しずつ楽しめます。</p>
         <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>5種類の飲み比べは、開けたときの楽しさが段違い。どなたに贈っても外さない、イチオシです。</p></div>
-        <div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/4901777297517/" target="_blank" rel="noopener">価格・詳細を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10004842&amp;itype=1" target="_blank" rel="noopener" aria-label="プレモル 5種セット VM3Sをお気に入りに登録" title="お気に入りに登録"></a></div>
+        <p class="yen"><b>2,819</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/4901777297517/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10004842&amp;itype=1" target="_blank" rel="noopener" aria-label="プレモル 5種セット VM3Sをお気に入りに登録" title="お気に入りに登録"></a></div>
       </div>
     </div>
     <div class="pickup rev">
@@ -1679,7 +1694,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
         <ul><li>12缶（350ml・340ml・500ml）</li><li>スーパードライ4（350ml2・500ml2）・ジョッキ缶2・クリスタル2・マルエフ2・アサヒゴールド2</li></ul>
         <p class="note">定番のスーパードライに、泡が楽しい生ジョッキ缶、すっきりしたクリスタル、まろやかなマルエフ、アサヒゴールド。アサヒの人気の味を一箱で飲み比べられます。</p>
         <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>スーパードライ好きの方にも、いろいろ試したい方にも。5種類あるので、開けてから選ぶ楽しさがあります。</p></div>
-        <div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/4901004045874/" target="_blank" rel="noopener">価格・詳細を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10010716&amp;itype=1" target="_blank" rel="noopener" aria-label="アサヒビール 5種セット AVG-3をお気に入りに登録" title="お気に入りに登録"></a></div>
+        <p class="yen"><b>2,966</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/4901004045874/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10010716&amp;itype=1" target="_blank" rel="noopener" aria-label="アサヒビール 5種セット AVG-3をお気に入りに登録" title="お気に入りに登録"></a></div>
       </div>
     </div>
     <div class="pickup">
@@ -1692,7 +1707,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
         <ul><li>350ml × 11缶</li><li>ヱビス2・プレミアムエール2・プレミアムブラック2・星月夜2・麦紡ぐ3</li></ul>
         <p class="note">定番のヱビスに、華やかなプレミアムエール、深いコクのプレミアムブラック、星月夜、麦紡ぐ。ヱビスの魅力を一箱で味わえます。</p>
         <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>目上の方への贈り物なら、やっぱりヱビス。5種の飲み比べで、特別感もしっかり伝わります。</p></div>
-        <div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/4901880897581-ec/" target="_blank" rel="noopener">価格・詳細を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10014955&amp;itype=1" target="_blank" rel="noopener" aria-label="ヱビス 5種セット（EC限定） YEV3DECをお気に入りに登録" title="お気に入りに登録"></a></div>
+        <p class="yen"><b>2,957</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/4901880897581-ec/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10014955&amp;itype=1" target="_blank" rel="noopener" aria-label="ヱビス 5種セット（EC限定） YEV3DECをお気に入りに登録" title="お気に入りに登録"></a></div>
       </div>
     </div>
     <div class="pickup rev">
@@ -1705,7 +1720,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
         <ul><li>350ml × 10缶・500ml × 2缶</li><li>一番搾り6・黒生3・プレミアム3</li></ul>
         <p class="note">いつもの一番搾りに、黒生とプレミアムを加えた3種のセット。麦のうまみの違いを飲み比べられます。</p>
         <div class="bb-say"><img src="img/bigboss-boss.png" width="240" height="240" alt="" loading="lazy"><p>一番搾り好きの方には、この3種セット。いつもの味と、ちょっと贅沢な味を一緒に楽しめます。</p></div>
-        <div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/4901411089706/" target="_blank" rel="noopener">価格・詳細を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10022468&amp;itype=1" target="_blank" rel="noopener" aria-label="キリン 一番搾り 3種飲み比べセット K-IPF3をお気に入りに登録" title="お気に入りに登録"></a></div>
+        <p class="yen"><b>2,966</b>円<small>（税込）</small></p><div class="btn-row"><a class="btn red buy" href="https://item.rakuten.co.jp/d-craft/4901411089706/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="https://my.bookmark.rakuten.co.jp/?func=reg&amp;svid=101&amp;shop_bid=296346&amp;iid=10022468&amp;itype=1" target="_blank" rel="noopener" aria-label="キリン 一番搾り 3種飲み比べセット K-IPF3をお気に入りに登録" title="お気に入りに登録"></a></div>
       </div>
     </div>
       </div>
@@ -1762,21 +1777,21 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
   <div class="daily-inner">
   <div class="shead"><img src="img/kagamimochi.webp" width="580" height="572" alt="" loading="lazy"><h2><span class="only-fes">お正月</span><span class="only-after">毎日</span>の食卓に。<br>普段のお酒も<span class="tt pc-only">、</span><br class="sp-br">ケースで</h2><p><span class="not-end">いつもの銘柄のまとめ買いにも、<br class="sp-br">エントリーでポイント<span class="not-gold">5</span><span class="only-gold">7</span>倍。</span></p></div>
   <div class="dgrid">
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901004035400-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-superdry.jpg" width="600" height="600" alt="アサヒ スーパードライ 350ml 1ケース" loading="lazy"><small>アサヒ</small><b>スーパードライ</b><i>350ml × 24本</i></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901411175201-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-ichiban.jpg" width="600" height="600" alt="キリン 一番搾り 350ml 1ケース" loading="lazy"><small>キリン</small><b>一番搾り</b><i>350ml × 24本</i></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901880905958-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-kuro.jpg" width="600" height="600" alt="サッポロ 黒ラベル 350ml 1ケース" loading="lazy"><small>サッポロ</small><b>黒ラベル</b><i>350ml × 24本</i></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901777302204-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-premol.jpg" width="600" height="600" alt="サントリー ザ・プレミアム・モルツ 350ml 1ケース" loading="lazy"><small>サントリー</small><b>ザ・プレミアム・モルツ</b><i>350ml × 24本</i></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901880879884-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-yebisu.jpg" width="600" height="600" alt="サッポロ ヱビスビール 350ml 1ケース" loading="lazy"><small>サッポロ</small><b>ヱビスビール</b><i>350ml × 24本</i></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901777393646-f1/" target="_blank" rel="noopener"><img src="img/cs-masters.jpg" width="600" height="600" alt="サントリー マスターズドリーム 350ml 1ケース" loading="lazy"><small>サントリー</small><b>マスターズドリーム</b><i>350ml × 24本</i></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901411133133-y-1/" target="_blank" rel="noopener"><img src="img/cs-harekaze.jpg" width="600" height="600" alt="キリン 晴れ風 350ml 1ケース" loading="lazy"><small>キリン</small><b>晴れ風</b><i>350ml × 24本</i></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901880847944-f1/" target="_blank" rel="noopener"><img src="img/cs-ekiden.jpg" width="600" height="600" alt="サッポロ 黒ラベル 箱根駅伝缶 350ml 1ケース" loading="lazy"><small>サッポロ</small><b>黒ラベル 箱根駅伝缶</b><i>350ml × 24本</i></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901777185272-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-kinmugi.jpg" width="600" height="600" alt="サントリー 金麦 350ml 1ケース" loading="lazy"><small>サントリー</small><b>金麦</b><i>350ml × 24本</i></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901411083506-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-honkirin.jpg" width="600" height="600" alt="キリン 本麒麟 350ml 1ケース" loading="lazy"><small>キリン</small><b>本麒麟</b><i>350ml × 24本</i></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901777201439-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-kaku.jpg" width="600" height="600" alt="サントリー 角ハイボール缶 350ml 1ケース" loading="lazy"><small>サントリー</small><b>角ハイボール缶</b><i>350ml × 24本</i></a>
-<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901777349094-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-allfree.jpg" width="600" height="600" alt="サントリー オールフリー 350ml 1ケース" loading="lazy"><small>サントリー</small><b>オールフリー</b><i>350ml × 24本</i></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901004035400-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-superdry.jpg" width="600" height="600" alt="アサヒ スーパードライ 350ml 1ケース" loading="lazy"><small>アサヒ</small><b>スーパードライ</b><i>350ml × 24本</i><p class="yen"><b>5,098</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901411175201-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-ichiban.jpg" width="600" height="600" alt="キリン 一番搾り 350ml 1ケース" loading="lazy"><small>キリン</small><b>一番搾り</b><i>350ml × 24本</i><p class="yen"><b>5,198</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901880905958-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-kuro.jpg" width="600" height="600" alt="サッポロ 黒ラベル 350ml 1ケース" loading="lazy"><small>サッポロ</small><b>黒ラベル</b><i>350ml × 24本</i><p class="yen"><b>4,738</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901777302204-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-premol.jpg" width="600" height="600" alt="サントリー ザ・プレミアム・モルツ 350ml 1ケース" loading="lazy"><small>サントリー</small><b>ザ・プレミアム・モルツ</b><i>350ml × 24本</i><p class="yen"><b>5,398</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901880879884-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-yebisu.jpg" width="600" height="600" alt="サッポロ ヱビスビール 350ml 1ケース" loading="lazy"><small>サッポロ</small><b>ヱビスビール</b><i>350ml × 24本</i><p class="yen"><b>4,904</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901777393646-f1/" target="_blank" rel="noopener"><img src="img/cs-masters.jpg" width="600" height="600" alt="サントリー マスターズドリーム 350ml 1ケース" loading="lazy"><small>サントリー</small><b>マスターズドリーム</b><i>350ml × 24本</i><p class="yen"><b>6,000</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901411133133-y-1/" target="_blank" rel="noopener"><img src="img/cs-harekaze.jpg" width="600" height="600" alt="キリン 晴れ風 350ml 1ケース" loading="lazy"><small>キリン</small><b>晴れ風</b><i>350ml × 24本</i><p class="yen"><b>5,198</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901880847944-f1/" target="_blank" rel="noopener"><img src="img/cs-ekiden.jpg" width="600" height="600" alt="サッポロ 黒ラベル 箱根駅伝缶 350ml 1ケース" loading="lazy"><small>サッポロ</small><b>黒ラベル 箱根駅伝缶</b><i>350ml × 24本</i><p class="yen"><b>5,099</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901777185272-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-kinmugi.jpg" width="600" height="600" alt="サントリー 金麦 350ml 1ケース" loading="lazy"><small>サントリー</small><b>金麦</b><i>350ml × 24本</i><p class="yen"><b>4,397</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901411083506-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-honkirin.jpg" width="600" height="600" alt="キリン 本麒麟 350ml 1ケース" loading="lazy"><small>キリン</small><b>本麒麟</b><i>350ml × 24本</i><p class="yen"><b>4,368</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901777201439-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-kaku.jpg" width="600" height="600" alt="サントリー 角ハイボール缶 350ml 1ケース" loading="lazy"><small>サントリー</small><b>角ハイボール缶</b><i>350ml × 24本</i><p class="yen"><b>5,298</b>円<small>（税込）</small></p></a>
+<a class="dcard" href="https://item.rakuten.co.jp/d-craft/4901777349094-sbl-1/" target="_blank" rel="noopener"><img src="img/cs-allfree.jpg" width="600" height="600" alt="サントリー オールフリー 350ml 1ケース" loading="lazy"><small>サントリー</small><b>オールフリー</b><i>350ml × 24本</i><p class="yen"><b>3,289</b>円<small>（税込）</small></p></a>
   </div>
   <p class="more"><a class="btn arrow" href="https://search.rakuten.co.jp/search/mall/%E3%83%93%E3%83%BC%E3%83%AB%20%E3%82%B1%E3%83%BC%E3%82%B9/?sid=296346" target="_blank" rel="noopener">ビールをもっと見る</a><a class="btn arrow" href="https://search.rakuten.co.jp/search/mall/%E3%83%81%E3%83%A5%E3%83%BC%E3%83%8F%E3%82%A4/?sid=296346" target="_blank" rel="noopener">チューハイをもっと見る</a></p>
-  <p class="stocknote center">ケース商品は、のし・ギフト包装の対象外です。<br>価格・在庫は、各商品ページでご確認ください。</p>
+  <p class="stocknote center">ケース商品は、のし・ギフト包装の対象外です。<br>価格は変わることがあります。<br class="sp-br">最新の価格・在庫は、各商品ページでご確認ください。</p>
   </div>
 </section>
 <section class="noshi" id="noshi">
@@ -1895,7 +1910,7 @@ const originals=[
  {cat:'light',rid:'10006671',id:'24種',name:'究極のチューハイ 24種セット',spec:'24本',inside:'檸檬堂・氷結・本搾り・ほろよい・ご当地チューハイなど24種',url:'2114900000157',img:'set-chuhai24.jpg',tag:'毎日ちがう一本を',when:'now'},
  {cat:'light',rid:'10021737',id:'30種',name:'チューハイ 30種 お祭りセット',spec:'30本',inside:'贅沢搾り・氷結・Slat・本搾りなど30種',url:'2114900000515',img:'set-chuhai30.jpg',tag:'新年会にもぴったり',when:'now'},
  {cat:'light',rid:'10019859',id:'24種',name:'究極のノンアルコール 24種セット',spec:'350ml × 24缶',inside:'ビールテイスト11種・サワーテイスト13種',url:'2131820000111',img:'set-nonal24.jpg',tag:'お酒を飲まない方へ',when:'now',ship:'送料無料',nonalc:true},
- {cat:'whisky',rid:'10014279',id:'5種',name:'世界のウイスキー 5種セット',spec:'180ml・200ml × 5本＋干支コースター',inside:'角瓶・ジムビーム・ブラック＆ホワイト・ホワイトホース・デュワーズ',url:'2108120000431',img:'gft-whisky5.jpg',tag:'干支コースター付き',when:'now'},
+ {cat:'whisky',rid:'10014279',id:'5種',name:'世界のウイスキー 5種セット',spec:'180ml・200ml × 5本＋<span style="display:inline-block">麻の葉文様コースター</span>',inside:'角瓶・ジムビーム・ブラック＆ホワイト・ホワイトホース・デュワーズ',url:'2108120000431',img:'gft-whisky5.jpg',tag:'麻の葉コースター付き',when:'now'},
  {cat:'sake',rid:'10021295',id:'5選 vol.2',name:'金賞受賞酒 5選',spec:'300ml × 5本',inside:'北秋田 大吟醸・奥の松・蓬莱・仁勇・七賢',url:'2180010000745',img:'gft-sake5-2.jpg',tag:'金賞受賞酒の飲み比べ',when:'now',ships:'1月15日以降発送'},
  {cat:'sake',rid:'10017025',id:'8選 vol.1',name:'辛口 王道飲み比べ 8選',spec:'180ml × 8本',inside:'八海山・初孫・高清水・梅一輪・土佐鶴など辛口8種',url:'2180010000332',img:'gft-sake8-1.jpg',tag:'辛口好きの方へ',when:'now'},
  {cat:'sake',rid:'10021224',id:'5選 vol.3',name:'大吟醸 5選',spec:'300ml × 5本',inside:'会津ほまれ・千曲錦・北秋田・京姫・千姫',url:'2180010000752',img:'gft-sake5-3.jpg',tag:'大吟醸だけの5本',when:'now',ships:'1月15日以降発送'},
@@ -1909,6 +1924,8 @@ const link=p=>ITEM+p.url+'/';
 const released=w=>{const m=/(\d{4})年(\d{1,2})月(\d{1,2})日/.exec(w||'');return !!m&&Date.now()>=Date.UTC(+m[1],m[2]-1,+m[3])-9*3600e3};
 const whenTag=w=>w==='now'||released(w)?'':w?`<span class="tag when">予約・${w}</span>`:'';
 document.querySelectorAll('[data-when]').forEach(el=>{if(released(el.dataset.when))el.outerHTML=whenTag('now')});
+const PRICES={"2108120000431":4690,"2101900000423":9188,"2101900000171":5380,"4901777284289bl":7150,"85246500576b":7150,"4972776941879lb2":4950,"4901411070766lbl-k":5170,"82184045954-won":6050,"4901777284289lbp":5060,"7075963740334lbh":4950,"50507733star":4180,"2190010000621":3520,"2190010001192":2090,"4901777297517":2819,"4901004045874":2966,"4901880897581-ec":2957,"4901411089706":2966,"4901004035400-sbl-1":5098,"4901411175201-sbl-1":5198,"4901880905958-sbl-1":4738,"4901777302204-sbl-1":5398,"4901880879884-sbl-1":4904,"4901777393646-f1":6000,"4901411133133-y-1":5198,"4901880847944-f1":5099,"4901777185272-sbl-1":4397,"4901411083506-sbl-1":4368,"4901777201439-sbl-1":5298,"4901777349094-sbl-1":3289,"4901777270022":2766,"4901777394346":3899,"4901777270046":4466,"4901777302709":3899,"4901777297494":4618,"4901777319035":2988,"4901777423923":2866,"4901777419131":4389,"4901777323834":2828,"2180000000410":2398,"4901777271487":2938,"4901004010988":2966,"4901004018601":4899,"4901004057426":2966,"4901004059345":4899,"4901004068293":3899,"4901004038975":2966,"4901004061713":4899,"4901411041070":3069,"4901411040493":2966,"4901411080338":4899,"4901411056227":3097,"2101900000508":3097,"4901880859725":2899,"4901880879976":2998,"4901880879952":3899,"4901880879943":4469,"4901880884147-nsi":2788,"4901880884130-nsi":3633,"4901880884123-asu":4798,"2101900000560":2780,"2101900000270":3598,"2140110000694":3980,"2101900000157":3998,"2101900000140":4280,"2101900000300":4380,"2114900000553":2780,"2140110000779":3281,"2180070000044":6899,"2114900000157":5199,"2114900000515":6998,"2131820000111":3979,"2180010000745":3488,"2180010000332":3698,"2180010000752":3788,"2180010000271":3980,"2180010000790":3980,"2180010000738":4287,"2180010000325":4387};
+const yen=u=>PRICES[u]?`<p class="yen"><b>${PRICES[u].toLocaleString('ja-JP')}</b>円<small>（税込）</small></p>`:'';
 function card(p,i){
   return `<article class="product" data-cat="${p.cat}" data-brand="${p.brand}" data-cans="${p.cans}" data-order="${i}" id="gift-${p.id}">
     <div class="tags"><span class="tag">${p.tag}</span>${whenTag(p.when)}</div>
@@ -1917,10 +1934,10 @@ function card(p,i){
     <h3>${p.name}</h3>
     <p class="spec">${p.id} ｜ ${p.spec}</p>
     <p class="inside">${p.inside}</p><p class="ship">本州送料無料</p></div>
-    <div class="btn-row"><a class="btn red buy" href="${link(p)}" target="_blank" rel="noopener"><span class="pc">価格・詳細を見る</span><span class="sp">価格を見る</span></a><a class="btn fav" href="${FAV(p.rid)}" target="_blank" rel="noopener" aria-label="${p.name} ${p.id}をお気に入りに登録" title="お気に入りに登録"></a></div>
+    ${yen(p.url)}<div class="btn-row"><a class="btn red buy" href="${link(p)}" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="${FAV(p.rid)}" target="_blank" rel="noopener" aria-label="${p.name} ${p.id}をお気に入りに登録" title="お気に入りに登録"></a></div>
   </article>`;
 }
-document.querySelector('#masters-grid').innerHTML=products.filter(p=>p.cat==='limited'&&p.brand==='suntory').map(p=>`<a class="mini" href="${link(p)}" target="_blank" rel="noopener"><img src="img/${p.img}" width="${p.w}" height="${p.h}" alt="${p.name} ${p.id}" loading="lazy"><span class="q">水泉動 <b>×${(p.inside.match(/水泉動(\d)/)||[])[1]||''}本</b></span><span class="nm">${p.id}｜${p.spec.replace('350ml × ','')}</span><span class="go">価格・詳細を見る ›</span></a>`).join('');
+document.querySelector('#masters-grid').innerHTML=products.filter(p=>p.cat==='limited'&&p.brand==='suntory').map(p=>`<a class="mini" href="${link(p)}" target="_blank" rel="noopener"><img src="img/${p.img}" width="${p.w}" height="${p.h}" alt="${p.name} ${p.id}" loading="lazy"><span class="q">水泉動 <b>×${(p.inside.match(/水泉動(\d)/)||[])[1]||''}本</b></span><span class="nm">${p.id}｜${p.spec.replace('350ml × ','')}</span>${yen(p.url).replace(/(<\/?)p\b/g,"$1span")}<span class="go">商品を見る ›</span></a>`).join('');
 document.querySelector('#all-grid').innerHTML=products.map(card).join('');
 document.querySelector('#brands').innerHTML=Object.entries(BRANDS).map(([k,b])=>`<button type="button" class="brand-card" data-brand="${k}" aria-pressed="false" style="--bc:${b.c}"><span class="en">${b.en}</span><b>${b.name}</b><small>商品を見る</small></button>`).join('');
 document.querySelector('#orig-grid').innerHTML=originals.map(o=>`<article class="product" data-orig="${o.cat}">
@@ -1930,12 +1947,12 @@ document.querySelector('#orig-grid').innerHTML=originals.map(o=>`<article class=
     <h3>${o.name}</h3>
     <p class="spec">${o.id} ｜ ${o.spec}</p>
     <p class="inside">${o.inside}</p><p class="ship">${o.ship||'本州送料無料'}</p></div>
-    <div class="btn-row"><a class="btn red buy" href="${ITEM+o.url}/" target="_blank" rel="noopener"><span class="pc">価格・詳細を見る</span><span class="sp">価格を見る</span></a><a class="btn fav" href="${FAV(o.rid)}" target="_blank" rel="noopener" aria-label="${o.name}をお気に入りに登録" title="お気に入りに登録"></a></div>
+    ${yen(o.url)}<div class="btn-row"><a class="btn red buy" href="${ITEM+o.url}/" target="_blank" rel="noopener">商品を見る</a><a class="btn fav" href="${FAV(o.rid)}" target="_blank" rel="noopener" aria-label="${o.name}をお気に入りに登録" title="お気に入りに登録"></a></div>
   </article>`).join('');
 /* オリジナルギフト：種類で絞り込み */
 (()=>{const oc=[...document.querySelectorAll('#orig-grid .product')],ob=[...document.querySelectorAll('[data-orig]')].filter(b=>b.tagName==='BUTTON');
   ob.forEach(b=>b.addEventListener('click',()=>{oc.forEach(c=>{c.hidden=!(b.dataset.orig==='all'||c.dataset.orig===b.dataset.orig);c.classList.add('in')});ob.forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));const n=oc.filter(c=>!c.hidden).length,g=document.querySelector('#orig-grid');g.classList.toggle('single',n===1);g.classList.toggle('double',n===2);if(window.fitText)window.fitText()}))})();
-document.querySelector('#eto-row').innerHTML=products.filter(p=>p.eto).map(p=>`<a class="eto-item" href="${link(p)}" target="_blank" rel="noopener"><div class="ph${p.photo?' photo':''}"><img src="img/${p.img}" width="${p.w}" height="${p.h}" alt="${p.name} ${p.id}" loading="lazy"></div><div><span class="et">${p.eto}</span><b>${p.name}</b><small>${p.id}｜${p.spec}</small><span class="go">価格・詳細を見る ›</span></div></a>`).join('');
+document.querySelector('#eto-row').innerHTML=products.filter(p=>p.eto).map(p=>`<a class="eto-item" href="${link(p)}" target="_blank" rel="noopener"><div class="ph${p.photo?' photo':''}"><img src="img/${p.img}" width="${p.w}" height="${p.h}" alt="${p.name} ${p.id}" loading="lazy"></div><div><span class="et">${p.eto}</span><b>${p.name}</b><small>${p.id}｜${p.spec}</small>${yen(p.url).replace(/(<\/?)p\b/g,"$1span")}<span class="go">商品を見る ›</span></div></a>`).join('');
 
 /* 吹き出し（PC）：折り返し後の右の余白をなくす */
 (()=>{const ps=[...document.querySelectorAll('.bb-say p')];const pc=matchMedia('(min-width:761px)');function fit(){ps.forEach(p=>{p.style.width='';if(!pc.matches)return;const r=document.createRange();r.selectNodeContents(p);let L=Infinity,Rt=-Infinity;for(const b of r.getClientRects()){if(b.width<1)continue;L=Math.min(L,b.left);Rt=Math.max(Rt,b.right)}if(Rt>L){const cs=getComputedStyle(p);const extra=parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight)+parseFloat(cs.borderLeftWidth)+parseFloat(cs.borderRightWidth);p.style.width=Math.ceil(Rt-L+extra+1)+'px'}})}

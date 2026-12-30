@@ -1410,6 +1410,22 @@ html .ways .way .num .etn,html.p-wd .ways .way .num .etn{font-size:15px}html.p-w
 html.p-fes .ways .way{padding-top:62px}
 html .ways .way .num .etn,html.p-wd .ways .way .num .etn{position:absolute;left:0;right:0;top:0;border-radius:0;font-size:18px;line-height:24px;padding:9px 8px 10px;text-align:center}
 @media(max-width:760px){html.p-fes .ways .way{padding-top:56px}html .ways .way .num .etn,html.p-wd .ways .way .num .etn{font-size:17px;padding:8px 8px 9px}}
+/* ===== スマホのFV（Photoshop案の配置）：上=金＋横書きキャッチ＋羊、下=赤＋文字＋白い雲 ===== */
+@media(max-width:760px){
+ .hero-stage{padding:0 0 26px}
+ .hero-pic{order:0;width:100%;margin:0;aspect-ratio:1100/1030}
+ .hero-pic img{display:block;width:100%;height:100%}
+ .hero-copy{order:1;max-width:none;width:100%;padding:1.6vw 0 0;margin:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 143 50'%3E%3Cg fill='%23fff'%3E%3Crect x='-20' width='107' height='13' rx='6.5'/%3E%3Crect x='-20' y='18.5' width='123' height='13' rx='6.5'/%3E%3Crect x='-20' y='37' width='163' height='13' rx='6.5'/%3E%3Cpath d='M0 10h52v12H0zM0 28h66v12H0z'/%3E%3C/g%3E%3C/svg%3E") 0 17.4vw/29.6vw auto no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 142 55'%3E%3Cg fill='%23fff'%3E%3Crect width='108' height='13' rx='6.5'/%3E%3Crect x='57' y='21' width='110' height='13' rx='6.5'/%3E%3Crect x='43' y='42' width='80' height='13' rx='6.5'/%3E%3Cpath d='M66 10h24v14H66zM74 31h30v14H74z'/%3E%3C/g%3E%3C/svg%3E") 100% 13vw/29.4vw auto no-repeat}
+ .fv{width:74.2vw;margin:0 auto!important}
+ .fv-btn{width:calc(100% - 32px);max-width:560px;margin:5vw auto 0}
+ .fv-tate{writing-mode:horizontal-tb;top:9.2vw;bottom:auto;left:0;right:0;text-align:center;color:#1a0f0c;font-size:6vw;line-height:1.32;letter-spacing:.06em}
+ html.p-end .hero-pic{margin-top:-15vw}
+ html.p-end .hero-copy{padding-top:3vw;background:none}
+ html.p-end .hero h1.only-end{padding:0 16px;text-align:center}html.p-end .hero h1.only-end .r1{justify-content:center}
+}
+@media(max-width:760px){html:not(.p-wd) .hero-copy{background-position:0 14.2vw,100% 11.6vw;background-size:25.5vw auto,27.5vw auto}}
+@media(max-width:760px){h2 .tt.pc-only{display:none}}
+@media(min-width:761px){h2 .tt.pc-only{margin-right:0}}
 
 .hero h1,.hero h1 *{font-weight:900}.hero h1 b{font-weight:700}
 </style>
@@ -1446,7 +1462,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
 <!-- ===== 1. FV ===== -->
 <section class="hero">
   <div class="hero-stage">
-    <picture class="hero-pic"><source media="(max-width:760px)" srcset="img/fv-sp.webp" width="1100" height="904"><img src="img/fv-pc.webp" width="2100" height="960" alt="ベレー帽とサングラスの羊がビールを掲げているイラスト" fetchpriority="high"></picture>
+    <picture class="hero-pic"><source media="(max-width:760px)" srcset="img/fv-sp.webp" width="1100" height="1030"><img src="img/fv-pc.webp" width="2100" height="960" alt="ベレー帽とサングラスの羊がビールを掲げているイラスト" fetchpriority="high"></picture>
     <canvas class="fx" aria-hidden="true"></canvas>
     <div class="hero-copy">
       <h1 class="fv only-gold"><img src="img/fv-t1.webp" width="876" height="613" alt="元日の朝9:59まで エントリーでポイント最大9倍"></h1>
@@ -1471,7 +1487,7 @@ if(navigator.clipboard)navigator.clipboard.writeText(i.value).then(ok,function()
 <section class="point not-end" id="point">
   <div class="point-inner">
     <div class="point-head">
-      <div class="only-gold"><h2>エントリーは3つ。<br>朝9:59までが<span class="tt">、</span>いちばんお得。</h2><p>店内全品7倍とワンダフルデーで、最大9倍。<br>ポイントアップ祭の分は、<br class="sp-br">お買い物の合計金額に応じて上乗せされます。</p></div>
+      <div class="only-gold"><h2>エントリーは3つ。<br>朝9:59までが<span class="tt pc-only">、</span><br class="sp-br">いちばんお得。</h2><p>店内全品7倍とワンダフルデーで、最大9倍。<br>ポイントアップ祭の分は、<br class="sp-br">お買い物の合計金額に応じて上乗せされます。</p></div>
       <div class="only-wd not-gold"><h2>エントリーは3つ。<br>お買い物の前に<span class="tt">、</span>忘れずに。</h2><p>店内全品5倍とワンダフルデーで、最大7倍。<br>ポイントアップ祭の分は、<br class="sp-br">お買い物の合計金額に応じて上乗せされます。</p></div>
       <div class="only-fes not-wd"><h2>エントリーは2つ。<br>お買い物の前に<span class="tt">、</span>忘れずに。</h2><p>当店の5倍と、楽天市場のお祭り。<br class="sp-br">どちらもエントリーが必要です。</p></div>
       <div class="only-after"><h2>エントリーで、<br>店内全品<br class="sp-br">ポイント5倍。</h2><p>2月1日<span class="wk">（月）</span>9:59まで。<br class="sp-br">まとめ買いにも、贈り物にも。</p></div>
@@ -1974,7 +1990,7 @@ document.querySelectorAll('canvas.fx').forEach(c=>{
   const bit=top=>({x:R(0,w),y:top?R(-60,-10):R(-h,h),w:R(6,11),l:R(9,16),c:C[Math.random()*C.length|0],v:R(34,72),s:R(.8,2.2),p:R(0,6.3),r:R(0,6.3),k:R(-1.6,1.6),o:Math.random()<.28});
   function size(){const d=Math.min(devicePixelRatio||1,2);w=c.offsetWidth;h=c.offsetHeight;c.width=w*d;c.height=h*d;ctx.setTransform(d,0,0,d,0,0);bits=Array.from({length:sp()?20:42},()=>bit(false))}
   /* 菊の花火：細い金の筋が尾を引いて開き、しだれながら瞬いて消える */
-  function boom(){const m=sp();const P=c.closest('.hero')?(m?[[.88,.5],[.1,.54],[.5,.52]]:[[.47,.13],[.05,.42],[.84,.13]]):(m?[[.12,.1],[.88,.1],[.5,.5]]:[[.1,.2],[.2,.45],[.9,.22],[.8,.45]]),k=P[Math.random()*P.length|0];
+  function boom(){const m=sp();const P=c.closest('.hero')?(m?[[.9,.6],[.1,.62],[.5,.57]]:[[.47,.13],[.05,.42],[.84,.13]]):(m?[[.12,.1],[.88,.1],[.5,.5]]:[[.1,.2],[.2,.45],[.9,.22],[.8,.45]]),k=P[Math.random()*P.length|0];
     const S=m?R(58,82):R(100,145),p=[];[[40,1,.09],[26,.66,.16],[12,.34,.2]].forEach(([n,s,j],q)=>{const o=R(0,6.3);for(let i=0;i<(m?n*.75|0:n);i++){const a=o+i/(m?n*.75|0:n)*6.2832+R(-.09,.09),v=s*R(1-j,1+j);p.push([Math.cos(a)*v,Math.sin(a)*v,q,R(0,6.3),R(.82,1)])}});
     fw.push({x:(k[0]+R(-.02,.02))*w,y:(k[1]+R(-.03,.03))*h,t:0,S,p})}
   function draw(t){raf=0;if(!vis||document.hidden||mq.matches){last=0;return}
